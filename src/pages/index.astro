@@ -10,7 +10,9 @@ const articles = await getArticles();
 const news = articles.filter((article) => article.data.kind === 'news');
 const topStories = news.slice(0, 3);
 const [leadStory, ...supportingStories] = topStories;
-const latest = news.slice(topStories.length, 9);
+// Each story appears only once on the homepage: Top Stories first, then the
+// region columns pick from the rest, and Latest News shows whatever is left.
+const shown = new Set(topStories.map((article) => article.id));
 const reviews = articles.filter((article) => article.data.kind === 'review').slice(0, 3);
 const weekly = articles.find((article) => article.data.kind === 'weekly');
 const tools = (await getTools()).slice(0, 6);
@@ -21,8 +23,10 @@ const regions = [
   { slug: 'us', name: 'United States', note: 'The latest from the US AI industry and research community.' },
 ].map((region) => ({
   ...region,
-  entries: news.filter((article) => article.data.region === region.slug).slice(0, 2),
+  entries: news.filter((article) => article.data.region === region.slug && !shown.has(article.id)).slice(0, 2),
 }));
+regions.forEach((region) => region.entries.forEach((article) => shown.add(article.id)));
+const latest = news.filter((article) => !shown.has(article.id)).slice(0, 6);
 ---
 
 <Base title="Global AI Intelligence" description="AI news, tools and insights from China, Europe and the United States — in English.">
@@ -106,7 +110,7 @@ const regions = [
     {latest.length ? (
       <div class="grid latest-grid">{latest.map((entry) => <ArticleCard entry={entry} />)}</div>
     ) : (
-      <p class="empty">More reporting is on the way.</p>
+      <p class="empty">All current stories are shown above. <a href="/news/">Browse the newsroom →</a></p>
     )}
   </section>
 

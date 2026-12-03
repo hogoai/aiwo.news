@@ -6,10 +6,10 @@ const REGION_COLOR: Record<string, string> = {
   china: '#e0482f',
   europe: '#3a6ff0',
   us: '#8a52de',
-  global: '#1f8a66',
+  global: '#2a9d8f',
 };
-const BRAND = '#0c3b2e';
-const LIME = '#c5f04a';
+const BRAND = '#0b2744';
+const LIME = '#b8ddff';
 
 function seeded(seedText: string) {
   let h = 2166136261;
@@ -97,7 +97,7 @@ export function coverSvg(id: string, category: string, region: string) {
   const glowX = (700 + rnd() * 400).toFixed(0);
   return `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
 <defs>
-<linearGradient id="${gid}-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${BRAND}"/><stop offset="1" stop-color="#08251d"/></linearGradient>
+<linearGradient id="${gid}-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${BRAND}"/><stop offset="1" stop-color="#06162a"/></linearGradient>
 <radialGradient id="${gid}-glow" cx="${glowX}" cy="260" r="520" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${accent}" stop-opacity=".75"/><stop offset="1" stop-color="${accent}" stop-opacity="0"/></radialGradient>
 </defs>
 <rect width="${W}" height="${H}" fill="url(#${gid}-bg)"/>
