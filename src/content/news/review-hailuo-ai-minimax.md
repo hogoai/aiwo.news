@@ -11,6 +11,7 @@ sources:
   - https://www.aixploria.com/en/?p=31067
   - https://magichour.ai/blog/hailuo-23-pricing
 tools: [hailuo-ai]
+logoDomain: hailuoai.video
 sponsored: false
 ---
 

@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import ToolCard from '../../components/ToolCard.astro';
 import Cover from '../../components/Cover.astro';
 import AdSlot from '../../components/AdSlot.astro';
+import { logoFor } from '../../lib/logo';
 import { label, tagSlug, formatDate } from '../../consts';
 import { getArticles, getTools } from '../../lib/content';
 
@@ -15,6 +16,7 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 const { Content } = await render(entry);
 const d = entry.data;
+const logo = logoFor(d.logoDomain);
 const relatedTools = (await getTools()).filter((t) => d.tools.includes(t.id));
 const hostname = (url: string) => {
   try {
@@ -39,7 +41,7 @@ const hostname = (url: string) => {
     <p class="meta"><time datetime={d.date.toISOString()}>{formatDate(d.date)}</time></p>
 
     <figure class="article-cover">
-      <Cover id={entry.id} category={d.category} region={d.region} image={d.image} alt={d.imageAlt} />
+      <Cover id={entry.id} category={d.category} region={d.region} image={d.image} alt={d.imageAlt} logo={logo} logoAlt={d.logoDomain ? `${d.logoDomain} logo` : ''} />
       {d.imageCredit && <figcaption class="meta">{d.imageCredit}</figcaption>}
     </figure>
 

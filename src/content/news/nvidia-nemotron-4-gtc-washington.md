@@ -9,6 +9,7 @@ sources:
   - https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries
   - https://www.constellationr.com/insights/news/nvidia-launches-nemotron-4-family
   - https://www.vktr.com/ai-platforms/nvidia-previews-nemotron-4-super-due-early-next-year/
+logoDomain: nvidia.com
 sponsored: false
 ---
 

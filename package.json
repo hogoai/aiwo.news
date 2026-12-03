@@ -5,9 +5,10 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro check && astro build",
+    "build": "node scripts/fetch-logos.mjs && astro check && astro build",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check",
+    "logos": "node scripts/fetch-logos.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.0",
@@ -19,4 +20,3 @@
     "typescript": "^5.9.3"
   }
 }
-

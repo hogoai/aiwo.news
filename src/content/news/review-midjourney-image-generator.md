@@ -11,6 +11,7 @@ sources:
   - https://dupple.com/learn/is-midjourney-free
   - https://www.thepricer.org/how-much-does-midjourney-cost/
 tools: [midjourney]
+logoDomain: midjourney.com
 sponsored: false
 ---
 

@@ -8,6 +8,7 @@ tags: [Mistral AI, Voxtral, speech recognition, France]
 sources:
   - https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/
   - https://www.marktechpost.com/2026/10/20/mistral-voxtral-3-speech-models-voice-agent-sdk/
+logoDomain: mistral.ai
 sponsored: false
 ---
 
