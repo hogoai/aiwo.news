@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../consts';
+---
+
+<Base title="About" description={SITE.description}>
+  <div class="prose">
+    <h1>About aiwo.news</h1>
+    <p>
+      aiwo.news covers the AI industry in China, Europe and the United States in English: new
+      models, products, funding, research and regulation, plus a directory of AI tools with the
+      facts that matter.
+    </p>
+    <p>
+      English-language coverage of China’s AI companies is often thin or late. We want to close
+      that gap and put developments from all three regions side by side.
+    </p>
+
+    <h2>Editorial standards</h2>
+    <ul>
+      <li>Every article links to its sources.</li>
+      <li>Paid content is always labelled <strong>Sponsored</strong> and kept separate from independent reporting.</li>
+      <li>We correct errors openly. Spotted one? Contact us below.</li>
+    </ul>
+
+    <h2 id="impressum">Impressum</h2>
+    <!-- TODO: Pflichtangaben nach § 5 DDG (Name, Anschrift, E-Mail) und ggf. § 18 MStV vor dem Launch eintragen -->
+    <p>
+      [Name]<br />
+      [Street and number]<br />
+      [Postcode] Dessau-Roßlau, Germany<br />
+      Email: [contact@aiwo.news]
+    </p>
+    <p class="meta">Responsible for content according to § 18 (2) MStV: [Name, address as above]</p>
+  </div>
+</Base>

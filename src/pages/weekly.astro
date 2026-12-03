@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import ArticleList from '../components/ArticleList.astro';
+import { getArticles } from '../lib/content';
+
+const entries = await getArticles('weekly');
+---
+
+<Base title="Weekly" description="A weekly roundup of the most important AI news from China, Europe and the US.">
+  <h1>Weekly</h1>
+  <p class="lead">The week in AI across China, Europe and the US, in one read.</p>
+  <ArticleList entries={entries} empty="The first weekly roundup is coming soon." />
+</Base>

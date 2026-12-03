@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleList from '../../components/ArticleList.astro';
+import { CATEGORIES, REGIONS, label } from '../../consts';
+import { getArticles } from '../../lib/content';
+
+export function getStaticPaths() {
+  return CATEGORIES.map((category) => ({ params: { category } }));
+}
+
+const { category } = Astro.params as { category: string };
+const name = label(category);
+const entries = (await getArticles()).filter((a) => a.data.category === category);
+---
+
+<Base title={`AI ${name}`} description={`AI ${name.toLowerCase()} news from China, Europe and the US.`}>
+  <h1>{name}</h1>
+  <p class="lead">AI {name.toLowerCase()} coverage from China, Europe and the US.</p>
+  <div class="badges" style="margin-bottom:24px">
+    {REGIONS.filter((r) => r !== 'global').map((r) => (
+      <a class="badge muted" href={`/region/${r}/`}>{label(r)}</a>
+    ))}
+  </div>
+  <ArticleList entries={entries} />
+</Base>

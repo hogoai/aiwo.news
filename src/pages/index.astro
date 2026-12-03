@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import ArticleList from '../components/ArticleList.astro';
+import ToolCard from '../components/ToolCard.astro';
+import { SITE, REGIONS, label } from '../consts';
+import { getArticles, getTools } from '../lib/content';
+
+const articles = await getArticles();
+const latest = articles.filter((a) => a.data.kind === 'news').slice(0, 9);
+const reviews = articles.filter((a) => a.data.kind === 'review').slice(0, 3);
+const weekly = articles.find((a) => a.data.kind === 'weekly');
+const tools = (await getTools()).slice(0, 6);
+const regions = REGIONS.filter((r) => r !== 'global');
+---
+
+<Base>
+  <section class="hero">
+    <h1>{SITE.tagline}</h1>
+    <p class="lead">{SITE.description}</p>
+    <div class="badges">
+      {regions.map((r) => <a class="badge" href={`/region/${r}/`}>{label(r)}</a>)}
+      <a class="badge muted" href="/tools/">Tool directory</a>
+    </div>
+  </section>
+
+  {weekly && (
+    <section class="weekly-teaser card">
+      <span class="badge">Weekly</span>
+      <h3><a href={`/news/${weekly.id}/`}>{weekly.data.title}</a></h3>
+      <p>{weekly.data.description}</p>
+    </section>
+  )}
+
+  <h2>Latest news</h2>
+  <ArticleList entries={latest} />
+  <p><a href="/news/">All news →</a></p>
+
+  {reviews.length > 0 && (
+    <>
+      <h2>Reviews</h2>
+      <ArticleList entries={reviews} />
+    </>
+  )}
+
+  <h2>AI tools</h2>
+  {tools.length ? (
+    <div class="grid">{tools.map((t) => <ToolCard tool={t} />)}</div>
+  ) : (
+    <p class="empty">The tool directory is coming soon.</p>
+  )}
+  <p><a href="/tools/">Browse the tool directory →</a></p>
+</Base>
+
+<style>
+  .hero { padding: 20px 0 8px; }
+  .weekly-teaser { margin-top: 28px; border-color: var(--green); background: var(--green-light); }
+</style>

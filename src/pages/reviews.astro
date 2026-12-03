@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import ArticleList from '../components/ArticleList.astro';
+import { getArticles } from '../lib/content';
+
+const entries = await getArticles('review');
+---
+
+<Base title="Reviews" description="Hands-on reviews of AI tools from China, Europe and the US.">
+  <h1>Reviews</h1>
+  <p class="lead">Hands-on reviews of AI tools from China, Europe and the US.</p>
+  <ArticleList entries={entries} empty="The first reviews are on their way." />
+</Base>

@@ -1,0 +1,59 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import ArticleList from '../../components/ArticleList.astro';
+import { label, tagSlug, formatDate } from '../../consts';
+import { getArticles, getTools } from '../../lib/content';
+
+export async function getStaticPaths() {
+  const tools = await getTools();
+  return tools.map((tool) => ({ params: { slug: tool.id }, props: { tool } }));
+}
+
+const { tool } = Astro.props;
+const { Content } = await render(tool);
+const d = tool.data;
+const related = (await getArticles()).filter((a) => a.data.tools.includes(tool.id));
+---
+
+<Base title={`${d.name} — ${label(d.category)} AI tool`} description={d.description}>
+  <p class="meta"><a href="/tools/">Tools</a> / {label(d.category)}</p>
+  <h1>{d.name}</h1>
+  <p class="lead">{d.description}</p>
+  {d.sponsored && <p><span class="badge sponsored">Sponsored</span></p>}
+
+  <table class="facts">
+    <tbody>
+      <tr><th>Company</th><td>{d.company}</td></tr>
+      <tr><th>Country</th><td>{d.country}</td></tr>
+      <tr><th>Category</th><td>{label(d.category)}</td></tr>
+      <tr><th>Pricing</th><td>{label(d.pricing)}</td></tr>
+      <tr><th>Platforms</th><td>{d.platforms.map(label).join(', ')}</td></tr>
+      <tr><th>Website</th><td><a href={d.website} rel="noopener" target="_blank">{d.website.replace(/^https?:\/\//, '')}</a></td></tr>
+      <tr><th>Facts checked</th><td>{formatDate(d.updated)}</td></tr>
+    </tbody>
+  </table>
+
+  <div class="prose">
+    <Content />
+  </div>
+
+  {d.tags.length > 0 && (
+    <ul class="tag-list">
+      {d.tags.map((t) => <li><a href={`/tags/${tagSlug(t)}/`}>{t}</a></li>)}
+    </ul>
+  )}
+
+  {related.length > 0 && (
+    <>
+      <h2>Related coverage</h2>
+      <ArticleList entries={related} />
+    </>
+  )}
+</Base>
+
+<style>
+  .facts { border-collapse: collapse; margin: 8px 0 28px; min-width: min(100%, 460px); }
+  .facts th, .facts td { text-align: left; padding: 8px 14px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .facts th { color: var(--muted); font-weight: 500; width: 140px; }
+</style>
