@@ -8,7 +8,7 @@ tags: [China Telecom, Huawei, Ascend, open source, chips]
 sources:
   - https://scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs
   - https://www.huaweicentral.com/china-trains-another-ai-model-on-8192-huawei-chips/amp/
-logoDomain: chinatelecom.com.cn
+logoDomain: chinatelecomglobal.com
 sponsored: false
 ---
 

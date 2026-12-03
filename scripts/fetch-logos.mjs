@@ -4,8 +4,8 @@
 // Order of sources for each domain:
 //   1. Manual file from the company's press kit: public/logos/<domain>.svg|.png  (always wins, never overwritten)
 //   2. The company's own app icon: https://<domain>/apple-touch-icon.png
-//   3. Google's favicon service for the domain (256 px)
-// Only PNGs at least 64 px wide are accepted; otherwise the site shows a monogram tile.
+//   3. Google's favicon services for the domain (up to 256 px)
+// Only PNGs at least 48 px wide are accepted; otherwise the site shows a monogram tile.
 // Network errors never fail the build.
 
 import { readdir, readFile, writeFile, access } from 'node:fs/promises';
@@ -52,7 +52,7 @@ async function tryFetch(url) {
     const res = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(8000), headers: { 'User-Agent': 'aiwo.news logo fetcher (+https://aiwo.news)' } });
     if (!res.ok) return null;
     const buf = Buffer.from(await res.arrayBuffer());
-    return pngWidth(buf) >= 64 ? buf : null;
+    return pngWidth(buf) >= 48 ? buf : null;
   } catch {
     return null;
   }
@@ -63,8 +63,11 @@ let ok = 0;
 for (const d of domains) {
   if ((await exists(path.join(MANUAL, `${d}.svg`))) || (await exists(path.join(MANUAL, `${d}.png`)))) { ok++; continue; }
   const target = path.join(OUT, `${d}.png`);
+  const site = encodeURIComponent(`https://${d}`);
   const buf =
     (await tryFetch(`https://${d}/apple-touch-icon.png`)) ??
+    (d.split('.').length === 2 ? await tryFetch(`https://www.${d}/apple-touch-icon.png`) : null) ??
+    (await tryFetch(`https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=${site}&size=256`)) ??
     (await tryFetch(`https://www.google.com/s2/favicons?domain=${encodeURIComponent(d)}&sz=256`));
   if (buf) {
     await writeFile(target, buf);
