@@ -11,6 +11,7 @@ sources:
   - https://dev.to/techsifted/flux-ai-pricing-2026-api-costs-hosted-platform-rates-and-free-options-1ol1
   - https://www.scopeful.org/tools/flux
 tools: [flux]
+logoDomain: bfl.ai
 sponsored: false
 ---
 

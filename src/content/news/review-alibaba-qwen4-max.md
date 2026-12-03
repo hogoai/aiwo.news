@@ -11,6 +11,7 @@ sources:
   - https://www.siliconreport.com/alibaba-launches-closed-weight-flagship-ai-model-qwen4-max
   - https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/
 tools: [qwen]
+logoDomain: qwen.ai
 sponsored: false
 ---
 

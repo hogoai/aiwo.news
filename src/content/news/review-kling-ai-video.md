@@ -11,6 +11,7 @@ sources:
   - https://www.zemith.com/learn/kling-pricing
   - https://www.photonpay.com/hk/blog/article/kling-ai-pricing
 tools: [kling]
+logoDomain: kling.ai
 sponsored: false
 ---
 

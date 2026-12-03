@@ -11,6 +11,7 @@ sources:
   - https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5
   - https://the-decoder.com/mistrals-new-flagship-medium-3-5-folds-chat-reasoning-and-code-into-one-model/
 tools: [le-chat]
+logoDomain: mistral.ai
 sponsored: false
 ---
 

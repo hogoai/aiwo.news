@@ -17,6 +17,7 @@ const news = defineCollection({
     tags: z.array(z.string()).default([]),
     sources: z.array(z.string().url()).min(1), // every piece must cite at least one source
     tools: z.array(z.string()).default([]), // ids of related tool pages, e.g. [deepseek]
+    logoDomain: z.string().optional(), // company website domain (e.g. nvidia.com): shows the company logo on the cover
     image: z.string().optional(), // optional own/licensed image (e.g. /images/x.jpg); otherwise a generated cover is shown
     imageAlt: z.string().optional(),
     imageCredit: z.string().optional(), // required in practice when using a third-party image with a free licence
@@ -41,6 +42,7 @@ const tools = defineCollection({
     platforms: z.array(z.enum(PLATFORMS)).min(1),
     tags: z.array(z.string()).default([]),
     updated: z.coerce.date(), // date the facts on this page were last checked
+    logoDomain: z.string().optional(), // domain to take the logo from, if different from the website's
     logo: z.string().optional(), // official logo file, e.g. /logos/x.svg (only from the company's press kit / with permission)
     sponsored: z.boolean().default(false), // paid listing → "Sponsored" label
     affiliated: z.boolean().default(false), // our own / related product → "Our product" disclosure

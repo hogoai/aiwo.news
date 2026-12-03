@@ -9,6 +9,7 @@ sources:
   - https://www.neoteo.com/en/anthropic-delays-next-models-pretraining-to-strengthen-safeguards
   - https://gagadget.com/en/736524-anthropic-delays-training-of-its-next-ai-model-by-six-weeks-amp/
   - https://www.adn.com/nation-world/2026/11/30/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/
+logoDomain: anthropic.com
 sponsored: false
 ---
 

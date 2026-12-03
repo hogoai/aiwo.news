@@ -10,6 +10,7 @@ sources:
   - https://thenewstack.io/nvidias-best-model-is-now-live/
   - https://www.deeplearning.ai/the-batch/nvidias-nemotron-goes-big
   - https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries
+logoDomain: nvidia.com
 sponsored: false
 ---
 

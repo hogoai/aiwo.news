@@ -11,6 +11,7 @@ sources:
   - https://go-cloud.io/blogs/page/9/?e-page-5a14f835=5
   - https://codegen.com/?p=22004
 tools: [cursor]
+logoDomain: cursor.com
 sponsored: false
 ---
 

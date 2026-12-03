@@ -9,6 +9,7 @@ sources:
   - https://alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max
   - https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/
   - https://thenewstack.io/qwen4-max-alibaba-open-weights/?p=22843746
+logoDomain: qwen.ai
 sponsored: false
 ---
 

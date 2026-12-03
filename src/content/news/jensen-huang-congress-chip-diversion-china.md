@@ -9,6 +9,7 @@ sources:
   - https://gvwire.com/2026/12/01/jensen-huang-tells-lawmakers-nvidia-broke-no-laws/
   - https://hothardware.com/news/what-nvidia-ceo-huang-told-congress-about-china-chips-and-spy-claims
   - https://www.cityam.com/?p=2485367
+logoDomain: nvidia.com
 sponsored: false
 ---
 

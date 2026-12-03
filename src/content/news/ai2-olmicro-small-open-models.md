@@ -8,6 +8,7 @@ tags: [Ai2, open source, small models]
 sources:
   - https://www.unite.ai/?p=539030
   - https://letsdatascience.com/news/ai2-releases-olmicro-five-fully-open-small-hybrid-language-m-d4657393
+logoDomain: allenai.org
 sponsored: false
 ---
 

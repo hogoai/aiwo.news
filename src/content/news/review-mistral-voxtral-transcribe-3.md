@@ -10,6 +10,7 @@ sources:
   - https://www.marktechpost.com/2026/10/20/mistral-voxtral-3-speech-models-voice-agent-sdk/
   - https://techenclave.com/news/items/mistral-launches-voxtral-3-speech-models-and-a-voice-agent-sdk
   - https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/
+logoDomain: mistral.ai
 sponsored: false
 ---
 

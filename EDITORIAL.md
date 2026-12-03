@@ -27,7 +27,20 @@ Many English AI news sites exist; covering all three regions side by side is our
 - Structure: short news lead → key facts → "Why it matters".
 - Write in our own words. No copied paragraphs, quotes under 15 words, one quote per source at most.
 - Images: generated cover art by default. Own photos or licensed images only, with `imageCredit`.
-  Company logos only from official press kits.
+- Company logos: for company news and reviews set `logoDomain` (e.g. `nvidia.com`); the logo appears as an
+  avatar on the cover. Tools use the domain of their `website` automatically. Not for stories about
+  governments or public bodies (no state emblems).
+
+## Logo sources (in order)
+1. **Official press / brand kit**: download the logo from the company's press or brand page and save it as
+   `public/logos/<domain>.svg` or `.png`. Always preferred; follow the company's brand guidelines.
+2. **The company's own app icon** (`https://<domain>/apple-touch-icon.png`), downloaded automatically at build time.
+3. **Google's favicon service** for the domain as a fallback, also downloaded at build time.
+
+Automatic logos are stored in `public/logos/auto/` during the build and served from aiwo.news itself, so
+visitors' browsers never contact third-party logo services (GDPR). Logos are used only to identify the
+company being reported on, never to suggest endorsement. If a company asks us to change or remove its logo,
+we do so promptly.
 
 ## 3. Our own products
 There is no separate "Our AI Products" section. Our own products go through the normal content system:

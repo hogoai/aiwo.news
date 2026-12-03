@@ -27,8 +27,8 @@ const regions = [
   ...region,
   entries: news.filter((article) => article.data.region === region.slug && !shown.has(article.id)).slice(0, 2),
 }));
-regions.forEach((region) => region.entries.forEach((article) => shown.add(article.id)));
-const latest = news.filter((article) => !shown.has(article.id)).slice(0, 6);
+// Latest News: the six most recent stories after the Top Stories (may also appear as a headline in a region column)
+const latest = news.filter((article) => !topStories.some((top) => top.id === article.id)).slice(0, 6);
 ---
 
 <Base title="Global AI Intelligence" description="AI news, tools and insights from China, Europe and the United States — in English.">
