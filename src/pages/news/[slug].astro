@@ -5,6 +5,8 @@ import ToolCard from '../../components/ToolCard.astro';
 import Cover from '../../components/Cover.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import { logoFor } from '../../lib/logo';
+import { relatedArticles } from '../../lib/related';
+import ArticleList from '../../components/ArticleList.astro';
 import { SITE, label, tagSlug, formatDate } from '../../consts';
 import { getArticles, getTools } from '../../lib/content';
 
@@ -44,6 +46,7 @@ const jsonLd = [
   },
 ];
 const relatedTools = (await getTools()).filter((t) => d.tools.includes(t.id));
+const relatedNews = relatedArticles(entry, await getArticles(), 3);
 const hostname = (url: string) => {
   try {
     return new URL(url).hostname.replace(/^www\./, '');
@@ -113,6 +116,13 @@ const hostname = (url: string) => {
       <section>
         <h2>Tools mentioned</h2>
         <div class="grid">{relatedTools.map((t) => <ToolCard tool={t} />)}</div>
+      </section>
+    )}
+
+    {relatedNews.length > 0 && (
+      <section class="related-news">
+        <h2>Related stories</h2>
+        <ArticleList entries={relatedNews} />
       </section>
     )}
   </article>
