@@ -13,8 +13,8 @@ updated: 2026-12-03
 sponsored: false
 ---
 
-> **Sample tool page.** Check pricing and platforms before launch.
+Le Chat is the assistant from Mistral AI, Europe's best-known AI model developer, founded in Paris in 2023. It handles everyday questions, writing, research and longer work tasks, and runs on Mistral's own models.
 
-Le Chat is Mistral AI's assistant for everyday questions, writing and research, available on the web and on mobile, with free and paid tiers.
+**Good for:** users and companies that prefer a European provider, multilingual European use and teams with data-location requirements.
 
-**Good for:** users who prefer a European provider.
+**Keep in mind:** advanced features and higher limits require a paid plan.
