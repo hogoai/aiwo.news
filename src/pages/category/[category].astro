@@ -18,7 +18,7 @@ const entries = (await getArticles()).filter((a) => a.data.category === category
   <p class="lead">AI {name.toLowerCase()} coverage from China, Europe and the US.</p>
   <div class="badges" style="margin-bottom:24px">
     {REGIONS.filter((r) => r !== 'global').map((r) => (
-      <a class="badge muted" href={`/region/${r}/`}>{label(r)}</a>
+      <a class:list={['badge', r]} href={`/region/${r}/`}>{label(r)}</a>
     ))}
   </div>
   <ArticleList entries={entries} />

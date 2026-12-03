@@ -26,9 +26,9 @@ const hostname = (url: string) => {
 <Base title={d.title} description={d.description}>
   <article class="article">
     <div class="badges">
-      {d.kind !== 'news' && <span class="badge">{label(d.kind)}</span>}
+      {d.kind !== 'news' && <span class="badge kind">{label(d.kind)}</span>}
+      <a class:list={['badge', d.region]} href={`/region/${d.region}/`}>{label(d.region)}</a>
       <a class="badge" href={`/category/${d.category}/`}>{label(d.category)}</a>
-      <a class="badge muted" href={`/region/${d.region}/`}>{label(d.region)}</a>
       {d.sponsored && <span class="badge sponsored">Sponsored</span>}
     </div>
     <h1>{d.title}</h1>
@@ -76,5 +76,5 @@ const hostname = (url: string) => {
 <style>
   .article h1 { margin-top: 14px; }
   .sources ul { padding-left: 20px; }
-  .sponsored-note { background: var(--amber-bg); color: var(--amber); padding: 12px 16px; border-radius: var(--radius); max-width: 720px; }
+  .sponsored-note { background: var(--spon-bg); color: var(--spon); padding: 12px 16px; border-radius: var(--radius); max-width: 720px; }
 </style>

@@ -17,11 +17,12 @@ const d = tool.data;
   data-platforms={d.platforms.join(' ')}
 >
   <div class="badges">
+    <span class:list={['badge', d.region]}>{d.country}</span>
     <span class="badge">{label(d.category)}</span>
     <span class="badge muted">{label(d.pricing)}</span>
     {d.sponsored && <span class="badge sponsored">Sponsored</span>}
   </div>
   <h3><a href={`/tools/${tool.id}/`}>{d.name}</a></h3>
   <p>{d.description}</p>
-  <span class="meta">{d.company} · {d.country} · {d.platforms.map(label).join(', ')}</span>
+  <span class="meta">{d.company} · {d.platforms.map(label).join(', ')}</span>
 </article>

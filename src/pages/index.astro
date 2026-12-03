@@ -1,57 +1,69 @@
 ---
 import Base from '../layouts/Base.astro';
+import ArticleCard from '../components/ArticleCard.astro';
 import ArticleList from '../components/ArticleList.astro';
 import ToolCard from '../components/ToolCard.astro';
-import { SITE, REGIONS, label } from '../consts';
+import { SITE } from '../consts';
 import { getArticles, getTools } from '../lib/content';
 
 const articles = await getArticles();
-const latest = articles.filter((a) => a.data.kind === 'news').slice(0, 9);
+const news = articles.filter((a) => a.data.kind === 'news');
+const [leadStory, ...latest] = news.slice(0, 10);
 const reviews = articles.filter((a) => a.data.kind === 'review').slice(0, 3);
 const weekly = articles.find((a) => a.data.kind === 'weekly');
 const tools = (await getTools()).slice(0, 6);
-const regions = REGIONS.filter((r) => r !== 'global');
 ---
 
 <Base>
-  <section class="hero">
-    <h1>{SITE.tagline}</h1>
+  <section class="hero bleed">
+    <h1>AI from China, Europe &amp; the US — <em>in English</em></h1>
     <p class="lead">{SITE.description}</p>
-    <div class="badges">
-      {regions.map((r) => <a class="badge" href={`/region/${r}/`}>{label(r)}</a>)}
-      <a class="badge muted" href="/tools/">Tool directory</a>
+    <div class="hero-links">
+      <a href="/region/china/"><span class="dot china"></span>China</a>
+      <a href="/region/europe/"><span class="dot europe"></span>Europe</a>
+      <a href="/region/us/"><span class="dot us"></span>US</a>
+      <a class="primary" href="/tools/">Explore AI tools →</a>
     </div>
   </section>
 
   {weekly && (
-    <section class="weekly-teaser card">
-      <span class="badge">Weekly</span>
+    <section class="card weekly-teaser">
+      <div class="badges"><span class="badge kind">Weekly</span></div>
       <h3><a href={`/news/${weekly.id}/`}>{weekly.data.title}</a></h3>
       <p>{weekly.data.description}</p>
     </section>
   )}
 
-  <h2>Latest news</h2>
-  <ArticleList entries={latest} />
-  <p><a href="/news/">All news →</a></p>
+  <div class="section-head">
+    <h2>Latest news</h2>
+    <a href="/news/">All news →</a>
+  </div>
+  {leadStory ? (
+    <div class="grid">
+      <ArticleCard entry={leadStory} lead />
+      {latest.map((entry) => <ArticleCard entry={entry} />)}
+    </div>
+  ) : (
+    <p class="empty">No articles yet — check back soon.</p>
+  )}
 
   {reviews.length > 0 && (
     <>
-      <h2>Reviews</h2>
+      <div class="section-head">
+        <h2>Reviews</h2>
+        <a href="/reviews/">All reviews →</a>
+      </div>
       <ArticleList entries={reviews} />
     </>
   )}
 
-  <h2>AI tools</h2>
+  <div class="section-head">
+    <h2>AI tools</h2>
+    <a href="/tools/">Tool directory →</a>
+  </div>
   {tools.length ? (
     <div class="grid">{tools.map((t) => <ToolCard tool={t} />)}</div>
   ) : (
     <p class="empty">The tool directory is coming soon.</p>
   )}
-  <p><a href="/tools/">Browse the tool directory →</a></p>
 </Base>
-
-<style>
-  .hero { padding: 20px 0 8px; }
-  .weekly-teaser { margin-top: 28px; border-color: var(--green); background: var(--green-light); }
-</style>

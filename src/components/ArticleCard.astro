@@ -4,16 +4,17 @@ import { label, formatDate } from '../consts';
 
 interface Props {
   entry: CollectionEntry<'news'>;
+  lead?: boolean; // large featured card spanning the full row
 }
-const { entry } = Astro.props;
+const { entry, lead = false } = Astro.props;
 const d = entry.data;
 ---
 
-<article class="card">
+<article class:list={['card', { lead }]}>
   <div class="badges">
-    {d.kind !== 'news' && <span class="badge">{label(d.kind)}</span>}
+    {d.kind !== 'news' && <span class="badge kind">{label(d.kind)}</span>}
+    <a class:list={['badge', d.region]} href={`/region/${d.region}/`}>{label(d.region)}</a>
     <a class="badge" href={`/category/${d.category}/`}>{label(d.category)}</a>
-    <a class="badge muted" href={`/region/${d.region}/`}>{label(d.region)}</a>
     {d.sponsored && <span class="badge sponsored">Sponsored</span>}
   </div>
   <h3><a href={`/news/${entry.id}/`}>{d.title}</a></h3>
