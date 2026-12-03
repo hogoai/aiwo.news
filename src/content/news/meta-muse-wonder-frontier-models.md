@@ -9,7 +9,7 @@ sources:
   - https://digitaltrends.com/computing/meta-goes-toe-to-toe-with-the-big-boys-with-muse-wonder-ai-models/
   - https://www.chinadailyhk.com/article/641015
   - https://techcrunch.com/2026/04/08/meta-debuts-the-muse-spark-model-in-a-ground-up-overhaul-of-its-ai/
-logoDomain: meta.com
+logoDomain: about.meta.com
 sponsored: false
 ---
 
