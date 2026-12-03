@@ -17,6 +17,9 @@ const news = defineCollection({
     tags: z.array(z.string()).default([]),
     sources: z.array(z.string().url()).min(1), // every piece must cite at least one source
     tools: z.array(z.string()).default([]), // ids of related tool pages, e.g. [deepseek]
+    image: z.string().optional(), // optional own/licensed image (e.g. /images/x.jpg); otherwise a generated cover is shown
+    imageAlt: z.string().optional(),
+    imageCredit: z.string().optional(), // required in practice when using a third-party image with a free licence
     sponsored: z.boolean().default(false), // true → "Sponsored" label (German ad-labelling rules)
     draft: z.boolean().default(false), // true → not published
   }),
