@@ -5,11 +5,44 @@ export const SITE = {
     'AI from China, Europe & the US — in English. News, analysis and tool guides on the global AI industry.',
 };
 
-// Article types: regular news, hands-on reviews, weekly roundups
-export const KINDS = ['news', 'review', 'weekly'] as const;
+// Article types: regular news, product launches, hands-on reviews, weekly roundups
+export const KINDS = ['news', 'launch', 'review', 'weekly'] as const;
 
 // News topics
-export const CATEGORIES = ['models', 'products', 'funding', 'policy', 'research'] as const;
+export const CATEGORIES = [
+  'models',
+  'products',
+  'robotics', // robots, embodied and physical AI
+  'industry', // industrial AI, AI in manufacturing and engineering
+  'compute', // chips, data centres, AI infrastructure
+  'funding',
+  'policy',
+  'research',
+] as const;
+
+// Editorial focus per region (see EDITORIAL.md). Shown on the homepage and region pages.
+export const REGION_FOCUS: Record<string, { name: string; focus: string; intro: string }> = {
+  china: {
+    name: 'China',
+    focus: 'Large models, robotics, AI applications and industry development.',
+    intro: 'China’s AI companies in English: large models, robotics, AI applications and how the industry is developing.',
+  },
+  europe: {
+    name: 'Europe',
+    focus: 'Industrial AI, physical AI, AI regulation and tech start-ups.',
+    intro: 'Europe’s AI story: industrial and physical AI, AI regulation such as the EU AI Act, and the start-ups behind them.',
+  },
+  us: {
+    name: 'United States',
+    focus: 'Frontier models, compute, AI investment and technical innovation.',
+    intro: 'The US AI industry: frontier models, compute and chips, AI investment and technical breakthroughs.',
+  },
+  global: {
+    name: 'Global',
+    focus: 'AI tools, product launches and technology trends.',
+    intro: 'Cross-border coverage: AI tools, product launches, technology trends and our weekly roundup.',
+  },
+};
 
 // Regions ("global" for cross-region pieces such as weekly roundups)
 export const REGIONS = ['china', 'europe', 'us', 'global'] as const;
@@ -34,6 +67,10 @@ const LABELS: Record<string, string> = {
   weekly: 'Weekly',
   models: 'Models',
   products: 'Products',
+  robotics: 'Robotics',
+  industry: 'Industrial AI',
+  compute: 'Compute & Chips',
+  launch: 'Product Launch',
   funding: 'Funding',
   policy: 'Policy',
   research: 'Research',

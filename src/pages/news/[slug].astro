@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ToolCard from '../../components/ToolCard.astro';
 import Cover from '../../components/Cover.astro';
+import AdSlot from '../../components/AdSlot.astro';
 import { label, tagSlug, formatDate } from '../../consts';
 import { getArticles, getTools } from '../../lib/content';
 
@@ -31,6 +32,7 @@ const hostname = (url: string) => {
       <a class:list={['badge', d.region]} href={`/region/${d.region}/`}>{label(d.region)}</a>
       <a class="badge" href={`/category/${d.category}/`}>{label(d.category)}</a>
       {d.sponsored && <span class="badge sponsored">Sponsored</span>}
+      {d.affiliated && <span class="badge affiliated">Own product</span>}
     </div>
     <h1>{d.title}</h1>
     <p class="lead">{d.description}</p>
@@ -45,6 +47,13 @@ const hostname = (url: string) => {
       <p class="sponsored-note">
         <strong>Sponsored content.</strong> This article was paid for by a third party. It is
         marked as advertising in line with German and EU law.
+      </p>
+    )}
+
+    {d.affiliated && (
+      <p class="disclosure-note">
+        <strong>Disclosure:</strong> this article covers a product made by aiwo.news or a company
+        related to it. We report on it by the same standards as any other product.
       </p>
     )}
 
@@ -69,6 +78,8 @@ const hostname = (url: string) => {
         </ul>
       </section>
     )}
+
+    <AdSlot placement="article" />
 
     {relatedTools.length > 0 && (
       <section>

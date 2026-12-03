@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import ArticleList from '../components/ArticleList.astro';
+import { getArticles } from '../lib/content';
+
+const entries = await getArticles('launch');
+---
+
+<Base title="Product Launches" description="New AI products and tools from China, Europe and the US.">
+  <h1>Product Launches</h1>
+  <p class="lead">New AI products and tools from China, Europe and the US, introduced when they go live.</p>
+  <ArticleList entries={entries} empty="The first launch stories are on their way." />
+</Base>

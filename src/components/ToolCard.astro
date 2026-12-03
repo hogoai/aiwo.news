@@ -26,6 +26,7 @@ const d = tool.data;
     <span class="badge">{label(d.category)}</span>
     <span class="badge muted">{label(d.pricing)}</span>
     {d.sponsored && <span class="badge sponsored">Sponsored</span>}
+    {d.affiliated && <span class="badge affiliated">Our product</span>}
   </div>
   <p>{d.description}</p>
   <span class="meta">{d.company} · {d.platforms.map(label).join(', ')}</span>
