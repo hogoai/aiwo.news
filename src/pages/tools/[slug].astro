@@ -25,6 +25,9 @@ const related = (await getArticles()).filter((a) => a.data.tools.includes(tool.i
   </div>
   <p class="lead">{d.description}</p>
   {d.sponsored && <p><span class="badge sponsored">Sponsored</span></p>}
+  {d.affiliated && (
+    <p class="disclosure-note"><strong>Disclosure:</strong> this tool is made by aiwo.news or a company related to it. It is listed by the same standards as every other tool in the directory.</p>
+  )}
 
   <table class="facts">
     <tbody>

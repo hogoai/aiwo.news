@@ -68,6 +68,53 @@ function motif(category: string, rnd: () => number, accent: string) {
       out.push(`<ellipse cx="900" cy="315" rx="210" ry="90" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2" transform="rotate(${(-20 + rnd() * 40).toFixed(0)} 900 315)"/>`);
       break;
     }
+    case 'compute': {
+      // chip: die with pins and a grid of cores
+      const cx = 820 + rnd() * 60, cy = 315, half = 170;
+      for (let i = 0; i < 9; i++) {
+        const o = -half + 30 + i * ((half * 2 - 60) / 8);
+        out.push(`<line x1="${cx + o}" y1="${cy - half - 40}" x2="${cx + o}" y2="${cy - half}" stroke="#fff" stroke-opacity=".45" stroke-width="5"/>`);
+        out.push(`<line x1="${cx + o}" y1="${cy + half}" x2="${cx + o}" y2="${cy + half + 40}" stroke="#fff" stroke-opacity=".45" stroke-width="5"/>`);
+        out.push(`<line x1="${cx - half - 40}" y1="${cy + o}" x2="${cx - half}" y2="${cy + o}" stroke="#fff" stroke-opacity=".45" stroke-width="5"/>`);
+        out.push(`<line x1="${cx + half}" y1="${cy + o}" x2="${cx + half + 40}" y2="${cy + o}" stroke="#fff" stroke-opacity=".45" stroke-width="5"/>`);
+      }
+      out.push(`<rect x="${cx - half}" y="${cy - half}" width="${half * 2}" height="${half * 2}" rx="26" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>`);
+      for (let r = 0; r < 4; r++)
+        for (let c = 0; c < 4; c++) {
+          const lit = rnd() > 0.7;
+          out.push(`<rect x="${cx - 120 + c * 62}" y="${cy - 120 + r * 62}" width="46" height="46" rx="8" fill="${lit ? LIME : accent}" fill-opacity="${lit ? 0.95 : 0.45}"/>`);
+        }
+      break;
+    }
+    case 'robotics': {
+      // jointed robot arm
+      const bx = 700 + rnd() * 60, by = 560;
+      const a1 = -1.2 - rnd() * 0.3, a2 = a1 + 1.1 + rnd() * 0.4, a3 = a2 + 0.7;
+      const j1 = [bx + Math.cos(a1) * 230, by + Math.sin(a1) * 230];
+      const j2 = [j1[0]! + Math.cos(a2) * 190, j1[1]! + Math.sin(a2) * 190];
+      const j3 = [j2[0]! + Math.cos(a3) * 90, j2[1]! + Math.sin(a3) * 90];
+      out.push(`<rect x="${bx - 90}" y="${by - 10}" width="180" height="40" rx="14" fill="#fff" fill-opacity=".25"/>`);
+      out.push(`<path d="M ${bx} ${by} L ${j1[0]!.toFixed(0)} ${j1[1]!.toFixed(0)} L ${j2[0]!.toFixed(0)} ${j2[1]!.toFixed(0)} L ${j3[0]!.toFixed(0)} ${j3[1]!.toFixed(0)}" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>`);
+      [[bx, by], j1, j2].forEach(([x, y], i) => out.push(`<circle cx="${x!.toFixed(0)}" cy="${y!.toFixed(0)}" r="${26 - i * 4}" fill="${i === 1 ? LIME : accent}"/>`));
+      out.push(`<circle cx="${j3[0]!.toFixed(0)}" cy="${j3[1]!.toFixed(0)}" r="16" fill="none" stroke="${LIME}" stroke-width="6"/>`);
+      break;
+    }
+    case 'industry': {
+      // interlocking gears
+      const gear = (x: number, y: number, r: number, teeth: number, fill: string, op: number) => {
+        let d = '';
+        for (let i = 0; i < teeth * 2; i++) {
+          const ang = (i / (teeth * 2)) * Math.PI * 2;
+          const rr = i % 2 ? r : r + r * 0.16;
+          d += `${i ? 'L' : 'M'} ${(x + Math.cos(ang) * rr).toFixed(1)} ${(y + Math.sin(ang) * rr).toFixed(1)} `;
+        }
+        out.push(`<path d="${d}Z" fill="${fill}" fill-opacity="${op}"/><circle cx="${x}" cy="${y}" r="${(r * 0.35).toFixed(0)}" fill="${BRAND}"/>`);
+      };
+      gear(760 + rnd() * 30, 300, 150, 12, '#fff', 0.22);
+      gear(990, 430, 95, 9, accent, 0.9);
+      gear(985, 180, 70, 8, LIME, 0.9);
+      break;
+    }
     case 'funding': {
       // rising bars
       const n = 8;

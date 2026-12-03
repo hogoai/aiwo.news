@@ -21,6 +21,7 @@ const news = defineCollection({
     imageAlt: z.string().optional(),
     imageCredit: z.string().optional(), // required in practice when using a third-party image with a free licence
     sponsored: z.boolean().default(false), // true → "Sponsored" label (German ad-labelling rules)
+    affiliated: z.boolean().default(false), // true → about our own / related product: shows a disclosure
     draft: z.boolean().default(false), // true → not published
   }),
 });
@@ -41,7 +42,9 @@ const tools = defineCollection({
     tags: z.array(z.string()).default([]),
     updated: z.coerce.date(), // date the facts on this page were last checked
     logo: z.string().optional(), // official logo file, e.g. /logos/x.svg (only from the company's press kit / with permission)
-    sponsored: z.boolean().default(false),
+    sponsored: z.boolean().default(false), // paid listing → "Sponsored" label
+    affiliated: z.boolean().default(false), // our own / related product → "Our product" disclosure
+    featured: z.boolean().default(false), // shown first in "Discover AI Tools" on the homepage
     draft: z.boolean().default(false),
   }),
 });
