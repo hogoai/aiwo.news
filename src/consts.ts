@@ -1,8 +1,8 @@
 export const SITE = {
   title: 'aiwo.news',
-  tagline: 'AI from China, Europe & the US — in English',
+  tagline: 'AI World News',
   description:
-    'English-language news, analysis and tool guides on the AI industry in China, Europe and the United States.',
+    'AI from China, Europe & the US — in English. News, analysis and tool guides on the global AI industry.',
 };
 
 // Article types: regular news, hands-on reviews, weekly roundups
