@@ -1,5 +1,7 @@
 export const SITE = {
   title: 'aiwo.news',
+  url: 'https://aiwo.news',
+  email: 'hello@aiwo.news',
   tagline: 'AI World News',
   description:
     'AI from China, Europe & the US — in English. News, analysis and tool guides on the global AI industry.',

@@ -5,7 +5,7 @@ import ToolCard from '../../components/ToolCard.astro';
 import Cover from '../../components/Cover.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import { logoFor } from '../../lib/logo';
-import { label, tagSlug, formatDate } from '../../consts';
+import { SITE, label, tagSlug, formatDate } from '../../consts';
 import { getArticles, getTools } from '../../lib/content';
 
 export async function getStaticPaths() {
@@ -17,6 +17,32 @@ const { entry } = Astro.props;
 const { Content } = await render(entry);
 const d = entry.data;
 const logo = logoFor(d.logoDomain);
+const url = new URL(`/news/${entry.id}/`, Astro.site).toString();
+const jsonLd = [
+  {
+    '@type': 'NewsArticle',
+    headline: d.title,
+    description: d.description,
+    datePublished: d.date.toISOString(),
+    dateModified: d.date.toISOString(),
+    url,
+    mainEntityOfPage: url,
+    image: [new URL(d.image ?? '/og-default.jpg', Astro.site).toString()],
+    author: { '@type': 'Organization', name: 'aiwo.news', url: SITE.url },
+    publisher: { '@id': `${SITE.url}/#organization` },
+    articleSection: label(d.category),
+    keywords: d.tags.join(', '),
+    inLanguage: 'en',
+  },
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url },
+      { '@type': 'ListItem', position: 2, name: d.kind === 'review' ? 'Reviews' : 'News', item: `${SITE.url}/${d.kind === 'review' ? 'reviews' : 'news'}/` },
+      { '@type': 'ListItem', position: 3, name: d.title, item: url },
+    ],
+  },
+];
 const relatedTools = (await getTools()).filter((t) => d.tools.includes(t.id));
 const hostname = (url: string) => {
   try {
@@ -27,7 +53,7 @@ const hostname = (url: string) => {
 };
 ---
 
-<Base title={d.title} description={d.description}>
+<Base title={d.title} description={d.description} type="article" publishedTime={d.date} tags={d.tags} image={d.image} jsonLd={jsonLd}>
   <article class="article">
     <div class="badges">
       {d.kind !== 'news' && <span class="badge kind">{label(d.kind)}</span>}

@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import ArticleList from '../components/ArticleList.astro';
 import ToolCard from '../components/ToolCard.astro';
-import { formatDate, label, REGION_FOCUS } from '../consts';
+import { SITE, formatDate, label, REGION_FOCUS } from '../consts';
 import AdSlot from '../components/AdSlot.astro';
 import { getArticles, getTools } from '../lib/content';
 
@@ -31,7 +31,15 @@ const regions = [
 const latest = news.filter((article) => !topStories.some((top) => top.id === article.id)).slice(0, 6);
 ---
 
-<Base title="Global AI Intelligence" description="AI news, tools and insights from China, Europe and the United States — in English.">
+<Base jsonLd={{
+  '@type': 'WebSite',
+  '@id': `${SITE.url}/#website`,
+  name: 'aiwo.news — AI World News',
+  url: SITE.url,
+  inLanguage: 'en',
+  publisher: { '@id': `${SITE.url}/#organization` },
+  potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${SITE.url}/search/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' },
+}} title="Global AI Intelligence" description="AI news, tools and insights from China, Europe and the United States — in English.">
   <section class="hero bleed intelligence-hero">
     <p class="hero-kicker">Global AI Intelligence</p>
     <h1>The AI World,<br /><em>Beyond Borders.</em></h1>
