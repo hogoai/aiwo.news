@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import { label, formatDate } from '../consts';
+import Cover from './Cover.astro';
 
 interface Props {
   entry: CollectionEntry<'news'>;
@@ -11,6 +12,8 @@ const d = entry.data;
 ---
 
 <article class:list={['card', { lead }]}>
+  <Cover id={entry.id} category={d.category} region={d.region} image={d.image} alt={d.imageAlt} class="card-cover" />
+  <div class="card-body">
   <div class="badges">
     {d.kind !== 'news' && <span class="badge kind">{label(d.kind)}</span>}
     <a class:list={['badge', d.region]} href={`/region/${d.region}/`}>{label(d.region)}</a>
@@ -20,4 +23,5 @@ const d = entry.data;
   <h3><a href={`/news/${entry.id}/`}>{d.title}</a></h3>
   <p>{d.description}</p>
   <span class="meta">{formatDate(d.date)}</span>
+  </div>
 </article>
