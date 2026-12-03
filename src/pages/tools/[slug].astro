@@ -1,5 +1,6 @@
 ---
 import { domainOf } from '../../lib/logo';
+import { articlesForTool } from '../../lib/related';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ArticleList from '../../components/ArticleList.astro';
@@ -24,7 +25,7 @@ const jsonLd = {
   operatingSystem: d.platforms.map(label).join(', '),
   publisher: { '@type': 'Organization', name: d.company },
 };
-const related = (await getArticles()).filter((a) => a.data.tools.includes(tool.id));
+const related = articlesForTool(tool, await getArticles(), 6);
 ---
 
 <Base title={`${d.name} — ${label(d.category)} AI tool`} description={d.description} jsonLd={jsonLd}>
@@ -63,7 +64,7 @@ const related = (await getArticles()).filter((a) => a.data.tools.includes(tool.i
 
   {related.length > 0 && (
     <>
-      <h2>Related coverage</h2>
+      <h2>Related news</h2>
       <ArticleList entries={related} />
     </>
   )}
