@@ -13,8 +13,8 @@ updated: 2026-12-03
 sponsored: false
 ---
 
-> **Sample tool page.** Check pricing and platforms before launch.
+DeepSeek is a Hangzhou-based AI lab that drew global attention in January 2025 with its open-weights reasoning model R1. It offers a free chat assistant on the web and mobile, plus a usage-based API for developers, and releases many of its models as open weights.
 
-DeepSeek offers a free chat assistant on the web and mobile, plus a paid, usage-based API for developers. Several of its models are also released as open weights.
+**Good for:** reasoning-heavy questions, coding help, and developers looking for affordable API access or open models to self-host.
 
-**Good for:** reasoning-heavy questions, coding help, and developers looking for affordable API access.
+**Keep in mind:** the consumer app is hosted in China; companies with strict data rules often self-host the open models instead.

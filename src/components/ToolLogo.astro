@@ -1,0 +1,19 @@
+---
+// Shows the official logo if one has been added (from the company's press kit),
+// otherwise an original monogram tile in the region colour. No third-party artwork is copied.
+interface Props {
+  name: string;
+  region: string;
+  logo?: string;
+  size?: number;
+}
+const { name, region, logo, size = 48 } = Astro.props;
+const words = name.replace(/\(.*?\)/g, '').replace(/[^A-Za-z0-9 .]/g, ' ').trim().split(/\s+/);
+const initials = (words.length > 1 ? words[0][0] + words[1][0] : words[0].slice(0, 1)).toUpperCase();
+---
+
+{logo ? (
+  <img class="tool-logo" src={logo} alt={`${name} logo`} width={size} height={size} style={`--s:${size}px`} loading="lazy" />
+) : (
+  <span class:list={['tool-logo', 'mono', region]} style={`--s:${size}px`} aria-hidden="true">{initials}</span>
+)}

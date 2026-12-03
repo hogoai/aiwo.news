@@ -40,6 +40,7 @@ const tools = defineCollection({
     platforms: z.array(z.enum(PLATFORMS)).min(1),
     tags: z.array(z.string()).default([]),
     updated: z.coerce.date(), // date the facts on this page were last checked
+    logo: z.string().optional(), // official logo file, e.g. /logos/x.svg (only from the company's press kit / with permission)
     sponsored: z.boolean().default(false),
     draft: z.boolean().default(false),
   }),
