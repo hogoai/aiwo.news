@@ -82,3 +82,12 @@ npm run build    # output in dist/
 - Custom domain: `aiwo.news` (the `public/CNAME` file is already in place). Turn on "Enforce HTTPS".
 - DNS at Porkbun: A records for `aiwo.news` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`; CNAME `www` → `hogoai.github.io`
 - Before launch: fill in the Impressum on `src/pages/about.astro` and delete the `[Sample]` content.
+
+## SEO
+
+- `sitemap-index.xml` (auto) and `robots.txt`; `/search/` is `noindex` and excluded from the sitemap.
+- Structured data (JSON-LD): `NewsMediaOrganization` on every page, `WebSite` + `SearchAction` on the homepage,
+  `NewsArticle` + `BreadcrumbList` on articles, `SoftwareApplication` on tool pages.
+- Open Graph / Twitter cards with `public/og-default.jpg`; publisher logo `public/logo-512.png`.
+- After every deploy, all URLs are submitted to IndexNow (Bing, Yandex, Seznam…); key file in `public/`.
+- One-time: verify the domain in Google Search Console and Bing Webmaster Tools and submit `https://aiwo.news/sitemap-index.xml`.

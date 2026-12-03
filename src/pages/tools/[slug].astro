@@ -15,10 +15,19 @@ export async function getStaticPaths() {
 const { tool } = Astro.props;
 const { Content } = await render(tool);
 const d = tool.data;
+const jsonLd = {
+  '@type': 'SoftwareApplication',
+  name: d.name,
+  description: d.description,
+  url: d.website,
+  applicationCategory: `${label(d.category)} AI`,
+  operatingSystem: d.platforms.map(label).join(', '),
+  publisher: { '@type': 'Organization', name: d.company },
+};
 const related = (await getArticles()).filter((a) => a.data.tools.includes(tool.id));
 ---
 
-<Base title={`${d.name} — ${label(d.category)} AI tool`} description={d.description}>
+<Base title={`${d.name} — ${label(d.category)} AI tool`} description={d.description} jsonLd={jsonLd}>
   <p class="meta"><a href="/tools/">Tools</a> / {label(d.category)}</p>
   <div class="tool-title">
     <ToolLogo name={d.name} region={d.region} logo={d.logo} domain={d.logoDomain ?? domainOf(d.website)} size={72} />
