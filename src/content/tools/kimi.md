@@ -9,6 +9,7 @@ category: chat
 pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Moonshot AI, Kimi]
+logoDomain: moonshot.ai
 updated: 2026-12-03
 sponsored: false
 ---
