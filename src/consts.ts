@@ -101,6 +101,14 @@ const LABELS: Record<string, string> = {
 
 export const label = (key: string) => LABELS[key] ?? key;
 
+// "30 Nov – 4 Dec 2026" (same month: "7 – 11 Dec 2026"); used for weekly issues
+export const formatRange = (start: Date, end: Date) => {
+  const o = (opts: Intl.DateTimeFormatOptions) => ({ ...opts, timeZone: 'UTC' });
+  const sameMonth = start.getUTCMonth() === end.getUTCMonth() && start.getUTCFullYear() === end.getUTCFullYear();
+  const first = start.toLocaleDateString('en-GB', o(sameMonth ? { day: 'numeric' } : { day: 'numeric', month: 'short' }));
+  return `${first} – ${end.toLocaleDateString('en-GB', o({ day: 'numeric', month: 'short', year: 'numeric' }))}`;
+};
+
 export const tagSlug = (tag: string) =>
   tag
     .toLowerCase()

@@ -33,6 +33,14 @@ const news = defineCollection({
     verdict: z.string().optional(), // reviews: one- or two-sentence verdict
     pros: z.array(z.string()).default([]), // reviews
     cons: z.array(z.string()).default([]), // reviews
+
+    // ---- Weekly roundup extras (kind: weekly; see docs/article-template.md) ----
+    issue: z.number().int().positive().optional(), // running issue number, e.g. 1
+    weekStart: z.coerce.date().optional(), // first day covered (Monday)
+    weekEnd: z.coerce.date().optional(), // last day covered
+    picks: z
+      .array(z.object({ title: z.string(), href: z.string(), region: z.enum(REGIONS), summary: z.string() }))
+      .default([]), // "Top stories of the week": 5 picks, most important first, linking to our own reports
   }),
 });
 

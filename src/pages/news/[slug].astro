@@ -7,7 +7,7 @@ import ToolLogo from '../../components/ToolLogo.astro';
 import { logoFor, domainOf } from '../../lib/logo';
 import { relatedArticles } from '../../lib/related';
 import ArticleList from '../../components/ArticleList.astro';
-import { SITE, label, tagSlug, formatDate } from '../../consts';
+import { SITE, label, tagSlug, formatDate, formatRange } from '../../consts';
 import { getArticles, getTools } from '../../lib/content';
 
 export async function getStaticPaths() {
@@ -23,7 +23,15 @@ const logo = logoFor(d.logoDomain);
 const url = new URL(`/news/${entry.id}/`, Astro.site).toString();
 const words = (entry.body ?? '').split(/\s+/).filter(Boolean).length;
 const minutes = Math.max(1, Math.round(words / 220));
-const section = isReview ? { name: 'Reviews', href: '/reviews/' } : { name: 'News', href: '/news/' };
+const isWeekly = d.kind === 'weekly';
+const section = isReview
+  ? { name: 'Reviews', href: '/reviews/' }
+  : isWeekly
+    ? { name: 'Weekly', href: '/weekly/' }
+    : { name: 'News', href: '/news/' };
+const issueLine = isWeekly && d.issue
+  ? `Issue #${d.issue}${d.weekStart && d.weekEnd ? ` · ${formatRange(d.weekStart, d.weekEnd)}` : ''}`
+  : '';
 
 const jsonLd: Record<string, unknown>[] = [
   {
@@ -85,6 +93,7 @@ const hasAside = d.facts.length > 0 || relatedTools.length > 0 || moreFromRegion
         {d.sponsored && <span class="badge sponsored">Sponsored</span>}
         {d.affiliated && <span class="badge affiliated">Own product</span>}
       </div>
+      {issueLine && <p class="issue-line">AIWO Global AI Weekly · {issueLine}</p>}
       <h1>{d.title}</h1>
       <p class="deck">{d.description}</p>
       <div class="byline">
@@ -136,8 +145,23 @@ const hasAside = d.facts.length > 0 || relatedTools.length > 0 || moreFromRegion
 
         {d.keyPoints.length > 0 && (
           <section class="takeaways" aria-label="Key takeaways">
-            <span class="box-label">Key takeaways</span>
+            <span class="box-label">{isWeekly ? 'The week in brief' : 'Key takeaways'}</span>
             <ul>{d.keyPoints.map((k) => <li>{k}</li>)}</ul>
+          </section>
+        )}
+
+        {d.picks.length > 0 && (
+          <section class="picks" aria-labelledby="picks-title">
+            <h2 id="picks-title" class="box-label">Top stories of the week</h2>
+            <ol>
+              {d.picks.map((p) => (
+                <li>
+                  <span class:list={['pick-region', p.region]}>{label(p.region)}</span>
+                  <a href={p.href}>{p.title}</a>
+                  <p>{p.summary}</p>
+                </li>
+              ))}
+            </ol>
           </section>
         )}
 
@@ -241,6 +265,18 @@ const hasAside = d.facts.length > 0 || relatedTools.length > 0 || moreFromRegion
   .box-label { display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--brand-2); margin-bottom: 8px; }
   .takeaways, .verdict { border: 1px solid var(--line); border-left: 4px solid var(--brand-2); border-radius: 0 var(--radius) var(--radius) 0; background: var(--surface); padding: 18px 22px; margin: 0 0 28px; box-shadow: var(--shadow); }
   .takeaways ul { margin: 0; padding: 0; list-style: none; }
+  .issue-line { margin: 0 0 10px; color: var(--link); font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+  .picks { margin: 0 0 32px; padding: 20px 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+  .picks h2.box-label { margin: 0; font-family: var(--font); font-size: .72rem; }
+  .picks ol { margin: 6px 0 0; padding: 0; list-style: none; counter-reset: pick; }
+  .picks li { counter-increment: pick; position: relative; padding: 14px 0 14px 44px; border-top: 1px solid var(--line); }
+  .picks li:first-child { border-top: 0; }
+  .picks li::before { content: counter(pick); position: absolute; left: 0; top: 14px; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: var(--brand); color: var(--accent); font-weight: 750; font-size: .9rem; }
+  .picks a { display: block; color: var(--ink); font-weight: 700; line-height: 1.35; text-decoration: none; }
+  .picks a:hover { color: var(--link); text-decoration: underline; }
+  .picks p { margin: 4px 0 0; color: var(--muted); font-size: .95rem; line-height: 1.5; }
+  .pick-region { display: inline-block; margin-bottom: 3px; font-size: .72rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+  .pick-region.europe { color: var(--europe); } .pick-region.us { color: var(--us); } .pick-region.china { color: var(--china); }
   .takeaways li { position: relative; padding-left: 22px; margin: 8px 0; line-height: 1.55; }
   .takeaways li::before { content: ''; position: absolute; left: 4px; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: var(--brand-2); }
   .verdict { border-left-color: var(--coral); background: color-mix(in srgb, var(--accent) 14%, var(--surface)); }

@@ -28,6 +28,17 @@ facts:                          # 4–6 label/value pairs for the "At a glance" 
     value: "Name, city"
   - label: "Announced"
     value: "4 December 2026"
+# Weekly only (kind: weekly, region: global, category: industry):
+# issue: 2                        # running number
+# weekStart: 2026-12-07           # Monday covered
+# weekEnd: 2026-12-11             # last day covered (usually Friday)
+# picks:                          # exactly 5, most important first, link to our own reports
+#   - title: "Short headline"
+#     href: /news/<slug>/
+#     region: europe              # europe | us | china | global
+#     summary: "One sentence."
+# keyPoints: 5 lines starting with a theme ("Money: …", "Security: …"), shown as "The week in brief"
+# facts: "Week covered" first, then 4–5 key numbers of the week ("At a glance")
 # Reviews only:
 # verdict: "One or two sentences."
 # pros: ["…"]
@@ -50,6 +61,10 @@ The significance for Europe, the US or China, and for readers who use AI tools.
 
 ## What to watch
 Two or three open questions or next dates.
+
+<!-- Weekly uses instead (600–1,000 words, published Friday evening, file name weekly-YYYY-WW-<topic>.md):
+     short welcome/editor's note · The big picture (1–2 lead stories) · Europe · United States · China
+     (3–5 bullets each, every bullet links to our report) · What to watch next week · sign-off with RSS link -->
 
 <!-- Reviews use instead: How we reviewed (blockquote) · What it is · What is new ·
      Performance / In practice · Pricing (table) · Who should use it · Alternatives · Bottom line -->

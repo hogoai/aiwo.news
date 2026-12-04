@@ -49,6 +49,7 @@ collections:
       - { label: US, field: region, pattern: us }
       - { label: China, field: region, pattern: china }
       - { label: Reviews, field: kind, pattern: review }
+      - { label: Weekly, field: kind, pattern: weekly }
       - { label: Drafts, field: draft, pattern: true }
     preview_path: "news/{{slug}}/"
     fields:
@@ -92,6 +93,19 @@ collections:
       - { name: imageAlt, label: Cover image description (alt text), widget: string, required: false }
       - { name: imageCredit, label: "Image credit (e.g. Photo: aiwo.news)", widget: string, required: false }
       - { name: author, label: Author, widget: string, default: aiwo.news Newsroom }
+      - { name: issue, label: "Weekly: issue number", widget: number, value_type: int, required: false }
+      - { name: weekStart, label: "Weekly: first day covered (Monday)", widget: datetime, time_format: false, format: YYYY-MM-DD, required: false }
+      - { name: weekEnd, label: "Weekly: last day covered", widget: datetime, time_format: false, format: YYYY-MM-DD, required: false }
+      - name: picks
+        label: "Weekly: top stories of the week (5)"
+        widget: list
+        required: false
+        summary: "{{fields.title}}"
+        fields:
+          - { name: title, label: Title, widget: string }
+          - { name: href, label: "Link (e.g. /news/slug/)", widget: string }
+          - { name: region, label: Region, widget: select, options: [{ label: "Europe", value: europe }, { label: "US", value: us }, { label: "China", value: china }, { label: "Global", value: global }] }
+          - { name: summary, label: One-sentence summary, widget: text }
       - { name: verdict, label: "Verdict (reviews only)", widget: text, required: false }
       - { name: pros, label: "Pros (reviews only)", widget: list, required: false }
       - { name: cons, label: "Cons (reviews only)", widget: list, required: false }

@@ -1,13 +1,118 @@
 ---
 import Base from '../layouts/Base.astro';
-import ArticleList from '../components/ArticleList.astro';
 import { getArticles } from '../lib/content';
+import { formatDate, formatRange, label } from '../consts';
 
-const entries = await getArticles('weekly');
+// Weekly = AIWO Global AI Weekly: every Friday, the five most important AI stories of the week
+// plus a short brief per region (Europe → US → China). One Markdown file per issue, kind: weekly.
+const issues = await getArticles('weekly');
+const [latest, ...past] = issues;
+const range = (e: (typeof issues)[number]) =>
+  e.data.weekStart && e.data.weekEnd ? formatRange(e.data.weekStart, e.data.weekEnd) : formatDate(e.data.date);
+
+const jsonLd = {
+  '@type': 'CollectionPage',
+  name: 'AIWO Global AI Weekly',
+  description: 'A weekly roundup of the most important AI news from Europe, the US and China.',
+  url: 'https://aiwo.news/weekly/',
+  hasPart: issues.map((e) => ({ '@type': 'NewsArticle', headline: e.data.title, url: `https://aiwo.news/news/${e.id}/`, datePublished: e.data.date.toISOString() })),
+};
 ---
 
-<Base title="Weekly" description="A weekly roundup of the most important AI news from Europe, the US and China.">
-  <h1>Weekly</h1>
-  <p class="lead">The week in AI across Europe, the US and China, in one read.</p>
-  <ArticleList entries={entries} empty="The first weekly roundup is coming soon." />
+<Base title="Weekly: the week in AI" description="AIWO Global AI Weekly: every Friday, the five most important AI stories of the week from Europe, the US and China, in one five-minute read." jsonLd={jsonLd}>
+  <section class="weekly-hero bleed">
+    <div class="weekly-hero-inner">
+      <p class="kicker">AIWO Global AI Weekly{latest?.data.issue ? ` · Issue #${latest.data.issue}` : ''}</p>
+      {latest ? (
+        <>
+          <h1><a href={`/news/${latest.id}/`}>{latest.data.title}</a></h1>
+          <p class="range">{range(latest)}</p>
+          <p class="lead-dark">{latest.data.description}</p>
+          <a class="cta" href={`/news/${latest.id}/`}>Read this week's issue <span aria-hidden="true">→</span></a>
+        </>
+      ) : (
+        <>
+          <h1>The week in AI, in one read</h1>
+          <p class="lead-dark">Every Friday: the five most important AI stories of the week from Europe, the US and China. The first issue is coming soon.</p>
+        </>
+      )}
+    </div>
+    {latest && latest.data.picks.length > 0 && (
+      <ol class="hero-picks" aria-label="Top stories this week">
+        {latest.data.picks.map((p, i) => (
+          <li>
+            <span class="num">{i + 1}</span>
+            <div>
+              <span class:list={['region', p.region]}>{label(p.region)}</span>
+              <a href={p.href}>{p.title}</a>
+            </div>
+          </li>
+        ))}
+      </ol>
+    )}
+  </section>
+
+  <section class="how" aria-label="About the weekly">
+    <div><strong>Every Friday</strong><span>Published in the evening, Berlin time, covering Monday to Friday.</span></div>
+    <div><strong>Top 5 + regions</strong><span>The five stories that mattered most, then short briefs for Europe, the US and China.</span></div>
+    <div><strong>5-minute read</strong><span>Plain English, every claim linked to our full reports and original sources.</span></div>
+    <div><strong>Follow along</strong><span><a href="/rss.xml">RSS feed</a> · <a href="/news/">All news</a> · <a href="/tools/">AI tools</a></span></div>
+  </section>
+
+  {past.length > 0 && (
+    <section class="archive" aria-labelledby="archive-title">
+      <h2 id="archive-title">Past issues</h2>
+      <ul>
+        {past.map((e) => (
+          <li>
+            <span class="issue-no">{e.data.issue ? `#${e.data.issue}` : ''}</span>
+            <span class="issue-range">{range(e)}</span>
+            <a href={`/news/${e.id}/`}>{e.data.title}</a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
 </Base>
+
+<style>
+  .weekly-hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; padding: clamp(36px, 6vw, 72px) max(5vw, 20px); background: linear-gradient(118deg, #0b2037, #123351); color: #f3f8fc; margin-bottom: 32px; }
+  .weekly-hero-inner { max-width: 640px; }
+  .kicker { margin: 0 0 14px; color: #b7d3ee; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+  .weekly-hero h1 { margin: 0; font-family: var(--head); font-size: clamp(1.8rem, 3.6vw, 2.8rem); line-height: 1.1; letter-spacing: -.025em; }
+  .weekly-hero h1 a { color: inherit; text-decoration: none; }
+  .weekly-hero h1 a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  .range { margin: 12px 0 0; color: var(--accent); font-weight: 650; }
+  .lead-dark { margin: 14px 0 0; color: rgba(243, 248, 252, .78); font-size: 1.08rem; line-height: 1.55; }
+  .cta { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; padding: 12px 18px; border-radius: 999px; background: var(--accent); color: #0b2744; font-weight: 700; text-decoration: none; }
+  .cta:hover { background: #d3ecff; }
+  .hero-picks { margin: 0; padding: 8px 20px; list-style: none; border: 1px solid rgba(184, 221, 255, .18); border-radius: 18px; background: rgba(255, 255, 255, .04); }
+  .hero-picks li { display: flex; gap: 14px; padding: 14px 0; border-top: 1px solid rgba(184, 221, 255, .14); }
+  .hero-picks li:first-child { border-top: 0; }
+  .num { flex: none; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: rgba(184, 221, 255, .14); color: var(--accent); font-weight: 750; }
+  .hero-picks a { display: block; color: #f3f8fc; font-weight: 650; line-height: 1.35; text-decoration: none; }
+  .hero-picks a:hover { text-decoration: underline; }
+  .region { display: block; margin-bottom: 2px; font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #b7d3ee; }
+  .region.europe { color: #9fbaff; } .region.us { color: #cfb2f7; } .region.china { color: #ff9d8a; }
+  .how { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 0 0 40px; }
+  .how div { padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+  .how strong { display: block; margin-bottom: 4px; font-family: var(--head); }
+  .how span { color: var(--muted); font-size: .92rem; line-height: 1.45; }
+  .archive h2 { font-family: var(--head); font-size: 1.4rem; margin: 0 0 12px; }
+  .archive ul { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+  .archive li { display: grid; grid-template-columns: 56px 190px minmax(0, 1fr); gap: 12px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .issue-no { font-weight: 750; color: var(--link); }
+  .issue-range { color: var(--muted); font-size: .9rem; }
+  .archive a { color: var(--ink); font-weight: 650; text-decoration: none; }
+  .archive a:hover { color: var(--link); text-decoration: underline; }
+  @media (max-width: 960px) {
+    .weekly-hero { grid-template-columns: 1fr; }
+    .how { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 560px) {
+    .how { grid-template-columns: 1fr; }
+    .archive li { grid-template-columns: 48px minmax(0, 1fr); }
+    .issue-range { grid-column: 2; }
+    .archive a { grid-column: 2; }
+  }
+</style>
