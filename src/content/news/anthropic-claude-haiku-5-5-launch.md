@@ -12,6 +12,24 @@ sources:
   - https://www.webpronews.com/anthropic-launches-claude-opus-5-5-with-major-gains-in-reasoning-coding-and-multimodal-performance/
 tools: [claude]
 logoDomain: anthropic.com
+keyPoints:
+  - "Haiku 5.5 completes Anthropic's Claude 5.5 family and is its fastest model to date."
+  - "It costs about 75% less than Haiku 4.5: $0.10 / $0.50 per million tokens for prompts up to 100K tokens."
+  - "First Haiku with selectable effort levels, plus a 1M-token context and 128K output tokens."
+  - "Anthropic also halved Sonnet 5.5 cache-read prices and added API credits to Max and Team plans."
+facts:
+  - label: "Company"
+    value: "Anthropic"
+  - label: "Released"
+    value: "7 October 2026"
+  - label: "Price (≤100K tokens)"
+    value: "$0.10 in / $0.50 out per 1M"
+  - label: "Context"
+    value: "1M tokens, 128K output"
+  - label: "Family"
+    value: "Opus 5.5, Sonnet 5.5, Haiku 5.5"
+  - label: "Available on"
+    value: "Claude Platform, AWS, Google Cloud, Azure"
 sponsored: false
 ---
 

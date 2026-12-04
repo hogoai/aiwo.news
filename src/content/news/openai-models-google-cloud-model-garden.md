@@ -12,6 +12,24 @@ sources:
   - https://www.reworked.co/ai-news/the-biggest-announcements-from-openai-devday-dots-agents-new-500-plan/
 tools: [chatgpt, gemini]
 logoDomain: openai.com
+keyPoints:
+  - "OpenAI's frontier models and Codex workflows are coming to Google Cloud's Model Garden."
+  - "Customers can buy through Google Cloud Marketplace and draw down existing Google spending commitments."
+  - "With Azure, AWS and now Google Cloud, OpenAI models are on all three major hyperscale clouds."
+  - "General availability was promised for the following weeks, with early access on request."
+facts:
+  - label: "Announced"
+    value: "21 October 2026"
+  - label: "Partners"
+    value: "OpenAI and Google Cloud"
+  - label: "Where"
+    value: "Model Garden (Gemini Enterprise Agent platform)"
+  - label: "What"
+    value: "GPT frontier models, Codex workflows"
+  - label: "Billing"
+    value: "Google Cloud Marketplace, single invoice"
+  - label: "Other clouds"
+    value: "Microsoft Azure, AWS Bedrock"
 sponsored: false
 ---
 

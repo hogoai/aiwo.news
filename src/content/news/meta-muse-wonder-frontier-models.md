@@ -10,6 +10,24 @@ sources:
   - https://www.chinadailyhk.com/article/641015
   - https://techcrunch.com/2026/04/08/meta-debuts-the-muse-spark-model-in-a-ground-up-overhaul-of-its-ai/
 logoDomain: about.meta.com
+keyPoints:
+  - "Meta Superintelligence Labs released Muse Wonder and Muse Wonder Full, its largest models so far."
+  - "New features include Active Memory across conversations and Active Focus for self-correcting agent tasks."
+  - "Meta says Wonder Full trails only Claude Opus 5.5 on a major intelligence index; results are self-reported."
+  - "API access, pricing and any open-weights release were not announced."
+facts:
+  - label: "Company"
+    value: "Meta (Meta Superintelligence Labs)"
+  - label: "Released"
+    value: "12 October 2026"
+  - label: "Models"
+    value: "Muse Wonder, Muse Wonder Full"
+  - label: "Lab head"
+    value: "Alexandr Wang, chief AI officer"
+  - label: "Predecessor"
+    value: "Muse Spark (April 2026)"
+  - label: "Open weights"
+    value: "Not announced"
 sponsored: false
 ---
 

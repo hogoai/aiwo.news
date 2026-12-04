@@ -12,6 +12,24 @@ sources:
   - https://www.techzine.eu/news/infrastructure/145950/deutsche-telekom-boosts-its-sovereign-ai-push-with-100-million-for-mistral/
 tools: [le-chat]
 logoDomain: mistral.ai
+keyPoints:
+  - "Mistral launched Voxtral 3: batch and realtime transcription models plus Voxtral Speech 3 text-to-speech."
+  - "A voice-agent SDK built on LiveKit combines listening, tool use and speaking in one toolkit."
+  - "Mistral reports about 4% word error rate on FLEURS for Small Transcribe 3, level with Microsoft's best."
+  - "Transcription costs from about $0.0035 per audio minute."
+facts:
+  - label: "Company"
+    value: "Mistral AI, Paris"
+  - label: "Launched"
+    value: "20 October 2026"
+  - label: "Models"
+    value: "Small, Mini and Realtime Transcribe 3; Speech 3"
+  - label: "Languages"
+    value: "50+ (later 53)"
+  - label: "Price"
+    value: "From ~$0.0035 per audio minute"
+  - label: "SDK"
+    value: "Voice agents, built on LiveKit"
 sponsored: false
 ---
 

@@ -10,6 +10,24 @@ sources:
   - https://www.thestar.com.my/tech/tech-news/2026/10/23/deepseek-minimax-win-approval-for-global-use-state-media-says
   - https://magica.com/news/deepseek-minimax-china-ai-export-registration
   - https://www.vktr.com/ai-market/deepseek-minimax-cleared-by-china-for-global-ai-rollout/
+keyPoints:
+  - "China's commerce and science ministries drafted export controls on 23 AI technologies on 16 October."
+  - "The draft covers models, agents and computing clusters, targeting technology transfer rather than API access."
+  - "DeepSeek and MiniMax said within a week that they had completed registration for open-source releases and overseas licensing."
+  - "Beijing presents the rules as managing, not blocking, the export of Chinese AI."
+facts:
+  - label: "Issued by"
+    value: "MOFCOM and Ministry of Science and Technology"
+  - label: "Draft published"
+    value: "16 October 2026"
+  - label: "Scope"
+    value: "23 AI technologies"
+  - label: "Areas"
+    value: "Models, agents, computing clusters"
+  - label: "First cleared"
+    value: "DeepSeek, MiniMax"
+  - label: "Status"
+    value: "Draft framework"
 sponsored: false
 ---
 

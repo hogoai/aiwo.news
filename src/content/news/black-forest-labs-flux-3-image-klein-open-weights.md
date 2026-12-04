@@ -12,6 +12,24 @@ sources:
   - https://rits.shanghai.nyu.edu/ai/black-forest-labs-unveils-flux-3-a-multimodal-image-video-audio-and-action-model/
 tools: [flux]
 logoDomain: bfl.ai
+keyPoints:
+  - "FLUX 3 Image Klein is a 5.6B-parameter open-weights model for image generation and editing."
+  - "It outputs up to 4K, accepts up to 10 reference images and runs on GPUs with as little as 8GB of memory."
+  - "Free commercial use for teams under $5 million revenue; API from $0.009 per image."
+  - "It is part of BFL's multimodal FLUX 3 family, which also covers video."
+facts:
+  - label: "Company"
+    value: "Black Forest Labs, Freiburg"
+  - label: "Released"
+    value: "15 October 2026"
+  - label: "Parameters"
+    value: "5.6 billion"
+  - label: "Resolution"
+    value: "Up to 4K"
+  - label: "Hardware"
+    value: "From 8GB VRAM (INT8)"
+  - label: "Licence"
+    value: "Free under $5M revenue"
 sponsored: false
 ---
 
