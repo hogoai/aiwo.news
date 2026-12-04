@@ -48,12 +48,31 @@ platforms: [web, ios] # web | mac | windows | ios | android | api
 tags: [Company]
 updated: 2026-12-03   # date the facts were last checked
 sponsored: false
+# --- rich profile (optional, but every listed tool should have it) ---
+tagline: "Short hook under the name (max 90 characters)"
+founded: "2023"
+headquarters: "City, Country"
+startingPrice: "Free; Pro $20/month"
+openSource: false     # true if open weights / open-source code exist
+bestFor: ["3–5 short bullets"]
+features: [{ name: "Feature", description: "One or two sentences." }]   # 6–8
+useCases: [{ title: "Use case", description: "One sentence." }]        # 4–5
+plans: [{ name: "Pro", price: "$20/month", notes: ["What's included"] }]
+pricingNote: "Currency, tax, regional differences."
+pros: ["…"]
+cons: ["…"]
+gettingStarted: ["Step 1", "Step 2"]
+audiences: [{ name: "Developers", description: "Why it fits them." }]
+faq: [{ q: "Is it free?", a: "Answer." }]                              # also becomes FAQPage structured data
+alternatives: [other-tool-id]                                          # cards linking to other tool pages
+sources: [https://example.com/pricing]                                  # pages used to check the facts
 ---
 
-Short description, what it's good for.
+Overview: 3–4 paragraphs on what the tool is, who makes it, what's new and the main caveats.
 ```
 
 The file name becomes the URL: `src/content/tools/kling.md` → `/tools/kling/`.
+Tool pages follow the common directory layout (Futurepedia-style): identity, key takeaways, overview, features, use cases, pricing, pros & cons, getting started, audiences, FAQ, alternatives, related news. No ratings or reviews are invented.
 
 ## Site structure
 
