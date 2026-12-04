@@ -11,6 +11,24 @@ sources:
   - https://finimize.com/content/ai-chip-startup-fractile-hits-7-billion-valuation
   - https://thenextweb.com/news/fractile-220m-inference-chip
 logoDomain: fractile.ai
+keyPoints:
+  - "London start-up Fractile raised a record Series C for a European chip company, announced as $720 million on 11 November."
+  - "Its chips integrate DRAM memory directly into the processor to cut the cost and energy of AI inference."
+  - "The UK's Sovereign AI Fund invested, and a £150 million government purchase commitment supports early demand."
+  - "The first production chip is planned for 2027, competing with Nvidia's expanding inference line-up."
+facts:
+  - label: "Company"
+    value: "Fractile, London and Bristol"
+  - label: "Founded"
+    value: "2022, CEO Walter Goodwin"
+  - label: "Round"
+    value: "Series C, $720M (announced 11 Nov)"
+  - label: "Valuation"
+    value: "About $7 billion"
+  - label: "Lead investors"
+    value: "Thrive, Founders Fund, Lightspeed, Redpoint"
+  - label: "First chip"
+    value: "2027"
 sponsored: false
 ---
 

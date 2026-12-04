@@ -12,6 +12,24 @@ sources:
   - https://scmp.com/tech/big-tech/article/3365280/deepseek-nears-pre-ipo-funding-round-2027-market-debut-takes-shape-sources
 tools: [deepseek]
 logoDomain: deepseek.com
+keyPoints:
+  - "DeepSeek raised about 100 billion yuan (around $15 billion), roughly double its original target."
+  - "CATL and Tencent led a group of more than 15 investors, including GigaDevice, Meituan and Geely."
+  - "The pre-money valuation was around 500 billion yuan (about $74 billion)."
+  - "The round prepares DeepSeek for a possible Shanghai listing."
+facts:
+  - label: "Company"
+    value: "DeepSeek, Hangzhou"
+  - label: "Announced"
+    value: "22 October 2026"
+  - label: "Amount"
+    value: "~100 billion yuan (~$15B)"
+  - label: "Valuation"
+    value: "~500 billion yuan pre-money"
+  - label: "Lead investors"
+    value: "CATL, Tencent"
+  - label: "Next step"
+    value: "Possible Shanghai IPO"
 sponsored: false
 ---
 

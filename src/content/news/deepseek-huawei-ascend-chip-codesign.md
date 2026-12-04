@@ -11,6 +11,24 @@ sources:
   - https://finimize.com/content/huawei-and-deepseek-team-up-on-ai-chips
   - https://techstory.in/?p=576947
 logoDomain: deepseek.com
+keyPoints:
+  - "DeepSeek is reportedly helping Huawei design future Ascend AI chips, with Huawei engineers at DeepSeek's offices."
+  - "Input focuses on how computation is split and how data moves between chips in large training runs."
+  - "DeepSeek reportedly plans to start pre-training on the Ascend 950DT as soon as the end of 2026."
+  - "Huawei is said to reserve most supply of its Ascend 960DT, due in early 2027, for DeepSeek."
+facts:
+  - label: "Companies"
+    value: "DeepSeek and Huawei"
+  - label: "Reported"
+    value: "19 October 2026 (The Information)"
+  - label: "Chips"
+    value: "Ascend 950DT, Ascend 960DT"
+  - label: "960DT timing"
+    value: "Q1 2027"
+  - label: "Goal"
+    value: "Reduce dependence on Nvidia"
+  - label: "Status"
+    value: "Report, not confirmed by companies"
 sponsored: false
 ---
 

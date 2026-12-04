@@ -11,6 +11,24 @@ sources:
   - https://english.sse.com.cn/news/newsrelease/voice/c/c_20260827_10830149.shtml
   - https://www.ibtimes.co.uk/chinas-humanoid-robots-scale-commercial-production-1819960
 logoDomain: unitree.com
+keyPoints:
+  - "Unitree unveiled the H2-X humanoid for security patrols, emergency response and rescue."
+  - "Battery life rises to about eight hours, from roughly three on the standard H2."
+  - "Founder Wang Xingxing expects a broad physical AI breakthrough within one to three years, starting with service robots."
+  - "Unitree says 10,000 to 20,000 G1 humanoids have been produced since May 2024."
+facts:
+  - label: "Company"
+    value: "Unitree Robotics, Hangzhou"
+  - label: "Unveiled"
+    value: "21 October 2026"
+  - label: "Robot"
+    value: "H2-X 'Kung Fu Legend Guardian'"
+  - label: "Endurance"
+    value: "About 8 hours"
+  - label: "Price"
+    value: "Not announced"
+  - label: "Listing"
+    value: "Shanghai STAR Market"
 sponsored: false
 ---
 

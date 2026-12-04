@@ -2,6 +2,7 @@
 
 - Follow `EDITORIAL.md` for story selection, regional focus, article format, own-product disclosure and sponsored content.
 - Content lives in `src/content/news/` and `src/content/tools/`; required fields are defined in `src/content.config.ts`.
+- Every new or updated article uses the template in `docs/article-template.md` (key takeaways, at-a-glance facts, 550–900 words for news; verdict, pros and cons for reviews).
 - Every new or updated tool page uses the full profile template in `docs/tool-template.md` (all sections filled, facts checked, `updated` date set).
 - New tools appear automatically in the tool directory, region pages, tags and search after merge.
 - Deliver changes as a pull request; `npm run build` runs `astro check` first, so code must type-check.

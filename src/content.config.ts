@@ -24,6 +24,15 @@ const news = defineCollection({
     sponsored: z.boolean().default(false), // true → "Sponsored" label (German ad-labelling rules)
     affiliated: z.boolean().default(false), // true → about our own / related product: shows a disclosure
     draft: z.boolean().default(false), // true → not published
+
+    // ---- Article layout extras (optional; see docs/article-template.md) ----
+    updated: z.coerce.date().optional(), // last substantive update, shown next to the date
+    author: z.string().default('aiwo.news Newsroom'),
+    keyPoints: z.array(z.string()).default([]), // 3–5 "Key takeaways" shown above the body
+    facts: z.array(z.object({ label: z.string(), value: z.string() })).default([]), // "At a glance" sidebar box
+    verdict: z.string().optional(), // reviews: one- or two-sentence verdict
+    pros: z.array(z.string()).default([]), // reviews
+    cons: z.array(z.string()).default([]), // reviews
   }),
 });
 

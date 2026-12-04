@@ -67,3 +67,7 @@ product launches of third parties are covered only on news value, never for paym
 ## Tool profiles
 
 Every tool in the directory gets a full profile built from `docs/tool-template.md`: tagline, key takeaways, a 3–4 paragraph overview, features, use cases, pricing plans, pros and cons, getting started, audiences, FAQ, alternatives and sources. Facts and prices are checked on official pages and the `updated` date is set. No invented ratings, reviews or user counts. Re-check prices every two to three months.
+
+## Article format
+
+Every article is built from `docs/article-template.md`: a clear headline and deck, 3–5 key takeaways, an "At a glance" facts box, and a body of 550–900 words (news) or 450–700 words (reviews) structured as what happened, background, why it matters and what to watch. Reviews add a verdict, pros and cons, a pricing table and alternatives, and state how the review was done. Self-reported benchmarks are labelled as such. When facts change after publication, set `updated` and add a dated italic note rather than rewriting history.
