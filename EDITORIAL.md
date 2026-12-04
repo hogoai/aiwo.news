@@ -63,3 +63,7 @@ There is no separate "Our AI Products" section. Our own products go through the 
 
 Rules: paid content is always labelled; advertisers never influence news selection, reviews or rankings;
 product launches of third parties are covered only on news value, never for payment.
+
+## Tool profiles
+
+Every tool in the directory gets a full profile built from `docs/tool-template.md`: tagline, key takeaways, a 3–4 paragraph overview, features, use cases, pricing plans, pros and cons, getting started, audiences, FAQ, alternatives and sources. Facts and prices are checked on official pages and the `updated` date is set. No invented ratings, reviews or user counts. Re-check prices every two to three months.
