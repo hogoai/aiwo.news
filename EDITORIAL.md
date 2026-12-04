@@ -23,6 +23,13 @@ Regions are always listed in the order **Europe, US, China** (navigation, homepa
 3. Can we add context: why it matters, how it compares across regions?
 4. Balance each batch across Europe, the US and China.
 
+## Weekly (AIWO Global AI Weekly)
+- Published every **Friday evening** (Berlin time); covers Monday to Friday of that week.
+- Built from our own reports of the week: the five most important stories as `picks`, then short briefs
+  in the order **Europe, United States, China**, then "What to watch next week".
+- Every bullet links to our full report; original sources go in `sources`. No new facts that we have not reported or checked.
+- Template and fields: `docs/article-template.md` (kind `weekly`). The issue appears on `/weekly/` and the homepage.
+
 ## 2. Article format
 - Front matter as in `README.md`; every article needs at least one source link.
 - Structure: short news lead → key facts → "Why it matters".
