@@ -5,7 +5,8 @@ import { TOOL_CATEGORIES, PRICING, PLATFORMS, REGIONS, label } from '../../const
 import { getTools } from '../../lib/content';
 
 const tools = await getTools();
-const regions = REGIONS.filter((r) => r !== 'global');
+// Show 'Global' only if some tool uses it (e.g. companies based outside the three focus regions).
+const regions = REGIONS.filter((r) => r !== 'global' || tools.some((t) => t.data.region === 'global'));
 ---
 
 <Base
