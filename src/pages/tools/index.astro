@@ -86,5 +86,14 @@ const regions = REGIONS.filter((r) => r !== 'global');
     if (noMatch) noMatch.hidden = shown !== 0 || cards.length === 0;
   }
 
+  // Pre-select filters from the URL, e.g. /tools/?category=coding (used by tool-page breadcrumbs).
+  const params = new URLSearchParams(location.search);
+  for (const key of ['category', 'pricing', 'region', 'platform']) {
+    const v = params.get(key);
+    const el = form?.elements.namedItem(key) as HTMLSelectElement | null;
+    if (v && el) el.value = v;
+  }
+  apply();
+
   form?.addEventListener('change', apply);
 </script>

@@ -48,6 +48,25 @@ const tools = defineCollection({
     affiliated: z.boolean().default(false), // our own / related product → "Our product" disclosure
     featured: z.boolean().default(false), // shown first in "Discover AI Tools" on the homepage
     draft: z.boolean().default(false),
+
+    // ---- Rich profile (all optional, so short listings still build) ----
+    tagline: z.string().max(90).optional(), // short hook under the name
+    founded: z.string().optional(), // e.g. "2015" or "2023 (company)"
+    headquarters: z.string().optional(), // e.g. "San Francisco, USA"
+    startingPrice: z.string().optional(), // e.g. "Free; paid from $20/month"
+    openSource: z.boolean().optional(), // open-weight models or open-source code available
+    bestFor: z.array(z.string()).default([]), // 3–5 short "best for" bullets
+    features: z.array(z.object({ name: z.string(), description: z.string() })).default([]),
+    useCases: z.array(z.object({ title: z.string(), description: z.string() })).default([]),
+    plans: z.array(z.object({ name: z.string(), price: z.string(), notes: z.array(z.string()).default([]) })).default([]),
+    pricingNote: z.string().optional(), // caveats: currency, regional prices, last check
+    pros: z.array(z.string()).default([]),
+    cons: z.array(z.string()).default([]),
+    gettingStarted: z.array(z.string()).default([]), // numbered steps
+    audiences: z.array(z.object({ name: z.string(), description: z.string() })).default([]),
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]), // also emitted as FAQPage JSON-LD
+    alternatives: z.array(z.string()).default([]), // ids of other tools in the directory
+    sources: z.array(z.string().url()).default([]), // pages used to check the facts
   }),
 });
 
