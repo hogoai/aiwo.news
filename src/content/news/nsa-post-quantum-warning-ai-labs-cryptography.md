@@ -14,6 +14,9 @@ sources:
   - https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817
   - https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc
 tools: [claude, chatgpt]
+image: /images/news/post-quantum-encryption-illustration.jpg
+imageAlt: "Illustration: a glowing padlock with a small crack, set against a lattice of connected dots"
+imageCredit: "Illustration: aiwo.news"
 keyPoints:
   - "The NSA told operators of US national security systems to move 'immediately' to post-quantum encryption."
   - "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the call in a rare joint statement."

@@ -13,6 +13,9 @@ sources:
   - https://scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai
 tools: [deepseek]
 logoDomain: deepseek.com
+image: /images/news/deepseek-risk-tiers-illustration.jpg
+imageAlt: "Illustration: three risk tiers labelled L1, L2 and L3, with a dashed red line crossing the tallest tier and an open box of model weights"
+imageCredit: "Illustration: aiwo.news"
 keyPoints:
   - "DeepSeek published a 'Systemic Risk Management Policy' covering cyber-offense, chemical and biological risks, harmful manipulation and loss of control."
   - "A model at or above the frontier in these areas will only be released as open weights with a documented margin of safety."

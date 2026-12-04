@@ -13,6 +13,9 @@ sources:
   - https://fourweekmba.com/ai-huang-tells-congress-nvidia-complied-with-all-export-laws/
   - https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03
 logoDomain: nvidia.com
+image: /images/news/capitol-chip-export-illustration.jpg
+imageAlt: "Illustration: the dome of the US Capitol at night, linked by a dotted line to a computer chip"
+imageCredit: "Illustration: aiwo.news"
 keyPoints:
   - "Huang told House committee leaders that Nvidia complied with all export-control and national-security laws."
   - "He said that, to his knowledge, Singapore-based Megaspeed did not divert Nvidia chips to China."

@@ -15,6 +15,9 @@ sources:
   - https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---4th-december-2026
 tools: [chatgpt]
 logoDomain: openai.com
+image: /images/news/openai-revenue-stall-illustration.jpg
+imageAlt: "Illustration: a revenue line that rises steeply and then flattens below a dashed target line, with falling red bars"
+imageCredit: "Illustration: aiwo.news"
 keyPoints:
   - "OpenAI ended November with about $50 billion in annualized revenue, roughly unchanged from two months earlier, the Wall Street Journal reported."
   - "That is nearly 20% below the company's internal outlook for the fourth quarter."

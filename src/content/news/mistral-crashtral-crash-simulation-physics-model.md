@@ -15,6 +15,9 @@ sources:
   - https://www.bmwgroup.com/de/news/allgemein/2026/ki-in-der-crashsimulation.html
 tools: [le-chat]
 logoDomain: mistral.ai
+image: /images/news/crashtral-crash-simulation-illustration.jpg
+imageAlt: "Illustration: a wireframe car mesh hitting a barrier, with stress colours rising toward the crumpled front"
+imageCredit: "Illustration: aiwo.news"
 keyPoints:
   - "Mistral Crash Dynamics, nicknamed Crashtral, predicts how a full vehicle deforms in a frontal crash in seconds, a job that takes simulation software hours."
   - "The largest version has 1.5 billion parameters and was trained on about 40,000 full-vehicle crash simulations."

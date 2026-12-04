@@ -14,6 +14,9 @@ sources:
   - https://www.washingtonpost.com/technology/2026/12/03/jensen-huang-hearing-live-updates-nvidia-ceo-testify-before-senate-committee/
 tools: [qwen, doubao, yuanbao]
 logoDomain: huawei.com
+image: /images/news/china-domestic-chips-illustration.jpg
+imageAlt: "Illustration: arrows moving from a grey computer chip to a red computer chip"
+imageCredit: "Illustration: aiwo.news"
 keyPoints:
   - "Tencent, Alibaba and ByteDance are moving part of their planned 2027 spending on Nvidia chips and computing services to domestic suppliers, Reuters reported."
   - "Tencent is considering shifting up to half of a budget of at least RMB 30 billion (about $4.2 billion) away from Nvidia."
