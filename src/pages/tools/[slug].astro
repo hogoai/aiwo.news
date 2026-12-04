@@ -127,7 +127,7 @@ const title = d.tagline ? `${d.name}: ${d.tagline}` : `${d.name} — ${label(d.c
 
   <section id="overview">
     <h2>What is {d.name}?</h2>
-    <div class="prose"><Content /></div>
+    <div class="prose overview-card"><Content /></div>
   </section>
 
   {d.features.length > 0 && (
@@ -268,17 +268,24 @@ const title = d.tagline ? `${d.name}: ${d.tagline}` : `${d.name} — ${label(d.c
   .toc a { font-size: .85rem; padding: 5px 12px; border-radius: 999px; background: var(--chip); color: var(--ink); text-decoration: none; }
   .toc a:hover { background: var(--brand); color: #fff; }
 
+  /* Overview: full content width inside a card, matching the sections below */
+  .overview-card { max-width: none; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); padding: clamp(20px, 3vw, 32px) clamp(20px, 3.5vw, 40px); }
+  .overview-card :global(p) { margin: 0 0 1em; }
+  .overview-card :global(p:last-child) { margin-bottom: 0; }
+  .overview-card :global(p:first-child) { font-size: 1.14rem; color: var(--ink); }
+
   .feature-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 14px; }
   .feature { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; background: var(--surface); }
   .feature h3 { margin: 0 0 6px; font-size: 1rem; }
   .feature p { margin: 0; color: var(--muted); font-size: .95rem; }
 
-  .use-cases { list-style: none; counter-reset: uc; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .use-cases { list-style: none; counter-reset: uc; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 16px 28px; }
+  .use-cases li { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; background: var(--surface); }
   .use-cases li { counter-increment: uc; display: grid; grid-template-columns: 34px 1fr; column-gap: 12px; row-gap: 2px; }
   .use-cases li::before { content: counter(uc); grid-row: span 2; width: 30px; height: 30px; border-radius: 50%; background: var(--brand); color: var(--accent); display: grid; place-items: center; font-weight: 700; font-size: .9rem; }
   .use-cases span { color: var(--muted); }
 
-  .plans { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 14px; }
+  .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 14px; }
   .plan { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; background: var(--surface); }
   .plan h3 { margin: 0; font-size: 1rem; }
   .plan .price { margin: 4px 0 8px; font-size: 1.2rem; font-weight: 700; color: var(--brand-2); }
@@ -296,8 +303,8 @@ const title = d.tagline ? `${d.name}: ${d.tagline}` : `${d.name} — ${label(d.c
   .cons { border-top: 3px solid var(--china); }
   @media (max-width: 680px) { .pc { grid-template-columns: 1fr; } }
 
-  .steps { margin: 0; padding-left: 22px; }
-  .steps li { margin: 6px 0; padding-left: 4px; }
+  .steps { margin: 0; padding: 18px 24px 18px 46px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+  .steps li { margin: 8px 0; padding-left: 4px; }
 
   .faq details { border: 1px solid var(--line); border-radius: 12px; padding: 12px 18px; margin-bottom: 10px; background: var(--surface); }
   .faq summary { font-weight: 600; cursor: pointer; }
