@@ -6,8 +6,8 @@ import { getArticles } from '../lib/content';
 const entries = await getArticles('weekly');
 ---
 
-<Base title="Weekly" description="A weekly roundup of the most important AI news from China, Europe and the US.">
+<Base title="Weekly" description="A weekly roundup of the most important AI news from Europe, the US and China.">
   <h1>Weekly</h1>
-  <p class="lead">The week in AI across China, Europe and the US, in one read.</p>
+  <p class="lead">The week in AI across Europe, the US and China, in one read.</p>
   <ArticleList entries={entries} empty="The first weekly roundup is coming soon." />
 </Base>

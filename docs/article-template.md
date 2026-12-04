@@ -46,7 +46,7 @@ Bullets or a table with the concrete facts (numbers, dates, prices).
 Two or three paragraphs of explanation for a general reader.
 
 ## Why it matters
-The significance for China, Europe or the US, and for readers who use AI tools.
+The significance for Europe, the US or China, and for readers who use AI tools.
 
 ## What to watch
 Two or three open questions or next dates.

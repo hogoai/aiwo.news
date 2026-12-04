@@ -4,7 +4,7 @@ export const SITE = {
   email: 'hello@aiwo.news',
   tagline: 'AI World News',
   description:
-    'AI from China, Europe & the US — in English. News, analysis and tool guides on the global AI industry.',
+    'AI World News and AI tools from Europe, the US & China — in English. News, analysis and an AI tools directory.',
 };
 
 // Article types: regular news, product launches, hands-on reviews, weekly roundups
@@ -24,11 +24,6 @@ export const CATEGORIES = [
 
 // Editorial focus per region (see EDITORIAL.md). Shown on the homepage and region pages.
 export const REGION_FOCUS: Record<string, { name: string; focus: string; intro: string }> = {
-  china: {
-    name: 'China',
-    focus: 'Large models, robotics, AI applications and industry development.',
-    intro: 'China’s AI companies in English: large models, robotics, AI applications and how the industry is developing.',
-  },
   europe: {
     name: 'Europe',
     focus: 'Industrial AI, physical AI, AI regulation and tech start-ups.',
@@ -39,6 +34,11 @@ export const REGION_FOCUS: Record<string, { name: string; focus: string; intro: 
     focus: 'Frontier models, compute, AI investment and technical innovation.',
     intro: 'The US AI industry: frontier models, compute and chips, AI investment and technical breakthroughs.',
   },
+  china: {
+    name: 'China',
+    focus: 'Large models, robotics, AI applications and industry development.',
+    intro: 'China’s AI companies in English: large models, robotics, AI applications and how the industry is developing.',
+  },
   global: {
     name: 'Global',
     focus: 'AI tools, product launches and technology trends.',
@@ -47,7 +47,7 @@ export const REGION_FOCUS: Record<string, { name: string; focus: string; intro: 
 };
 
 // Regions ("global" for cross-region pieces such as weekly roundups)
-export const REGIONS = ['china', 'europe', 'us', 'global'] as const;
+export const REGIONS = ['europe', 'us', 'china', 'global'] as const; // display order: Europe first (we are based in Germany)
 
 // Tool directory
 export const TOOL_CATEGORIES = [
