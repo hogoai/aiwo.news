@@ -1,6 +1,6 @@
 # aiwo.news
 
-English-language news and tool guides on the AI industry in China, Europe and the US.
+English-language news and tool guides on the AI industry in Europe, the US and China.
 Built with [Astro](https://astro.build), hosted free on GitHub Pages.
 
 ## How publishing works

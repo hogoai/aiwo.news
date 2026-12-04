@@ -13,9 +13,9 @@ const name = label(category);
 const entries = (await getArticles()).filter((a) => a.data.category === category);
 ---
 
-<Base title={`AI ${name}`} description={`AI ${name.toLowerCase()} news from China, Europe and the US.`}>
+<Base title={`AI ${name}`} description={`AI ${name.toLowerCase()} news from Europe, the US and China.`}>
   <h1>{name}</h1>
-  <p class="lead">AI {name.toLowerCase()} coverage from China, Europe and the US.</p>
+  <p class="lead">AI {name.toLowerCase()} coverage from Europe, the US and China.</p>
   <div class="badges" style="margin-bottom:24px">
     {REGIONS.filter((r) => r !== 'global').map((r) => (
       <a class:list={['badge', r]} href={`/region/${r}/`}>{label(r)}</a>

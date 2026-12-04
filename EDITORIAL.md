@@ -1,15 +1,16 @@
 # aiwo.news editorial guidelines
 
-aiwo.news — **AI World News**: English-language coverage of AI in China, Europe and the United States.
+aiwo.news — **AI World News**: English-language coverage of AI in Europe, the United States and China.
 Many English AI news sites exist; covering all three regions side by side is our difference.
+Regions are always listed in the order **Europe, US, China** (navigation, homepage, lists): we are based in Germany and start from a European perspective.
 
 ## 1. What we cover
 
 | Region | Focus | Typical categories |
 |---|---|---|
-| China | Large models, robotics, AI applications, industry development | `models`, `robotics`, `products`, `industry` |
 | Europe | Industrial AI, physical AI, AI regulation, tech start-ups | `industry`, `robotics`, `policy`, `funding` |
 | US | Frontier models, compute, AI investment, technical innovation | `models`, `compute`, `funding`, `research` |
+| China | Large models, robotics, AI applications, industry development | `models`, `robotics`, `products`, `industry` |
 | Global | AI tools, product launches, technology trends | `products`, kind `launch`, tool directory |
 
 **Signature topics**
@@ -20,7 +21,7 @@ Many English AI news sites exist; covering all three regions side by side is our
 1. Does it fit a region focus above? Prefer it over generic consumer-AI gossip.
 2. Is it new (ideally within the last 7 days) and verifiable from primary or reputable sources?
 3. Can we add context: why it matters, how it compares across regions?
-4. Balance each batch across China, Europe and the US.
+4. Balance each batch across Europe, the US and China.
 
 ## 2. Article format
 - Front matter as in `README.md`; every article needs at least one source link.

@@ -20,9 +20,9 @@ const weekly = articles.find((article) => article.data.kind === 'weekly');
 const tools = (await getTools()).sort((a, b) => Number(b.data.featured) - Number(a.data.featured)).slice(0, 6);
 
 const regions = [
-  { slug: 'china', name: 'China', note: REGION_FOCUS.china!.focus },
   { slug: 'europe', name: 'Europe', note: REGION_FOCUS.europe!.focus },
   { slug: 'us', name: 'United States', note: REGION_FOCUS.us!.focus },
+  { slug: 'china', name: 'China', note: REGION_FOCUS.china!.focus },
 ].map((region) => ({
   ...region,
   entries: news.filter((article) => article.data.region === region.slug && !shown.has(article.id)).slice(0, 2),
@@ -34,21 +34,22 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
 <Base jsonLd={{
   '@type': 'WebSite',
   '@id': `${SITE.url}/#website`,
-  name: 'aiwo.news — AI World News',
+  name: 'aiwo.news',
+  alternateName: ['AI World News', 'AI World News & AI Tools'],
   url: SITE.url,
   inLanguage: 'en',
   publisher: { '@id': `${SITE.url}/#organization` },
   potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${SITE.url}/search/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' },
-}} title="Global AI Intelligence" description="AI news, tools and insights from China, Europe and the United States — in English.">
+}} title="AI World News & AI Tools" description="AI World News and an AI tools directory: news, analysis and tool guides from Europe, the United States and China — in English.">
   <section class="hero bleed intelligence-hero">
-    <p class="hero-kicker">Global AI Intelligence</p>
+    <p class="hero-kicker">AI World News &amp; AI Tools</p>
     <h1>The AI World,<br /><em>Beyond Borders.</em></h1>
-    <p class="lead">AI news, tools and insights from China, Europe and the United States — in English.</p>
+    <p class="lead">AI news, tools and insights from Europe, the United States and China — in English.</p>
     <div class="hero-links">
       <a class="primary" href="#top-stories">Read the top stories <span aria-hidden="true">↗</span></a>
       <a href="/tools/">Explore AI tools <span aria-hidden="true">→</span></a>
     </div>
-    <p class="hero-regions"><span>China</span><i></i><span>Europe</span><i></i><span>United States</span></p>
+    <p class="hero-regions"><span>Europe</span><i></i><span>United States</span><i></i><span>China</span></p>
   </section>
 
   <section id="top-stories" class="home-section" aria-labelledby="top-stories-title">
@@ -161,7 +162,7 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
       {weekly ? (
         <p>{weekly.data.description}</p>
       ) : (
-        <p>A concise view of the week in AI across China, Europe and the United States. The first edition is coming soon.</p>
+        <p>A concise view of the week in AI across Europe, the United States and China. The first edition is coming soon.</p>
       )}
     </div>
     <a class="weekly-link" href="/weekly/">{weekly ? 'Read this week’s edition' : 'Visit the weekly page'} <span aria-hidden="true">→</span></a>

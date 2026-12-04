@@ -28,7 +28,8 @@ const ogImage = new URL(image, Astro.site);
 const organization = {
   '@type': 'NewsMediaOrganization',
   '@id': `${SITE.url}/#organization`,
-  name: 'aiwo.news — AI World News',
+  name: 'aiwo.news',
+  alternateName: 'AI World News',
   url: SITE.url,
   email: SITE.email,
   logo: { '@type': 'ImageObject', url: `${SITE.url}/logo-512.png`, width: 512, height: 512 },
@@ -39,9 +40,9 @@ const path = Astro.url.pathname;
 
 const nav = [
   { href: '/news/', label: 'News' },
-  { href: '/region/china/', label: 'China' },
   { href: '/region/europe/', label: 'Europe' },
   { href: '/region/us/', label: 'US' },
+  { href: '/region/china/', label: 'China' },
   { href: '/tools/', label: 'Tools' },
   { href: '/reviews/', label: 'Reviews' },
   { href: '/weekly/', label: 'Weekly' },
@@ -127,7 +128,7 @@ const nav = [
     VOICE   confident tech-news desk: clean, data-forward, calm
     IDEA    a global intelligence desk: deep navy bands, calm light pages
     COLOUR  deep navy #0b2744 brand band · ice blue #b8ddff accent · coral #ff6b57 for sponsored
-            region colour code: China vermilion · Europe blue · US violet
+            region colour code: Europe blue · US violet · China vermilion
     TYPE    Inter Tight (headlines) + Inter (text)
   */
   :root {

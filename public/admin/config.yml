@@ -45,9 +45,9 @@ collections:
       fields: [date, title]
       default: { field: date, direction: descending }
     view_filters:
-      - { label: China, field: region, pattern: china }
       - { label: Europe, field: region, pattern: europe }
       - { label: US, field: region, pattern: us }
+      - { label: China, field: region, pattern: china }
       - { label: Reviews, field: kind, pattern: review }
       - { label: Drafts, field: draft, pattern: true }
     preview_path: "news/{{slug}}/"
@@ -58,7 +58,7 @@ collections:
       - { name: updated, label: "Updated (only after a substantive change)", widget: datetime, required: false }
       - { name: kind, label: Type, widget: select, default: news, options: [{ label: "News", value: news }, { label: "Product launch", value: launch }, { label: "Review", value: review }, { label: "Weekly", value: weekly }] }
       - { name: category, label: Category, widget: select, options: [{ label: "Models", value: models }, { label: "Products", value: products }, { label: "Robotics", value: robotics }, { label: "Industrial AI", value: industry }, { label: "Compute & Chips", value: compute }, { label: "Funding", value: funding }, { label: "Policy", value: policy }, { label: "Research", value: research }] }
-      - { name: region, label: Region, widget: select, options: [{ label: "China", value: china }, { label: "Europe", value: europe }, { label: "US", value: us }, { label: "Global", value: global }] }
+      - { name: region, label: Region, widget: select, options: [{ label: "Europe", value: europe }, { label: "US", value: us }, { label: "China", value: china }, { label: "Global", value: global }] }
       - { name: tags, label: Tags, widget: list, required: false, hint: "Company, product and topic names" }
       - name: keyPoints
         label: "Key takeaways (3–5)"
@@ -124,7 +124,7 @@ collections:
       - { name: website, label: Website, widget: string, pattern: ["^https?://", "Must be a full URL"] }
       - { name: company, label: Company, widget: string }
       - { name: country, label: "Country (e.g. China, France, United States)", widget: string }
-      - { name: region, label: Region, widget: select, options: [{ label: "China", value: china }, { label: "Europe", value: europe }, { label: "US", value: us }, { label: "Global", value: global }] }
+      - { name: region, label: Region, widget: select, options: [{ label: "Europe", value: europe }, { label: "US", value: us }, { label: "China", value: china }, { label: "Global", value: global }] }
       - { name: category, label: Category, widget: select, options: [{ label: "chat", value: chat }, { label: "video", value: video }, { label: "image", value: image }, { label: "audio", value: audio }, { label: "writing", value: writing }, { label: "coding", value: coding }, { label: "productivity", value: productivity }, { label: "education", value: education }] }
       - { name: pricing, label: Pricing, widget: select, options: [{ label: "free", value: free }, { label: "freemium", value: freemium }, { label: "paid", value: paid }] }
       - { name: platforms, label: Platforms, widget: select, multiple: true, min: 1, options: [{ label: "web", value: web }, { label: "mac", value: mac }, { label: "windows", value: windows }, { label: "ios", value: ios }, { label: "android", value: android }, { label: "api", value: api }] }
