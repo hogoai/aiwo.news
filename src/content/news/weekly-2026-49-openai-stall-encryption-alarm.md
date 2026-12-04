@@ -1,11 +1,11 @@
 ---
 title: "The week in AI: OpenAI stalls, an encryption alarm, and Europe bets on rules and physics"
-description: "Issue #1 of AIWO Global AI Weekly: OpenAI's flat revenue rattles markets, the NSA urges a post-quantum switch, new EU AI Act rules bite, and China's tech giants turn to domestic chips."
+description: "Issue #3 of AIWO Global AI Weekly: OpenAI's flat revenue rattles markets, the NSA urges a post-quantum switch, new EU AI Act rules bite, and China's tech giants turn to domestic chips."
 date: 2026-12-04T20:00:00+01:00
 kind: weekly
 category: industry
 region: global
-issue: 1
+issue: 3
 weekStart: 2026-11-30
 weekEnd: 2026-12-04
 tags: [AI Weekly, OpenAI, NSA, EU AI Act, Mistral, DeepSeek, Nvidia, Anthropic]
@@ -63,7 +63,7 @@ picks:
 sponsored: false
 ---
 
-Welcome to the first issue of **AIWO Global AI Weekly**. Every Friday we pick the stories that mattered most in AI and put Europe, the United States and China side by side. This week had a clear theme: the industry is still growing fast, but money, security and safety are starting to set the pace.
+Welcome to issue #3 of **AIWO Global AI Weekly**. Every Friday we pick the stories that mattered most in AI and put Europe, the United States and China side by side. This week had a clear theme: the industry is still growing fast, but money, security and safety are starting to set the pace.
 
 ## The big picture
 
