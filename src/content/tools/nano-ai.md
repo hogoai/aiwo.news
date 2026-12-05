@@ -10,7 +10,7 @@ category: search
 subcategory: answer-engines
 pricing: freemium
 platforms: [web, ios, android]
-tags: [Nano AI, 纳米AI, 360, AI search, AI agents]
+tags: [Nano AI, 纳米AI, "360", AI search, AI agents]
 updated: 2026-12-05
 headquarters: "Beijing, China"
 startingPrice: "Free; paid membership in the app"
