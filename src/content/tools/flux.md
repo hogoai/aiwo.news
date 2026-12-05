@@ -7,6 +7,7 @@ company: "Black Forest Labs"
 country: Germany
 region: europe
 category: image
+subcategory: image-generators
 pricing: paid
 platforms: [web, api]
 tags: [Black Forest Labs, FLUX, image generation, Germany, video generation]

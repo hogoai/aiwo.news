@@ -7,6 +7,7 @@ company: "iFlytek"
 country: China
 region: china
 category: chat
+subcategory: ai-assistants
 pricing: freemium
 platforms: [web, windows, mac, ios, android, api]
 tags: [iFlytek, Spark, Xinghuo, Chinese AI, speech, education]

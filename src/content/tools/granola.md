@@ -7,6 +7,7 @@ company: "Granola"
 country: United Kingdom
 region: europe
 category: productivity
+subcategory: meeting-notes
 pricing: freemium
 platforms: [mac, windows, ios]
 tags: [Granola, meeting notes, productivity, United Kingdom]

@@ -7,6 +7,7 @@ company: "Langdock"
 country: Germany
 region: europe
 category: agents
+subcategory: agent-platforms
 pricing: paid
 platforms: [web, api]
 tags: [Langdock, Germany, GDPR, AI agents, enterprise AI]

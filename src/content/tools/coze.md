@@ -7,6 +7,7 @@ company: "ByteDance"
 country: China
 region: china
 category: agents
+subcategory: agent-platforms
 pricing: freemium
 platforms: [web, api]
 tags: [Coze, ByteDance, AI agents, no-code, workflows, open source]

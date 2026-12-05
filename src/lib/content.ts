@@ -1,5 +1,5 @@
 import { getCollection } from 'astro:content';
-import { tagSlug, TOOL_CATEGORIES } from '../consts';
+import { tagSlug, TOOL_CATEGORIES, TOOL_SUBCATEGORIES } from '../consts';
 
 export async function getArticles(kind?: string) {
   const all = await getCollection(
@@ -21,6 +21,9 @@ export async function getTools() {
       throw new Error(`Tool file name "${t.id}" is not a valid URL slug: use lower-case letters, digits and single hyphens (e.g. github-copilot.md).`);
     if (RESERVED_TOOL_SLUGS.has(t.id))
       throw new Error(`Tool file name "${t.id}" clashes with a category or reserved page under /tools/. Use the brand name with a qualifier, e.g. "${t.id}-ai".`);
+    const sub = t.data.subcategory;
+    if (sub && !TOOL_SUBCATEGORIES[t.data.category].some((x) => x.id === sub))
+      throw new Error(`Tool "${t.id}": subcategory "${sub}" is not defined for category "${t.data.category}" (see TOOL_SUBCATEGORIES in src/consts.ts).`);
   }
   return all.sort((a, b) => a.data.name.localeCompare(b.data.name));
 }
@@ -31,9 +34,18 @@ export async function getAllTags() {
   const map = new Map<string, { name: string; count: number }>();
   for (const t of [...articles.flatMap((a) => a.data.tags), ...tools.flatMap((t) => t.data.tags)]) {
     const slug = tagSlug(t);
+    if (!slug) continue; // e.g. a tag written only in Chinese characters has no URL slug
     const cur = map.get(slug);
     if (cur) cur.count++;
     else map.set(slug, { name: t, count: 1 });
   }
   return map;
+}
+
+/** Sub-categories of a category that are in use, with their tools (only if at least two are in use). */
+export function subcategoriesInUse(category: (typeof TOOL_CATEGORIES)[number], tools: Awaited<ReturnType<typeof getTools>>) {
+  const used = TOOL_SUBCATEGORIES[category]
+    .map((s) => ({ ...s, tools: tools.filter((t) => t.data.category === category && t.data.subcategory === s.id) }))
+    .filter((s) => s.tools.length);
+  return used.length >= 2 ? used : [];
 }

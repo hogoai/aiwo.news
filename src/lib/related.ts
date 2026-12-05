@@ -49,3 +49,22 @@ export function articlesForTool(tool: Tool, all: Article[], limit = 6): Article[
   const fill = scored.filter((x) => x.s < 3 && x.a.data.region === d.region).sort((x, y) => y.a.data.date.valueOf() - x.a.data.date.valueOf());
   return [...strong, ...fill].slice(0, limit).map((x) => x.a);
 }
+
+/** Alternatives to a tool: editor-picked ids first, then the same sub-category, then the same category. */
+export function toolAlternatives(tool: Tool, all: Tool[], limit = 12): Tool[] {
+  const d = tool.data;
+  const named = d.alternatives.map((id) => all.find((t) => t.id === id)).filter((t): t is Tool => Boolean(t) && t!.id !== tool.id);
+  const rest = all
+    .filter((t) => t.id !== tool.id && t.data.category === d.category && !named.includes(t))
+    .map((t) => {
+      let s = 0;
+      if (d.subcategory && t.data.subcategory === d.subcategory) s += 5;
+      if (t.data.alternatives.includes(tool.id)) s += 3;
+      if (t.data.pricing === d.pricing) s += 1;
+      if (t.data.region === d.region) s += 0.5;
+      return { t, s };
+    })
+    .sort((x, y) => y.s - x.s || x.t.data.name.localeCompare(y.t.data.name))
+    .map((x) => x.t);
+  return [...named, ...rest].slice(0, limit);
+}

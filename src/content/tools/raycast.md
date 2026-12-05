@@ -7,6 +7,7 @@ company: "Raycast"
 country: United Kingdom
 region: europe
 category: productivity
+subcategory: email-and-desktop
 pricing: freemium
 platforms: [mac, windows, ios]
 tags: [Raycast, United Kingdom, launcher, productivity, AI chat]

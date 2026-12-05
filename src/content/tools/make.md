@@ -7,6 +7,7 @@ company: "Make (Celonis)"
 country: Czech Republic
 region: europe
 category: agents
+subcategory: workflow-automation
 pricing: freemium
 platforms: [web, api]
 tags: [Make, Celonis, Czech Republic, automation, AI agents, no-code]

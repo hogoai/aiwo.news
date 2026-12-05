@@ -7,6 +7,7 @@ company: "Lovable"
 country: Sweden
 region: europe
 category: coding
+subcategory: app-builders
 pricing: freemium
 platforms: [web]
 tags: [Lovable, vibe coding, Sweden, app builder]

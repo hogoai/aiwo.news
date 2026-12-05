@@ -7,6 +7,7 @@ company: "Tencent"
 country: China
 region: china
 category: chat
+subcategory: ai-assistants
 pricing: freemium
 platforms: [web, api]
 tags: [Tencent, Hunyuan, Hy4, China, open source, LLM]

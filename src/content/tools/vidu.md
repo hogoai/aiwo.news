@@ -7,6 +7,7 @@ company: "Shengshu Technology"
 country: China
 region: china
 category: video
+subcategory: video-generators
 pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Shengshu, Vidu, video generation, AI video, anime]

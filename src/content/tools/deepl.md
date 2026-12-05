@@ -7,6 +7,7 @@ company: "DeepL SE"
 country: Germany
 region: europe
 category: writing
+subcategory: translation
 pricing: freemium
 platforms: [web, windows, mac, ios, android, api]
 tags: [DeepL, translation, Germany, writing]

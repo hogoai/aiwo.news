@@ -7,6 +7,7 @@ company: "Kuaishou"
 country: China
 region: china
 category: video
+subcategory: video-generators
 pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Kuaishou, Kling, video generation, AI video]

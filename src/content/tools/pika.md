@@ -7,6 +7,7 @@ company: "Pika"
 country: United States
 region: us
 category: video
+subcategory: video-generators
 pricing: freemium
 platforms: [web, ios]
 tags: [Pika, AI video, video effects, social media]

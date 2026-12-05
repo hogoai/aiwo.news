@@ -7,6 +7,7 @@ company: "HeyGen"
 country: United States
 region: us
 category: video
+subcategory: ai-avatars
 pricing: freemium
 platforms: [web, ios, android, api]
 tags: [HeyGen, AI avatars, video translation, AI video, marketing]

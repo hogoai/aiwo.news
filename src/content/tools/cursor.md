@@ -7,6 +7,7 @@ company: "Anysphere"
 country: United States
 region: us
 category: coding
+subcategory: ai-editors
 pricing: freemium
 platforms: [mac, windows]
 tags: [Cursor, coding agents, IDE, vibe coding]

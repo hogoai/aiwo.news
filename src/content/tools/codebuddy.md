@@ -7,6 +7,7 @@ company: "Tencent Cloud"
 country: China
 region: china
 category: coding
+subcategory: code-assistants
 pricing: freemium
 platforms: [mac, windows, api]
 tags: [CodeBuddy, Tencent, China, AI coding, IDE, coding agents]

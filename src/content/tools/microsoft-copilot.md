@@ -7,6 +7,7 @@ company: "Microsoft"
 country: United States
 region: us
 category: productivity
+subcategory: office-suites
 pricing: freemium
 platforms: [web, windows, mac, ios, android]
 tags: [Microsoft, Copilot, Microsoft 365, office]

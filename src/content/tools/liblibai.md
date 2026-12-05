@@ -7,6 +7,7 @@ company: "Evoken (LiblibAI)"
 country: China
 region: china
 category: image
+subcategory: image-generators
 pricing: freemium
 platforms: [web]
 tags: [LiblibAI, image generation, LoRA, ComfyUI, Chinese AI, creators]

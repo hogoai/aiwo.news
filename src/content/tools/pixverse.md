@@ -7,6 +7,7 @@ company: "AIsphere (Aishi Technology)"
 country: China
 region: china
 category: video
+subcategory: video-generators
 pricing: freemium
 platforms: [web, ios, android, api]
 tags: [PixVerse, AIsphere, China, AI video, Alibaba]

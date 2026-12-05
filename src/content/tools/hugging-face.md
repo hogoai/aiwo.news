@@ -7,6 +7,7 @@ company: "Hugging Face"
 country: France / United States
 region: global
 category: coding
+subcategory: developer-platforms
 pricing: freemium
 platforms: [web, api]
 tags: [Hugging Face, open source, models, developers]

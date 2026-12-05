@@ -7,6 +7,7 @@ company: "MetaSota (Shanghai Mita Network Technology)"
 country: China
 region: china
 category: search
+subcategory: answer-engines
 pricing: free
 platforms: [web, ios, android, api]
 tags: [Metaso, MetaSota, China, AI search, research]

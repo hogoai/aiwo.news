@@ -7,6 +7,7 @@ company: DeepSeek
 country: China
 region: china
 category: chat
+subcategory: ai-assistants
 pricing: freemium
 platforms: [web, ios, android, api]
 tags: [DeepSeek, open source, Chinese AI, reasoning]

@@ -7,6 +7,7 @@ company: "Luma AI"
 country: United States
 region: us
 category: video
+subcategory: video-generators
 pricing: paid
 platforms: [web, ios, api]
 tags: [Luma AI, Dream Machine, Ray3, AI video, creative agents]

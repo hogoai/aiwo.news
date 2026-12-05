@@ -93,6 +93,10 @@ const { regions, total, sections = false, placeholder = 'Search tools, companies
       card.hidden = !ok;
       if (ok) shown++;
     }
+    // Hide sub-category groups that have no matching tool left
+    grid?.querySelectorAll<HTMLElement>('.tool-group').forEach((g) => {
+      g.hidden = !g.querySelector('.tool-card:not([hidden])');
+    });
     if (useSections && sectionsView && resultsView) {
       sectionsView.hidden = active;
       resultsView.hidden = !active;

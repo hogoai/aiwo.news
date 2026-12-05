@@ -7,6 +7,7 @@ company: "Gamma Tech"
 country: United States
 region: us
 category: productivity
+subcategory: presentations
 pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Gamma, presentations, slides, design]

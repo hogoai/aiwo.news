@@ -7,6 +7,7 @@ company: "ByteDance"
 country: China
 region: china
 category: coding
+subcategory: ai-editors
 pricing: freemium
 platforms: [mac, windows, web]
 tags: [ByteDance, Trae, coding agents, IDE, Chinese AI]

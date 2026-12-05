@@ -7,6 +7,7 @@ company: "ByteDance"
 country: China
 region: china
 category: chat
+subcategory: ai-assistants
 pricing: freemium
 platforms: [web, windows, mac, ios, android]
 tags: [ByteDance, Doubao, Chinese AI, Seed]

@@ -7,6 +7,7 @@ company: "StackBlitz"
 country: United States
 region: us
 category: coding
+subcategory: app-builders
 pricing: freemium
 platforms: [web]
 tags: [Bolt, StackBlitz, vibe coding, app builder, web development]

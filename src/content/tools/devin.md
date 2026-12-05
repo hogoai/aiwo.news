@@ -7,6 +7,7 @@ company: "Cognition"
 country: United States
 region: us
 category: coding
+subcategory: coding-agents
 pricing: freemium
 platforms: [web, mac, windows, api]
 tags: [Devin, Cognition, Windsurf, AI coding, coding agents]

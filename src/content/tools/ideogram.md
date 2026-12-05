@@ -7,6 +7,7 @@ company: "Ideogram"
 country: Canada
 region: global
 category: image
+subcategory: image-generators
 pricing: freemium
 platforms: [web, ios, api]
 tags: [Ideogram, image generation, typography, design, posters]

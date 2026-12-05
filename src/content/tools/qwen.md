@@ -7,6 +7,7 @@ company: "Alibaba"
 country: China
 region: china
 category: chat
+subcategory: ai-assistants
 pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Alibaba, Qwen, Chinese AI, open source, AI agents]

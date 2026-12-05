@@ -7,6 +7,7 @@ company: "Perplexity AI"
 country: United States
 region: us
 category: search
+subcategory: answer-engines
 pricing: freemium
 platforms: [web, mac, windows, ios, android, api]
 tags: [Perplexity, search, research, Comet]

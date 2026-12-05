@@ -7,6 +7,7 @@ company: "Krea"
 country: United States
 region: us
 category: image
+subcategory: image-generators
 pricing: freemium
 platforms: [web, ios, api]
 tags: [Krea, AI images, AI video, real-time generation]

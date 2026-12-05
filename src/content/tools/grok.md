@@ -7,6 +7,7 @@ company: "xAI"
 country: United States
 region: us
 category: chat
+subcategory: ai-assistants
 pricing: freemium
 platforms: [web, ios, android, api]
 tags: [xAI, Grok, AI assistant, X]

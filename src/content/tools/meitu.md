@@ -7,6 +7,7 @@ company: "Meitu"
 country: China
 region: china
 category: image
+subcategory: photo-editing
 pricing: freemium
 platforms: [web, windows, mac, ios, android]
 logoDomain: meitu.com

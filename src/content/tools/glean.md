@@ -7,6 +7,7 @@ company: "Glean"
 country: United States
 region: us
 category: agents
+subcategory: agent-platforms
 pricing: paid
 platforms: [web, api]
 tags: [Glean, enterprise search, AI agents, knowledge management]

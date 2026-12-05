@@ -7,6 +7,7 @@ company: "neuroflash"
 country: Germany
 region: europe
 category: writing
+subcategory: writing-assistants
 pricing: paid
 platforms: [web, api]
 tags: [neuroflash, Germany, AI writing, marketing, SEO]

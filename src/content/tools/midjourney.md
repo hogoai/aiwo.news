@@ -7,6 +7,7 @@ company: "Midjourney"
 country: United States
 region: us
 category: image
+subcategory: image-generators
 pricing: paid
 platforms: [web]
 tags: [Midjourney, image generation, design, AI art]

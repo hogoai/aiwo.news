@@ -7,6 +7,7 @@ company: "Synthesia"
 country: United Kingdom
 region: europe
 category: video
+subcategory: ai-avatars
 pricing: freemium
 platforms: [web]
 tags: [Synthesia, AI avatars, United Kingdom, video generation]

@@ -7,6 +7,7 @@ company: "Suno"
 country: United States
 region: us
 category: audio
+subcategory: music
 pricing: freemium
 platforms: [web, ios, android]
 tags: [Suno, AI music, audio generation]

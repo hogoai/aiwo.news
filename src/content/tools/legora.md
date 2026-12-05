@@ -7,6 +7,7 @@ company: "Legora"
 country: Sweden
 region: europe
 category: writing
+subcategory: legal
 pricing: paid
 platforms: [web]
 tags: [Legora, legal AI, Sweden, AI agents]

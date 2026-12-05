@@ -7,6 +7,7 @@ company: "NiCE (Cognigy)"
 country: Germany
 region: europe
 category: agents
+subcategory: customer-service
 pricing: paid
 platforms: [web, api]
 tags: [Cognigy, NiCE, Germany, customer service, AI agents, voice AI]

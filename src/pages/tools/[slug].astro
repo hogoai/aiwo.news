@@ -1,13 +1,13 @@
 ---
 import { domainOf } from '../../lib/logo';
-import { articlesForTool } from '../../lib/related';
+import { articlesForTool, toolAlternatives } from '../../lib/related';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ArticleList from '../../components/ArticleList.astro';
 import ToolLogo from '../../components/ToolLogo.astro';
 import ToolCard from '../../components/ToolCard.astro';
 import { label, tagSlug, formatDate } from '../../consts';
-import { getArticles, getTools } from '../../lib/content';
+import { getArticles, getTools, subcategoriesInUse } from '../../lib/content';
 
 export async function getStaticPaths() {
   const tools = await getTools();
@@ -19,12 +19,13 @@ const { Content } = await render(tool);
 const d = tool.data;
 const allTools = await getTools();
 
-// Alternatives: the ones named in the file first, then same-category tools to fill up to 3.
-const named = d.alternatives
-  .map((id) => allTools.find((t) => t.id === id))
-  .filter((t): t is (typeof allTools)[number] => Boolean(t));
-const filler = allTools.filter((t) => t.id !== tool.id && t.data.category === d.category && !named.includes(t));
-const alternatives = [...named, ...filler].slice(0, Math.max(3, named.length));
+// Alternatives: the ones named in the file first, then the same sub-category and category.
+const allAlternatives = toolAlternatives(tool, allTools);
+const alternatives = allAlternatives.slice(0, Math.max(3, d.alternatives.length));
+const hasAltPage = allAlternatives.length >= 3; // same rule as /tools/<id>/alternatives/
+
+// Breadcrumb link to the sub-category page, if that page exists
+const subLabel = subcategoriesInUse(d.category, allTools).find((x) => x.id === d.subcategory)?.label;
 
 const host = d.website.replace(/^https?:\/\//, '').replace(/\/$/, '');
 const sections = [
@@ -56,9 +57,11 @@ const jsonLd: Record<string, unknown>[] = [
   {
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Tools', item: new URL('/tools/', Astro.site).href },
-      { '@type': 'ListItem', position: 2, name: d.name, item: pageUrl },
-    ],
+      { name: 'Tools', item: new URL('/tools/', Astro.site).href },
+      { name: label(d.category), item: new URL(`/tools/${d.category}/`, Astro.site).href },
+      ...(subLabel ? [{ name: subLabel, item: new URL(`/tools/${d.category}/${d.subcategory}/`, Astro.site).href }] : []),
+      { name: d.name, item: pageUrl },
+    ].map((x, i) => ({ '@type': 'ListItem', position: i + 1, ...x })),
   },
 ];
 if (d.faq.length > 0) {
@@ -72,7 +75,7 @@ const title = d.tagline ? `${d.name}: ${d.tagline}` : `${d.name} — ${label(d.c
 ---
 
 <Base title={`${title} | Review, pricing & alternatives`} description={d.description} jsonLd={jsonLd}>
-  <p class="meta"><a href="/tools/">Tools</a> / <a href={`/tools/${d.category}/`}>{label(d.category)}</a> / {d.name}</p>
+  <p class="meta"><a href="/tools/">Tools</a> / <a href={`/tools/${d.category}/`}>{label(d.category)}</a>{subLabel && <> / <a href={`/tools/${d.category}/${d.subcategory}/`}>{subLabel}</a></>} / {d.name}</p>
 
   <header class="tool-hero">
     <ToolLogo name={d.name} region={d.region} logo={d.logo} domain={d.logoDomain ?? domainOf(d.website)} size={84} />
@@ -207,7 +210,10 @@ const title = d.tagline ? `${d.name}: ${d.tagline}` : `${d.name} — ${label(d.c
 
   {alternatives.length > 0 && (
     <section id="alternatives">
-      <h2>{d.name} alternatives</h2>
+      <div class="section-head">
+        <h2>{d.name} alternatives</h2>
+        {hasAltPage && <a href={`/tools/${tool.id}/alternatives/`}>Compare {allAlternatives.length} alternatives <span aria-hidden="true">→</span></a>}
+      </div>
       <div class="grid">{alternatives.map((t) => <ToolCard tool={t} />)}</div>
     </section>
   )}

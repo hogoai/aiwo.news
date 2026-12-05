@@ -7,6 +7,7 @@ company: "Alibaba Group"
 country: China
 region: china
 category: search
+subcategory: answer-engines
 pricing: freemium
 platforms: [web, windows, mac, ios, android]
 tags: [Quark, Alibaba, Qwen, AI search, AI browser, AI glasses]

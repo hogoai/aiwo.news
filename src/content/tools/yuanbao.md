@@ -7,6 +7,7 @@ company: "Tencent"
 country: China
 region: china
 category: chat
+subcategory: ai-assistants
 pricing: free
 platforms: [web, windows, mac, ios, android]
 logoDomain: tencent.com
