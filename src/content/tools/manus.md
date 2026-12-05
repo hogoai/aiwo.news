@@ -6,7 +6,7 @@ website: https://manus.im
 company: "Manus"
 country: Singapore
 region: global
-category: productivity
+category: agents
 pricing: freemium
 platforms: [web, mac, windows, ios, android, api]
 tags: [Manus, AI agents, productivity]

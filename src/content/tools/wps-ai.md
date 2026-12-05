@@ -6,7 +6,7 @@ website: https://www.wps.com
 company: "Kingsoft Office"
 country: China
 region: china
-category: writing
+category: productivity
 pricing: freemium
 platforms: [web, mac, windows, ios, android]
 tags: [WPS AI, Kingsoft Office, WPS Office, China, office AI]

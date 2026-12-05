@@ -6,7 +6,7 @@ website: https://www.quark.cn
 company: "Alibaba Group"
 country: China
 region: china
-category: chat
+category: search
 pricing: freemium
 platforms: [web, windows, mac, ios, android]
 tags: [Quark, Alibaba, Qwen, AI search, AI browser, AI glasses]

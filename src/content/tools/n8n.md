@@ -6,7 +6,7 @@ website: https://n8n.io
 company: "n8n"
 country: Germany
 region: europe
-category: productivity
+category: agents
 pricing: freemium
 platforms: [web]
 tags: [n8n, automation, AI agents, Germany]

@@ -42,7 +42,7 @@ website: https://example.com
 company: Company
 country: China
 region: china         # china | europe | us
-category: video       # chat | video | image | audio | writing | coding | productivity | education
+category: video       # chat | search | agents | productivity | writing | image | video | audio | coding | education
 pricing: freemium     # free | freemium | paid
 platforms: [web, ios] # web | mac | windows | ios | android | api
 tags: [Company]

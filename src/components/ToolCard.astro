@@ -9,6 +9,8 @@ interface Props {
 }
 const { tool } = Astro.props;
 const d = tool.data;
+// Lower-case text the directory search matches against
+const search = [d.name, d.company, d.country, d.description, label(d.category), ...d.tags].join(' ').toLowerCase();
 ---
 
 <article
@@ -17,6 +19,7 @@ const d = tool.data;
   data-pricing={d.pricing}
   data-region={d.region}
   data-platforms={d.platforms.join(' ')}
+  data-search={search}
 >
   <div class="tool-head">
     <ToolLogo name={d.name} region={d.region} logo={d.logo} domain={d.logoDomain ?? domainOf(d.website)} />

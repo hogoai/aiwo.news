@@ -6,7 +6,7 @@ website: https://www.perplexity.ai
 company: "Perplexity AI"
 country: United States
 region: us
-category: chat
+category: search
 pricing: freemium
 platforms: [web, mac, windows, ios, android, api]
 tags: [Perplexity, search, research, Comet]

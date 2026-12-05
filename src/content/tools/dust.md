@@ -6,7 +6,7 @@ website: https://dust.tt
 company: "Dust (Permutation Labs)"
 country: France
 region: europe
-category: productivity
+category: agents
 pricing: freemium
 platforms: [web, api]
 tags: [Dust, France, AI agents, enterprise AI, knowledge management]

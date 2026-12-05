@@ -6,7 +6,7 @@ website: https://zapier.com
 company: "Zapier"
 country: United States
 region: us
-category: productivity
+category: agents
 pricing: freemium
 platforms: [web, api]
 tags: [Zapier, automation, AI agents, no-code, MCP]

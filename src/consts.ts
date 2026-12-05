@@ -51,15 +51,31 @@ export const REGIONS = ['europe', 'us', 'china', 'global'] as const; // display 
 
 // Tool directory
 export const TOOL_CATEGORIES = [
-  'chat',
-  'video',
-  'image',
-  'audio',
-  'writing',
-  'coding',
-  'productivity',
-  'education',
+  'chat', // general AI assistants and chatbots
+  'search', // AI search engines and answer engines
+  'agents', // AI agents, agent platforms and workflow automation
+  'productivity', // office, meetings, notes, presentations
+  'writing', // writing, translation, legal and document drafting
+  'image', // image generation, editing and design
+  'video', // video generation and editing, avatars
+  'audio', // voice, speech, music
+  'coding', // coding assistants, app builders, developer platforms
+  'education', // learning and research assistants
 ] as const;
+
+// Directory navigation: short intro and an icon (24×24 stroke path) per tool category.
+export const TOOL_CATEGORY_INFO: Record<(typeof TOOL_CATEGORIES)[number], { intro: string; icon: string }> = {
+  chat: { intro: 'General AI assistants and chatbots from the leading model makers in the US, Europe and China.', icon: 'M4 5h16v11H9l-5 4z M8 9.5h8 M8 12.5h5' },
+  search: { intro: 'AI search engines that answer questions with cited sources instead of a list of links.', icon: 'M10.5 4a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13z M15.5 15.5 20 20' },
+  agents: { intro: 'AI agents and automation platforms that carry out multi-step tasks, from research to customer service.', icon: 'M7 8h10v9H7z M12 4v4 M9.5 12h.01 M14.5 12h.01 M4 12v2 M20 12v2 M10 20h4' },
+  productivity: { intro: 'AI for everyday office work: meetings and notes, documents, presentations and email.', icon: 'M5 4h14v16H5z M8.5 8h7 M8.5 12h7 M8.5 16h4' },
+  writing: { intro: 'Writing, translation and drafting tools, including specialist AI for legal work.', icon: 'M4 20l4-1 10-10-3-3L5 16z M13.5 7.5l3 3' },
+  image: { intro: 'Image generators and AI photo and design editors, from open models to professional suites.', icon: 'M4 5h16v14H4z M4 16l5-5 4 4 2-2 5 5 M15.5 9h.01' },
+  video: { intro: 'Text-to-video and image-to-video generators, AI video editors and avatar presenters.', icon: 'M4 6h12v12H4z M16 10l4-2.5v9L16 14' },
+  audio: { intro: 'AI voices, speech recognition and music generation.', icon: 'M9 18V6l10-2v12 M9 18a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z M19 16a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z' },
+  coding: { intro: 'Coding assistants, AI-native editors, app builders and platforms for developers.', icon: 'M8.5 8 4.5 12l4 4 M15.5 8l4 4-4 4 M13.5 5l-3 14' },
+  education: { intro: 'Assistants for learning and research that work from your own sources.', icon: 'M3 9l9-4 9 4-9 4z M7 11v4.5c0 1.5 2.2 2.5 5 2.5s5-1 5-2.5V11 M21 9v5' },
+};
 export const PRICING = ['free', 'freemium', 'paid'] as const;
 export const PLATFORMS = ['web', 'mac', 'windows', 'ios', 'android', 'api'] as const;
 
@@ -81,13 +97,15 @@ const LABELS: Record<string, string> = {
   us: 'US',
   global: 'Global',
   chat: 'Chat & Assistants',
+  search: 'AI Search',
+  agents: 'Agents & Automation',
+  productivity: 'Office & Productivity',
+  writing: 'Writing & Translation',
+  image: 'Image & Design',
   video: 'Video',
-  image: 'Image',
-  audio: 'Audio',
-  writing: 'Writing',
+  audio: 'Voice & Audio',
   coding: 'Coding',
-  productivity: 'Productivity',
-  education: 'Education',
+  education: 'Learning & Research',
   free: 'Free',
   freemium: 'Freemium',
   paid: 'Paid',

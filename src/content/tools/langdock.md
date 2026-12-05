@@ -6,7 +6,7 @@ website: https://www.langdock.com
 company: "Langdock"
 country: Germany
 region: europe
-category: productivity
+category: agents
 pricing: paid
 platforms: [web, api]
 tags: [Langdock, Germany, GDPR, AI agents, enterprise AI]
