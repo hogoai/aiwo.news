@@ -1,11 +1,11 @@
 ---
 title: "The week in AI: Anthropic's record IPO, California sues OpenAI, and Washington redraws the chip map"
-description: "Issue #3 of AIWO Global AI Weekly: Anthropic raises $81.3bn in the largest IPO ever, California takes OpenAI to court over agent safety, and a US rule targets remote access to AI chips."
+description: "Issue #7 of AIWO Global AI Weekly: Anthropic raises $81.3bn in the largest IPO ever, California takes OpenAI to court over agent safety, and a US rule targets remote access to AI chips."
 date: 2026-11-20T20:00:00+01:00
 kind: weekly
 category: industry
 region: global
-issue: 3
+issue: 7
 weekStart: 2026-11-16
 weekEnd: 2026-11-20
 tags: [AI Weekly, Anthropic, OpenAI, Export controls, Isomorphic Labs, EU, Alibaba, Tencent]
@@ -64,7 +64,7 @@ picks:
 sponsored: false
 ---
 
-Welcome to issue #3 of **AIWO Global AI Weekly**. Every Friday we pick the stories that mattered most in AI and put Europe, the United States and China side by side. This week, AI met the institutions: the stock market, the courts and the export-control rulebook all moved at once.
+Welcome to issue #7 of **AIWO Global AI Weekly**. Every Friday we pick the stories that mattered most in AI and put Europe, the United States and China side by side. This week, AI met the institutions: the stock market, the courts and the export-control rulebook all moved at once.
 
 ## The big picture
 

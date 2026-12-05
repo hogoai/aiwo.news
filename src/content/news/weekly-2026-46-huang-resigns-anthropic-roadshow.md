@@ -1,11 +1,11 @@
 ---
 title: "The week in AI: Huang resigns, Anthropic opens its IPO book, and Fable 5.2 arrives"
-description: "Issue #2 of AIWO Global AI Weekly: Jensen Huang leaves Nvidia, Anthropic launches its IPO roadshow, new frontier models from Anthropic and Google, and big rounds for Fractile and Agile Robots."
+description: "Issue #6 of AIWO Global AI Weekly: Jensen Huang leaves Nvidia, Anthropic launches its IPO roadshow, new frontier models from Anthropic and Google, and big rounds for Fractile and Agile Robots."
 date: 2026-11-13T20:00:00+01:00
 kind: weekly
 category: industry
 region: global
-issue: 2
+issue: 6
 weekStart: 2026-11-09
 weekEnd: 2026-11-13
 tags: [AI Weekly, Nvidia, Anthropic, Claude, Google, Gemini, Fractile, Agile Robots, Baidu]
@@ -67,7 +67,7 @@ picks:
 sponsored: false
 ---
 
-Welcome to issue #2 of **AIWO Global AI Weekly**, where we put the most important AI stories from Europe, the United States and China side by side every Friday. This was one of the busiest weeks of the year: the AI industry's best-known leader left his company, its biggest IPO went on the road, and two labs shipped new frontier models.
+Welcome to issue #6 of **AIWO Global AI Weekly**, where we put the most important AI stories from Europe, the United States and China side by side every Friday. This was one of the busiest weeks of the year: the AI industry's best-known leader left his company, its biggest IPO went on the road, and two labs shipped new frontier models.
 
 ## The big picture
 
