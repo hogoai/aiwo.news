@@ -1,11 +1,11 @@
 ---
 title: "The week in AI: Huang returns, chips surface in Shanghai, and agents start approving code"
-description: "Issue #2 of AIWO Global AI Weekly: Nvidia reinstates Jensen Huang, Blackwell chips turn up at a Shanghai data centre, Anthropic launches Claude Ship, and the EU confirms a data leak."
+description: "Issue #4 of AIWO Global AI Weekly: Nvidia reinstates Jensen Huang, Blackwell chips turn up at a Shanghai data centre, Anthropic launches Claude Ship, and the EU confirms a data leak."
 date: 2026-11-27T20:00:00+01:00
 kind: weekly
 category: industry
 region: global
-issue: 2
+issue: 4
 weekStart: 2026-11-23
 weekEnd: 2026-11-27
 tags: [AI Weekly, Nvidia, Anthropic, Claude, Zhipu, EU, ElevenLabs, Huawei]
@@ -62,7 +62,7 @@ picks:
 sponsored: false
 ---
 
-Welcome to issue #2 of **AIWO Global AI Weekly**, where we put the most important AI stories from Europe, the United States and China side by side every Friday. This week was about trust: who runs the world's most valuable chip company, where its chips end up, and how far companies will let AI agents act on their own.
+Welcome to issue #4 of **AIWO Global AI Weekly**, where we put the most important AI stories from Europe, the United States and China side by side every Friday. This week was about trust: who runs the world's most valuable chip company, where its chips end up, and how far companies will let AI agents act on their own.
 
 ## The big picture
 
