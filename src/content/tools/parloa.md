@@ -6,7 +6,7 @@ website: https://www.parloa.com
 company: "Parloa"
 country: Germany
 region: europe
-category: audio
+category: agents
 pricing: paid
 platforms: [web, api]
 tags: [Parloa, Germany, voice AI, customer service, AI agents]

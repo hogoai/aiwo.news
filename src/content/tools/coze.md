@@ -6,7 +6,7 @@ website: https://www.coze.com
 company: "ByteDance"
 country: China
 region: china
-category: productivity
+category: agents
 pricing: freemium
 platforms: [web, api]
 tags: [Coze, ByteDance, AI agents, no-code, workflows, open source]

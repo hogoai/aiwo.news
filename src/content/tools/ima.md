@@ -6,7 +6,7 @@ website: https://ima.qq.com
 company: "Tencent"
 country: China
 region: china
-category: productivity
+category: education
 pricing: free
 platforms: [web, mac, windows, ios, android]
 tags: [ima, Tencent, China, knowledge base, AI notes, Hunyuan]

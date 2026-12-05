@@ -1,0 +1,58 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ToolCard from '../../../components/ToolCard.astro';
+import ToolNav from '../../../components/ToolNav.astro';
+import ToolFilters from '../../../components/ToolFilters.astro';
+import { TOOL_CATEGORIES, TOOL_CATEGORY_INFO, REGIONS, label } from '../../../consts';
+import { getTools } from '../../../lib/content';
+
+export async function getStaticPaths() {
+  const tools = await getTools();
+  return TOOL_CATEGORIES.filter((c) => tools.some((t) => t.data.category === c)).map((category) => ({ params: { category } }));
+}
+
+const category = Astro.params.category as (typeof TOOL_CATEGORIES)[number];
+const all = await getTools();
+const tools = all
+  .filter((t) => t.data.category === category)
+  .sort((a, b) => Number(b.data.featured) - Number(a.data.featured) || a.data.name.localeCompare(b.data.name));
+const counts = Object.fromEntries(TOOL_CATEGORIES.map((c) => [c, all.filter((t) => t.data.category === c).length]));
+const regions = REGIONS.filter((r) => tools.some((t) => t.data.region === r));
+const info = TOOL_CATEGORY_INFO[category];
+const byRegion = regions.map((r) => `${tools.filter((t) => t.data.region === r).length} from ${label(r)}`).join(', ');
+---
+
+<Base
+  title={`${label(category)} AI tools`}
+  description={`${tools.length} ${label(category).toLowerCase()} AI tools from Europe, the US and China. ${info.intro}`}
+>
+  <p class="meta"><a href="/tools/">Tools</a> / {label(category)}</p>
+  <h1>
+    <svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d={info.icon} /></svg>
+    {label(category)}
+  </h1>
+  <p class="lead">{info.intro} <span class="split">{tools.length} tools: {byRegion}.</span></p>
+
+  <div class="dir-layout">
+    <aside class="dir-side"><ToolNav counts={counts} total={all.length} current={category} mode="page" /></aside>
+    <div class="dir-main">
+      <ToolFilters regions={regions} total={tools.length} placeholder={`Search ${label(category).toLowerCase()} tools…`} />
+      <div class="grid dir-grid" id="tool-grid">{tools.map((t) => <ToolCard tool={t} />)}</div>
+      <p class="empty" id="no-match" hidden>No tools match these filters.</p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  h1 { display: flex; align-items: center; gap: 12px; }
+  .cat-icon { width: 34px; height: 34px; flex: none; fill: none; stroke: light-dark(var(--brand-2), var(--accent)); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .split { white-space: nowrap; }
+  .dir-layout { display: grid; grid-template-columns: 236px minmax(0, 1fr); gap: 28px; align-items: start; }
+  .dir-side { position: sticky; top: 88px; align-self: start; }
+  .dir-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+  @media (max-width: 860px) {
+    .dir-layout { grid-template-columns: 1fr; gap: 6px; }
+    .dir-side { top: var(--tool-nav-top, 0px); z-index: 5; }
+    .split { white-space: normal; }
+  }
+</style>

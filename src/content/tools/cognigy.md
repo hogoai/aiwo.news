@@ -6,7 +6,7 @@ website: https://www.cognigy.com
 company: "NiCE (Cognigy)"
 country: Germany
 region: europe
-category: chat
+category: agents
 pricing: paid
 platforms: [web, api]
 tags: [Cognigy, NiCE, Germany, customer service, AI agents, voice AI]

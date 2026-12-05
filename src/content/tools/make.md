@@ -6,7 +6,7 @@ website: https://www.make.com
 company: "Make (Celonis)"
 country: Czech Republic
 region: europe
-category: productivity
+category: agents
 pricing: freemium
 platforms: [web, api]
 tags: [Make, Celonis, Czech Republic, automation, AI agents, no-code]

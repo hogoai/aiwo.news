@@ -6,7 +6,7 @@ website: https://www.glean.com
 company: "Glean"
 country: United States
 region: us
-category: productivity
+category: agents
 pricing: paid
 platforms: [web, api]
 tags: [Glean, enterprise search, AI agents, knowledge management]
