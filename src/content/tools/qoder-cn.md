@@ -10,7 +10,7 @@ category: coding
 subcategory: code-assistants
 pricing: freemium
 platforms: [mac, windows, ios, android]
-tags: [Qoder CN, Tongyi Lingma, 通义灵码, Alibaba Cloud, Qwen]
+tags: [Qoder CN, Tongyi Lingma, Alibaba Cloud, Qwen]
 updated: 2026-12-05
 founded: "2023 (as Tongyi Lingma)"
 headquarters: "Hangzhou, China"

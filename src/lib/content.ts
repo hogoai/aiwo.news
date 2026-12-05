@@ -34,6 +34,7 @@ export async function getAllTags() {
   const map = new Map<string, { name: string; count: number }>();
   for (const t of [...articles.flatMap((a) => a.data.tags), ...tools.flatMap((t) => t.data.tags)]) {
     const slug = tagSlug(t);
+    if (!slug) continue; // e.g. a tag written only in Chinese characters has no URL slug
     const cur = map.get(slug);
     if (cur) cur.count++;
     else map.set(slug, { name: t, count: 1 });
