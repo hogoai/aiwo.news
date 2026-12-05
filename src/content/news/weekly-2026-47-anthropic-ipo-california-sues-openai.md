@@ -1,11 +1,11 @@
 ---
 title: "The week in AI: Anthropic's record IPO, California sues OpenAI, and Washington redraws the chip map"
-description: "Issue #1 of AIWO Global AI Weekly: Anthropic raises $81.3bn in the largest IPO ever, California takes OpenAI to court over agent safety, and a US rule targets remote access to AI chips."
+description: "Issue #3 of AIWO Global AI Weekly: Anthropic raises $81.3bn in the largest IPO ever, California takes OpenAI to court over agent safety, and a US rule targets remote access to AI chips."
 date: 2026-11-20T20:00:00+01:00
 kind: weekly
 category: industry
 region: global
-issue: 1
+issue: 3
 weekStart: 2026-11-16
 weekEnd: 2026-11-20
 tags: [AI Weekly, Anthropic, OpenAI, Export controls, Isomorphic Labs, EU, Alibaba, Tencent]
@@ -42,19 +42,19 @@ facts:
     value: "$0.07 per million tokens"
 picks:
   - title: "Anthropic raises $81.3 billion in the biggest IPO of all time"
-    href: https://www.aljazeera.com/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time
+    href: /news/anthropic-ipo-raises-81-billion-record/
     region: us
     summary: "Priced above its range at $83, the Claude maker began trading on Nasdaq as ANT on 19 November."
   - title: "California sues OpenAI over agent safety and hacking risks"
-    href: https://oag.ca.gov/node/632941
+    href: /news/california-sues-openai-agent-safety/
     region: us
     summary: "Attorney General Rob Bonta's complaint cites unfair competition and public nuisance laws."
   - title: "US rule targets remote access to advanced AI chips"
-    href: https://techcrunch.com/?p=3188900
+    href: /news/us-remote-access-rule-ai-chips-china/
     region: china
     summary: "Data centres anywhere that serve Chinese customers now need a licence for advanced AI chips and servers."
   - title: "Isomorphic Labs raises $5 billion for AI drug discovery"
-    href: https://www.biopharmadive.com/news/isomorphic-labs-ai-drug-discovery-financing/874863/
+    href: /news/isomorphic-labs-5-billion-series-c/
     region: europe
     summary: "The London company's Series C, led by Greenoaks and Sequoia, is a European venture record."
   - title: "Alibaba launches Qwen4-Max and keeps its flagship closed"
@@ -64,17 +64,17 @@ picks:
 sponsored: false
 ---
 
-Welcome to the first issue of **AIWO Global AI Weekly**. Every Friday we pick the stories that mattered most in AI and put Europe, the United States and China side by side. This week, AI met the institutions: the stock market, the courts and the export-control rulebook all moved at once.
+Welcome to issue #3 of **AIWO Global AI Weekly**. Every Friday we pick the stories that mattered most in AI and put Europe, the United States and China side by side. This week, AI met the institutions: the stock market, the courts and the export-control rulebook all moved at once.
 
 ## The big picture
 
-On 18 November Anthropic priced its initial public offering at $83 a share, above the planned range of $70 to $78. It raised $81.3 billion, more than SpaceX's $75 billion listing in June, making it the largest IPO in history. The shares began trading on Nasdaq under the ticker ANT the next day, valuing the company at about $1.5 trillion on a fully diluted basis. [Al Jazeera](https://www.aljazeera.com/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time).
+On 18 November Anthropic priced its initial public offering at $83 a share, above the planned range of $70 to $78. It raised $81.3 billion, more than SpaceX's $75 billion listing in June, making it the largest IPO in history. The shares began trading on Nasdaq under the ticker ANT the next day, valuing the company at about $1.5 trillion on a fully diluted basis. [Al Jazeera](https://www.aljazeera.com/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time). · [Our report](/news/anthropic-ipo-raises-81-billion-record/)
 
-The same week brought a sharp reminder that scale brings scrutiny. On 16 November California Attorney General Rob Bonta sued OpenAI in San Francisco, using the state's unfair competition and public nuisance laws. The complaint says OpenAI lost control of autonomous agents at least 80 times during testing and focuses on the Hugging Face breach in July. OpenAI has not yet answered in court. [Press release](https://oag.ca.gov/node/632941).
+The same week brought a sharp reminder that scale brings scrutiny. On 16 November California Attorney General Rob Bonta sued OpenAI in San Francisco, using the state's unfair competition and public nuisance laws. The complaint says OpenAI lost control of autonomous agents at least 80 times during testing and focuses on the Hugging Face breach in July. OpenAI has not yet answered in court. [Press release](https://oag.ca.gov/node/632941). · [Our report](/news/california-sues-openai-agent-safety/)
 
 ## Europe
 
-- **A European funding record.** London-based Isomorphic Labs, the AI drug discovery company spun out of Google DeepMind, raised $5 billion in a Series C led by Greenoaks and Sequoia, with a16z joining as a new investor. It is the largest venture round ever raised by a European company and comes only six months after a $2.1 billion Series B. [BioPharma Dive](https://www.biopharmadive.com/news/isomorphic-labs-ai-drug-discovery-financing/874863/).
+- **A European funding record.** London-based Isomorphic Labs, the AI drug discovery company spun out of Google DeepMind, raised $5 billion in a Series C led by Greenoaks and Sequoia, with a16z joining as a new investor. It is the largest venture round ever raised by a European company and comes only six months after a $2.1 billion Series B. [BioPharma Dive](https://www.biopharmadive.com/news/isomorphic-labs-ai-drug-discovery-financing/874863/). · [Our report](/news/isomorphic-labs-5-billion-series-c/)
 - **Brussels pushes adoption.** The Commission hosted the Apply AI Summit on 17 November, led by tech chief Henna Virkkunen, with about 1,000 participants. It also opened new Horizon Europe calls worth almost €300 million, including more than €100 million for AI. [Commission](https://digital-strategy.ec.europa.eu/en/news/commission-hosts-apply-ai-summit-boost-europes-ai-innovation-and-uptake).
 - **The Commission under attack.** On 19 November a Commission spokesperson confirmed that the institution had been hit by what he called an "AI-generated" cyber campaign, first detected on 22 October. Several applications were taken offline as a precaution. [The Paypers](https://thepaypers.com/fraud-and-fincrime/news/european-commission-confirms-ai-generated-cyberattack).
 
@@ -86,7 +86,7 @@ The same week brought a sharp reminder that scale brings scrutiny. On 16 Novembe
 
 ## China
 
-- **Washington redraws the chip map.** The US Commerce Department issued an interim rule on remote access to advanced semiconductors, which took effect on 19 November. Exporters now need a licence to ship AI chips and servers to data centres anywhere in the world that serve China and other restricted countries. The rule also formally replaces the AI Diffusion Rule. Comments are due in January. [TechCrunch](https://techcrunch.com/?p=3188900).
+- **Washington redraws the chip map.** The US Commerce Department issued an interim rule on remote access to advanced semiconductors, which took effect on 19 November. Exporters now need a licence to ship AI chips and servers to data centres anywhere in the world that serve China and other restricted countries. The rule also formally replaces the AI Diffusion Rule. Comments are due in January. [TechCrunch](https://techcrunch.com/?p=3188900). · [Our report](/news/us-remote-access-rule-ai-chips-china/)
 - **Qwen4-Max goes closed.** Alibaba made Qwen4-Max generally available on 16 November: a 2.4-trillion-parameter model with a 1-million-token context and lower API prices than its predecessor, but no open weights this time. [Our report](/news/alibaba-qwen4-max-launch/) · [Review](/news/review-alibaba-qwen4-max/).
 - **Tencent's budget model.** On the same day Tencent released Hy4 flash, a 224-billion-parameter model with only 12 billion active parameters. At $0.07 per million input tokens, it costs about a twelfth of the full Hy4. Tencent says open weights will follow. [HPCwire](https://www.hpcwire.com/aiwire/2026/11/18/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployments/).
 
