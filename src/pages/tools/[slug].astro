@@ -72,7 +72,7 @@ const title = d.tagline ? `${d.name}: ${d.tagline}` : `${d.name} — ${label(d.c
 ---
 
 <Base title={`${title} | Review, pricing & alternatives`} description={d.description} jsonLd={jsonLd}>
-  <p class="meta"><a href="/tools/">Tools</a> / <a href={`/tools/category/${d.category}/`}>{label(d.category)}</a> / {d.name}</p>
+  <p class="meta"><a href="/tools/">Tools</a> / <a href={`/tools/${d.category}/`}>{label(d.category)}</a> / {d.name}</p>
 
   <header class="tool-hero">
     <ToolLogo name={d.name} region={d.region} logo={d.logo} domain={d.logoDomain ?? domainOf(d.website)} size={84} />

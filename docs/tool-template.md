@@ -1,6 +1,13 @@
 ---
 # Tool profile template for aiwo.news
 # Copy to src/content/tools/<tool-id>.md (the file name becomes the URL /tools/<tool-id>/).
+# URL rules for <tool-id> (checked at build time):
+#   - the official brand name, lower-case, words joined by single hyphens: github-copilot, le-chat, hailuo-ai
+#   - Chinese tools: the common Latin/pinyin brand name (yuanbao, doubao, kling); put the Chinese name in tags
+#   - no category, year, version or company suffix unless the brand itself needs it
+#   - must not equal a category id (chat, search, agents, productivity, writing, image, video, audio,
+#     coding, education) or a reserved word (category, compare, alternatives, page, new, all)
+#   - never rename a published tool file: its URL is permanent
 # Every field below is shown on the tool page in this order:
 #   hero → key takeaways → overview → features → use cases → pricing → pros & cons
 #   → getting started → who it's for → FAQ → alternatives → related news → sources

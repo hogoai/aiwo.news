@@ -2,7 +2,7 @@
 // Category navigation for the tool directory: a sticky sidebar on wide screens,
 // a horizontally scrolling chip bar on phones.
 // mode "anchor": links jump to the category sections on /tools/ (with scroll-spy);
-// mode "page": links go to the category pages /tools/category/<id>/.
+// mode "page": links go to the category pages /tools/<id>/.
 import { TOOL_CATEGORIES, TOOL_CATEGORY_INFO, label } from '../consts';
 
 interface Props {
@@ -14,7 +14,7 @@ interface Props {
 const { counts, total, current = 'all', mode = 'page' } = Astro.props;
 const cats = TOOL_CATEGORIES.filter((c) => counts[c]);
 const allIcon = 'M4 4h7v7H4z M13 4h7v7h-7z M4 13h7v7H4z M13 13h7v7h-7z';
-const href = (c: string) => (mode === 'anchor' ? `#cat-${c}` : `/tools/category/${c}/`);
+const href = (c: string) => (mode === 'anchor' ? `#cat-${c}` : `/tools/${c}/`);
 ---
 
 <div class="tool-nav" role="navigation" aria-label="Tool categories" data-mode={mode}>
