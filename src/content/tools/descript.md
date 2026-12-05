@@ -7,6 +7,7 @@ company: "Descript"
 country: United States
 region: us
 category: video
+subcategory: video-editing
 pricing: freemium
 platforms: [web, mac, windows]
 tags: [Descript, video editing, podcasts, transcription, Underlord]

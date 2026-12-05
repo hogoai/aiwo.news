@@ -7,6 +7,7 @@ company: "ElevenLabs"
 country: United States
 region: us
 category: audio
+subcategory: voice-generation
 pricing: freemium
 platforms: [web, ios, android, api]
 tags: [ElevenLabs, text to speech, voice cloning, audio generation]

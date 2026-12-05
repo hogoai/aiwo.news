@@ -7,6 +7,7 @@ company: "Google"
 country: United States
 region: us
 category: education
+subcategory: ai-notebooks
 pricing: freemium
 platforms: [web, ios, android]
 logoDomain: google.com

@@ -7,6 +7,7 @@ company: "Zhipu AI (Z.ai)"
 country: China
 region: china
 category: chat
+subcategory: ai-assistants
 pricing: freemium
 platforms: [web, api]
 tags: [Zhipu AI, GLM, Z.ai, Chinese AI, coding agents, open source]

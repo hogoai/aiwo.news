@@ -7,6 +7,7 @@ company: "Stability AI"
 country: United Kingdom
 region: europe
 category: image
+subcategory: image-generators
 pricing: freemium
 platforms: [web, api]
 tags: [Stability AI, Stable Diffusion, image generation, open source, United Kingdom]

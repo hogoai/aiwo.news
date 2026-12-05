@@ -7,6 +7,7 @@ company: "Alibaba (Tongyi Lab)"
 country: China
 region: china
 category: video
+subcategory: video-generators
 pricing: freemium
 platforms: [web, api]
 tags: [Wan, Wanxiang, Alibaba, China, AI video, open source]

@@ -1,0 +1,16 @@
+---
+// Sub-category pages, e.g. /tools/coding/app-builders/ (only for categories with 2+ sub-categories in use).
+import ToolCategoryPage from '../../../components/ToolCategoryPage.astro';
+import { TOOL_CATEGORIES } from '../../../consts';
+import { getTools, subcategoriesInUse } from '../../../lib/content';
+
+export async function getStaticPaths() {
+  const tools = await getTools();
+  return TOOL_CATEGORIES.flatMap((category) =>
+    subcategoriesInUse(category, tools).map((s) => ({ params: { category, sub: s.id } })),
+  );
+}
+const { category, sub } = Astro.params as { category: (typeof TOOL_CATEGORIES)[number]; sub: string };
+---
+
+<ToolCategoryPage category={category} subcategory={sub} />

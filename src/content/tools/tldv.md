@@ -7,6 +7,7 @@ company: "tl;dv"
 country: Germany
 region: europe
 category: productivity
+subcategory: meeting-notes
 pricing: freemium
 platforms: [web, mac, windows, ios, android]
 tags: [tl;dv, meeting notes, transcription, Germany, sales]

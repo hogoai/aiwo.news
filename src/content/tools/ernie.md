@@ -7,6 +7,7 @@ company: "Baidu"
 country: China
 region: china
 category: chat
+subcategory: ai-assistants
 pricing: free
 platforms: [web, ios, android, api]
 logoDomain: baidu.com

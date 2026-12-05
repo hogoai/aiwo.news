@@ -7,6 +7,7 @@ company: "Kittl"
 country: Germany
 region: europe
 category: image
+subcategory: design
 pricing: freemium
 platforms: [web]
 tags: [Kittl, Germany, Berlin, graphic design, AI images, print on demand]

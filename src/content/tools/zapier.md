@@ -7,6 +7,7 @@ company: "Zapier"
 country: United States
 region: us
 category: agents
+subcategory: workflow-automation
 pricing: freemium
 platforms: [web, api]
 tags: [Zapier, automation, AI agents, no-code, MCP]

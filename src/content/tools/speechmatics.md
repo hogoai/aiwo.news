@@ -7,6 +7,7 @@ company: "Speechmatics"
 country: United Kingdom
 region: europe
 category: audio
+subcategory: speech-recognition
 pricing: freemium
 platforms: [web, api]
 tags: [Speechmatics, speech-to-text, voice AI, United Kingdom, transcription]

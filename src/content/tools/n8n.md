@@ -7,6 +7,7 @@ company: "n8n"
 country: Germany
 region: europe
 category: agents
+subcategory: workflow-automation
 pricing: freemium
 platforms: [web]
 tags: [n8n, automation, AI agents, Germany]

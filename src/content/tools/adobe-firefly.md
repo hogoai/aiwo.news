@@ -7,6 +7,7 @@ company: "Adobe"
 country: United States
 region: us
 category: image
+subcategory: design
 pricing: freemium
 platforms: [web, ios, android]
 tags: [Adobe, Firefly, Photoshop, image generation, AI video]

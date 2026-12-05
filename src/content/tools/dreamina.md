@@ -7,6 +7,7 @@ company: "ByteDance (CapCut)"
 country: China
 region: china
 category: video
+subcategory: video-generators
 pricing: freemium
 platforms: [web, ios, android, api]
 logoDomain: capcut.com

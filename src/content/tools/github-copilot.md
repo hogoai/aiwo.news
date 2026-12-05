@@ -7,6 +7,7 @@ company: "GitHub (Microsoft)"
 country: United States
 region: us
 category: coding
+subcategory: code-assistants
 pricing: freemium
 platforms: [web, mac, windows]
 logoDomain: github.com

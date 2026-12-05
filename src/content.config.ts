@@ -55,6 +55,7 @@ const tools = defineCollection({
     country: z.string(), // e.g. "China", "France", "United States"
     region: z.enum(REGIONS),
     category: z.enum(TOOL_CATEGORIES),
+    subcategory: z.string().optional(), // id from TOOL_SUBCATEGORIES[category] in src/consts.ts (checked at build)
     pricing: z.enum(PRICING),
     platforms: z.array(z.enum(PLATFORMS)).min(1),
     tags: z.array(z.string()).default([]),

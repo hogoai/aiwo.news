@@ -7,6 +7,7 @@ company: "Fyxer AI"
 country: United Kingdom
 region: europe
 category: productivity
+subcategory: email-and-desktop
 pricing: freemium
 platforms: [web]
 tags: [Fyxer, United Kingdom, email, meeting notes, AI assistant]

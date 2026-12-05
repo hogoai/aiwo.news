@@ -7,6 +7,7 @@ company: "StepFun"
 country: China
 region: china
 category: chat
+subcategory: ai-assistants
 pricing: freemium
 platforms: [web, ios, android, api]
 tags: [StepFun, Yuewen, Step 3.5, Chinese AI, open source, multimodal]

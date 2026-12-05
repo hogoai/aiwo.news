@@ -7,6 +7,7 @@ company: "Photoroom"
 country: France
 region: europe
 category: image
+subcategory: photo-editing
 pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Photoroom, photo editing, e-commerce, France, image generation]

@@ -7,6 +7,7 @@ company: "OpenAI"
 country: United States
 region: us
 category: chat
+subcategory: ai-assistants
 pricing: freemium
 platforms: [web, mac, windows, ios, android, api]
 tags: [OpenAI, GPT, AI assistant, chatbot]

@@ -7,6 +7,7 @@ company: "Fireflies.ai"
 country: United States
 region: us
 category: productivity
+subcategory: meeting-notes
 pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Fireflies, meeting notes, transcription, sales, CRM]

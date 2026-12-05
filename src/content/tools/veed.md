@@ -7,6 +7,7 @@ company: "VEED"
 country: United Kingdom
 region: europe
 category: video
+subcategory: video-editing
 pricing: freemium
 platforms: [web, ios, android, api]
 tags: [VEED, United Kingdom, video editing, subtitles, AI video]

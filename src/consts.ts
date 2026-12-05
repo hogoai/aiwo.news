@@ -63,6 +63,62 @@ export const TOOL_CATEGORIES = [
   'education', // learning and research assistants
 ] as const;
 
+// Sub-categories per tool category: URL /tools/<category>/<id>/. Optional per tool; a category's
+// sub-category navigation appears once at least two of its sub-categories are in use.
+export type ToolSubcategory = { id: string; label: string; intro: string };
+export const TOOL_SUBCATEGORIES: Record<(typeof TOOL_CATEGORIES)[number], ToolSubcategory[]> = {
+  chat: [
+    { id: 'ai-assistants', label: 'AI assistants', intro: 'General AI assistants from the companies that build their own frontier models.' },
+    { id: 'multi-model-chat', label: 'Multi-model chat', intro: 'Chat apps that give access to models from several AI labs in one place.' },
+  ],
+  search: [
+    { id: 'answer-engines', label: 'Answer engines', intro: 'Search engines that answer questions directly, with links to their sources.' },
+  ],
+  agents: [
+    { id: 'general-agents', label: 'General-purpose agents', intro: 'Agents that take a goal and carry out research, documents, slides or code on their own.' },
+    { id: 'agent-platforms', label: 'Agent platforms', intro: 'Platforms for companies to build, connect and govern their own AI agents.' },
+    { id: 'workflow-automation', label: 'Workflow automation', intro: 'Tools that connect apps and run automated workflows with AI steps.' },
+    { id: 'customer-service', label: 'Customer service agents', intro: 'Voice and chat agents for contact centres and customer support.' },
+  ],
+  productivity: [
+    { id: 'meeting-notes', label: 'Meeting notes', intro: 'AI note-takers that record, transcribe and summarise meetings.' },
+    { id: 'presentations', label: 'Presentations', intro: 'Tools that create slide decks and visual documents from a prompt.' },
+    { id: 'office-suites', label: 'Office suites', intro: 'AI assistants built into office software, documents and workspaces.' },
+    { id: 'email-and-desktop', label: 'Email & desktop', intro: 'AI that sorts email, drafts replies or speeds up work on the desktop.' },
+  ],
+  writing: [
+    { id: 'writing-assistants', label: 'Writing assistants', intro: 'Tools that draft, edit and improve text.' },
+    { id: 'translation', label: 'Translation', intro: 'AI translation for text, documents and speech.' },
+    { id: 'legal', label: 'Legal AI', intro: 'AI for legal research, document review and contract drafting.' },
+  ],
+  image: [
+    { id: 'image-generators', label: 'Image generators', intro: 'Text-to-image models and apps, from open weights to closed services.' },
+    { id: 'design', label: 'Design', intro: 'Design tools with AI for graphics, brand assets and marketing visuals.' },
+    { id: 'photo-editing', label: 'Photo editing', intro: 'AI photo editors for product shots, portraits and background removal.' },
+  ],
+  video: [
+    { id: 'video-generators', label: 'Video generators', intro: 'Text-to-video and image-to-video models.' },
+    { id: 'ai-avatars', label: 'AI avatars', intro: 'Presenter videos with AI avatars and voices, for training and marketing.' },
+    { id: 'video-editing', label: 'Video editing', intro: 'Video editors that use AI for cutting, subtitles and clean-up.' },
+  ],
+  audio: [
+    { id: 'voice-generation', label: 'Voice generation', intro: 'Text-to-speech, voice cloning and AI-produced audio content.' },
+    { id: 'music', label: 'Music', intro: 'AI music generators that write and produce songs.' },
+    { id: 'speech-recognition', label: 'Speech recognition', intro: 'Speech-to-text engines and transcription APIs.' },
+  ],
+  coding: [
+    { id: 'ai-editors', label: 'AI code editors', intro: 'Code editors built around AI, with agents inside the IDE.' },
+    { id: 'code-assistants', label: 'Code assistants', intro: 'Assistants that plug into existing editors for completion, chat and reviews.' },
+    { id: 'coding-agents', label: 'Coding agents', intro: 'Agents that take on programming tasks in the terminal or the cloud and return finished changes.' },
+    { id: 'app-builders', label: 'App builders', intro: 'Tools that build web apps from a description, for people who do not want to write code.' },
+    { id: 'developer-platforms', label: 'Developer platforms', intro: 'Platforms for finding, hosting and running AI models.' },
+  ],
+  education: [
+    { id: 'research-assistants', label: 'Research assistants', intro: 'AI that finds, reads and summarises scientific papers.' },
+    { id: 'ai-notebooks', label: 'AI notebooks', intro: 'Notebooks that answer questions from your own documents and sources.' },
+  ],
+};
+
 // Directory navigation: short intro and an icon (24×24 stroke path) per tool category.
 export const TOOL_CATEGORY_INFO: Record<(typeof TOOL_CATEGORIES)[number], { intro: string; icon: string }> = {
   chat: { intro: 'General AI assistants and chatbots from the leading model makers in the US, Europe and China.', icon: 'M4 5h16v11H9l-5 4z M8 9.5h8 M8 12.5h5' },

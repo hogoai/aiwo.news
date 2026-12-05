@@ -7,6 +7,7 @@ company: "Otter.ai"
 country: United States
 region: us
 category: productivity
+subcategory: meeting-notes
 pricing: freemium
 platforms: [web, ios, android]
 tags: [Otter.ai, meeting notes, transcription, United States]

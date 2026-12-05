@@ -7,6 +7,7 @@ company: "Dust (Permutation Labs)"
 country: France
 region: europe
 category: agents
+subcategory: agent-platforms
 pricing: freemium
 platforms: [web, api]
 tags: [Dust, France, AI agents, enterprise AI, knowledge management]

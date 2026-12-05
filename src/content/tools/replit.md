@@ -7,6 +7,7 @@ company: "Replit"
 country: United States
 region: us
 category: coding
+subcategory: app-builders
 pricing: freemium
 platforms: [web, mac, windows, ios, android]
 tags: [Replit, vibe coding, AI agents, app builder, coding]

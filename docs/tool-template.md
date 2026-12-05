@@ -22,6 +22,7 @@ company: "Company"
 country: China                # as shown on the badge
 region: china                 # china | europe | us | global
 category: chat                # chat | search | agents | productivity | writing | image | video | audio | coding | education
+subcategory: ai-assistants    # optional; ids per category in TOOL_SUBCATEGORIES (src/consts.ts), checked at build
 pricing: freemium             # free | freemium | paid
 platforms: [web, ios, android, api]   # web | mac | windows | ios | android | api
 tags: [Company, Tool name]    # tags also link related news to this tool

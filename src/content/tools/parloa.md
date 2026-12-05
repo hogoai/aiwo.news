@@ -7,6 +7,7 @@ company: "Parloa"
 country: Germany
 region: europe
 category: agents
+subcategory: customer-service
 pricing: paid
 platforms: [web, api]
 tags: [Parloa, Germany, voice AI, customer service, AI agents]

@@ -7,6 +7,7 @@ company: "Manus"
 country: Singapore
 region: global
 category: agents
+subcategory: general-agents
 pricing: freemium
 platforms: [web, mac, windows, ios, android, api]
 tags: [Manus, AI agents, productivity]

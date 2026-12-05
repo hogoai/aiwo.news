@@ -7,6 +7,7 @@ company: "Skywork AI (Kunlun Tech)"
 country: China
 region: china
 category: agents
+subcategory: general-agents
 pricing: freemium
 platforms: [web, windows, mac, ios, android]
 tags: [Skywork, Kunlun Tech, AI agents, slides, deep research]

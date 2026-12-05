@@ -7,6 +7,7 @@ company: Mistral AI
 country: France
 region: europe
 category: chat
+subcategory: ai-assistants
 pricing: freemium
 platforms: [web, ios, android]
 tags: [Mistral AI, Le Chat, France, Mistral Vibe, AI agents]

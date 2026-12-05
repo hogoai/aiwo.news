@@ -7,6 +7,7 @@ company: "Google"
 country: United States
 region: us
 category: chat
+subcategory: ai-assistants
 pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Google, Gemini, AI assistant, multimodal]

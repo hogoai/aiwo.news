@@ -7,6 +7,7 @@ company: "Moonshot AI"
 country: China
 region: china
 category: chat
+subcategory: ai-assistants
 pricing: freemium
 platforms: [web, ios, android, api]
 logoDomain: moonshot.ai

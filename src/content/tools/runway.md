@@ -7,6 +7,7 @@ company: "Runway"
 country: United States
 region: us
 category: video
+subcategory: video-generators
 pricing: freemium
 platforms: [web, ios, api]
 tags: [Runway, video generation, AI video, filmmaking]
