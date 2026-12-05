@@ -43,7 +43,7 @@ const counts = Object.fromEntries(byCat.map((c) => [c.id, c.tools.length]));
                 <svg class="cat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d={TOOL_CATEGORY_INFO[c.id].icon} /></svg>
                 {label(c.id)} <span class="n">{c.tools.length}</span>
               </h2>
-              <a href={`/tools/category/${c.id}/`}>
+              <a href={`/tools/${c.id}/`}>
                 {c.tools.length > PER_SECTION ? `All ${c.tools.length}` : 'Category page'} <span aria-hidden="true">→</span>
               </a>
             </div>
@@ -64,7 +64,7 @@ const counts = Object.fromEntries(byCat.map((c) => [c.id, c.tools.length]));
 <script>
   // Old links such as /tools/?category=coding now have their own category pages.
   const cat = new URLSearchParams(location.search).get('category');
-  if (cat && /^[a-z-]+$/.test(cat)) location.replace(`/tools/category/${cat}/`);
+  if (cat && /^[a-z-]+$/.test(cat)) location.replace(`/tools/${cat}/`);
 </script>
 
 <style>
