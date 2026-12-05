@@ -45,23 +45,23 @@ facts:
     value: "$500m at $8.5bn"
 picks:
   - title: "Jensen Huang resigns as Nvidia CEO"
-    href: https://letsdatascience.com/news/reports-of-second-affair-put-nvidia-ceo-jensen-huangs-future-dacd4bf4
+    href: /news/jensen-huang-resigns-nvidia-ceo/
     region: us
     summary: "Colette Kress becomes interim CEO and Harvey C. Jones the board's first chair."
   - title: "Anthropic launches IPO roadshow at $70 to $78 a share"
-    href: https://letsdatascience.com/news/anthropic-launches-roadshow-for-proposed-ipo-of-825-million
+    href: /news/anthropic-ipo-roadshow-price-range/
     region: us
     summary: "The Claude maker plans a Nasdaq listing under the ticker ANT."
   - title: "Fractile raises $720m for AI inference chips"
-    href: https://letsdatascience.com/news/fractile-reportedly-raises-720m-at-7b-valuation-according-to-b11c5d76
+    href: /news/fractile-inference-chip-series-c/
     region: europe
     summary: "The UK government backs the London chip designer, now valued at over £5 billion."
   - title: "Agile Robots raises $500m led by SoftBank"
-    href: https://www.automate.org/robotics/news/physical-ai-leader-agile-robots-raises-500-million-series-f-at-8-5-billion-valuation-to-accelerate-global-growth
+    href: /news/agile-robots-500-million-series-f-softbank/
     region: europe
     summary: "The Munich robot maker reaches an $8.5 billion valuation, with Nvidia and Hitachi investing."
   - title: "Baidu releases ERNIE 5.5 Flash Preview"
-    href: https://ai-tldr.dev/releases/baidu-ernie-5-5-flash-preview/
+    href: /news/baidu-ernie-5-5-flash-preview/
     region: china
     summary: "A 280-billion-parameter model for agentic coding, with open weights promised under Apache 2.0."
 sponsored: false
@@ -71,15 +71,15 @@ Welcome to issue #2 of **AIWO Global AI Weekly**, where we put the most importan
 
 ## The big picture
 
-On 12 November Nvidia announced that Jensen Huang had resigned as president, chief executive and board member, effective immediately, 33 years after he co-founded the company. Chief financial officer Colette Kress became interim CEO, and Harvey C. Jones was named the board's first chair. Nvidia gave no reason. Four days earlier the board had opened an independent investigation into reports that Huang had been the target of a foreign intelligence effort, and Huang had told employees he had been unfaithful to his wife. Nvidia's third-quarter results remain scheduled for 17 November. [Let's Data Science](https://letsdatascience.com/news/reports-of-second-affair-put-nvidia-ceo-jensen-huangs-future-dacd4bf4) · [Mixed](https://mixed-news.com/en/jensen-huang-resigns-nvidia-ceo-colette-kress-interim/).
+On 12 November Nvidia announced that Jensen Huang had resigned as president, chief executive and board member, effective immediately, 33 years after he co-founded the company. Chief financial officer Colette Kress became interim CEO, and Harvey C. Jones was named the board's first chair. Nvidia gave no reason. Four days earlier the board had opened an independent investigation into reports that Huang had been the target of a foreign intelligence effort, and Huang had told employees he had been unfaithful to his wife. Nvidia's third-quarter results remain scheduled for 17 November. [Let's Data Science](https://letsdatascience.com/news/reports-of-second-affair-put-nvidia-ceo-jensen-huangs-future-dacd4bf4) · [Mixed](https://mixed-news.com/en/jensen-huang-resigns-nvidia-ceo-colette-kress-interim/). · [Our report](/news/jensen-huang-resigns-nvidia-ceo/)
 
-At the same time, Anthropic began marketing the largest AI listing yet. On 10 November it launched its IPO roadshow, offering 825 million Class A shares at an expected $70 to $78 each, with a planned Nasdaq listing under the ticker ANT. At the range, the base deal would raise between about $58 billion and $64 billion. [Let's Data Science](https://letsdatascience.com/news/anthropic-launches-roadshow-for-proposed-ipo-of-825-million).
+At the same time, Anthropic began marketing the largest AI listing yet. On 10 November it launched its IPO roadshow, offering 825 million Class A shares at an expected $70 to $78 each, with a planned Nasdaq listing under the ticker ANT. At the range, the base deal would raise between about $58 billion and $64 billion. [Let's Data Science](https://letsdatascience.com/news/anthropic-launches-roadshow-for-proposed-ipo-of-825-million). · [Our report](/news/anthropic-ipo-roadshow-price-range/)
 
 ## Europe
 
 - **€10 billion for scale-ups.** On 9 November the European Investment Bank Group, seven EU member states and institutional investors committed more than €10 billion in new equity for European tech scale-ups, the second phase of the European Tech Champions Initiative. Member states including Germany, Italy, Spain and the Netherlands are putting about €2 billion into a fund-of-funds. [Brussels Times](https://www.brusselstimes.com/2399951/eu-nations-and-investors-pledge-e10b-to-boost-tech-scale-ups) · [Trending Topics](https://www.trendingtopics.eu/eib-10-billion-euros-scale-ups-uniqa-etci/).
-- **A British chip bet.** London and Bristol-based Fractile raised a $720 million Series C to build AI inference chips, confirmed by the UK government on 11 November. The government's Sovereign AI fund invested, and the company is valued at over £5 billion, up from about $1 billion in May. Its first production chips are due in 2027. [Let's Data Science](https://letsdatascience.com/news/fractile-reportedly-raises-720m-at-7b-valuation-according-to-b11c5d76).
-- **Munich robots.** Agile Robots closed a $500 million Series F led by SoftBank on 12 November, valuing the Munich physical-AI company at $8.5 billion. Nvidia and Hitachi also invested, bringing total funding to $2 billion. [A3](https://www.automate.org/robotics/news/physical-ai-leader-agile-robots-raises-500-million-series-f-at-8-5-billion-valuation-to-accelerate-global-growth).
+- **A British chip bet.** London and Bristol-based Fractile raised a $720 million Series C to build AI inference chips, confirmed by the UK government on 11 November. The government's Sovereign AI fund invested, and the company is valued at over £5 billion, up from about $1 billion in May. Its first production chips are due in 2027. [Let's Data Science](https://letsdatascience.com/news/fractile-reportedly-raises-720m-at-7b-valuation-according-to-b11c5d76). · [Our report](/news/fractile-inference-chip-series-c/)
+- **Munich robots.** Agile Robots closed a $500 million Series F led by SoftBank on 12 November, valuing the Munich physical-AI company at $8.5 billion. Nvidia and Hitachi also invested, bringing total funding to $2 billion. [A3](https://www.automate.org/robotics/news/physical-ai-leader-agile-robots-raises-500-million-series-f-at-8-5-billion-valuation-to-accelerate-global-growth). · [Our report](/news/agile-robots-500-million-series-f-softbank/)
 
 ## United States
 
@@ -88,7 +88,7 @@ At the same time, Anthropic began marketing the largest AI listing yet. On 10 No
 
 ## China
 
-- **ERNIE 5.5 Flash Preview.** Baidu released ERNIE 5.5 Flash Preview on 11 November, the first post-trained model on its new Flash base: a mixture-of-experts model with 280 billion parameters, 14 billion of them active, and a 1-million-token context. It is available through Baidu's Qianfan API, and Baidu says the weights will follow under Apache 2.0. [AI/TLDR](https://ai-tldr.dev/releases/baidu-ernie-5-5-flash-preview/).
+- **ERNIE 5.5 Flash Preview.** Baidu released ERNIE 5.5 Flash Preview on 11 November, the first post-trained model on its new Flash base: a mixture-of-experts model with 280 billion parameters, 14 billion of them active, and a 1-million-token context. It is available through Baidu's Qianfan API, and Baidu says the weights will follow under Apache 2.0. [AI/TLDR](https://ai-tldr.dev/releases/baidu-ernie-5-5-flash-preview/). · [Our report](/news/baidu-ernie-5-5-flash-preview/)
 - **Baidu World.** At its annual conference on 12 November Baidu also presented its full AI stack, including a 1,024-card Tianchi supernode and a roadmap for its Kunlunxin chips. [HPCwire](https://www.hpcwire.com/aiwire/2026/11/12/baidu-expands-ai-portfolio-across-chips-cloud-models-and-agents/).
 
 ## What to watch next week

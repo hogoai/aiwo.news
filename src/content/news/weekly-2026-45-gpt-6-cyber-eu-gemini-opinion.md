@@ -45,23 +45,23 @@ facts:
     value: "$0.07 per second at 720p (−30%)"
 picks:
   - title: "OpenAI launches GPT-6 Cyber for authorised security work"
-    href: https://openai.com/index/introducing-gpt-6-cyber/
+    href: /news/openai-gpt-6-cyber-security-model/
     region: us
     summary: "A GPT-6 Astra variant for vulnerability research, rated 'Critical' and limited to approved customers."
   - title: "EU court adviser: chatbots can infringe publishers' rights"
-    href: https://fourweekmba.com/ai-eu-adviser-gemini-may-breach-press-rights-first-genai-case/
+    href: /news/eu-court-adviser-gemini-press-publishers-rights/
     region: europe
     summary: "Advocate General Szpunar's non-binding opinion in the first generative AI case at the Court of Justice."
   - title: "Mistral expands Studio with managed agents"
-    href: https://magica.com/news/mistral-studio-managed-agents-apps-enterprise-control
+    href: /news/mistral-studio-managed-agents/
     region: europe
     summary: "Agents, workflows and apps on one platform, with on-premises deployment promised by the end of November."
   - title: "Tencent launches Hy4 with vision and computer use"
-    href: https://technode.com/2026/11/04/tencent-launches-hy4-with-vision-and-computer-use-capabilities/
+    href: /news/tencent-hy4-vision-computer-use/
     region: china
     summary: "Tencent's flagship model can now read images and operate software, inside WorkBuddy and CodeBuddy."
   - title: "Moonshot publishes Kimi K3.1 Pro weights"
-    href: https://www.respan.ai/articles/chinese-ai-models
+    href: /news/moonshot-kimi-k3-1-pro-open-weights/
     region: china
     summary: "The downloadable Kimi flagship ships under a licence with an extra deal for large AI service providers."
 sponsored: false
@@ -71,13 +71,13 @@ Welcome to the first issue of **AIWO Global AI Weekly**. Every Friday we pick th
 
 ## The big picture
 
-On 5 November OpenAI released GPT-6 Cyber, a version of GPT-6 Astra trained to find and validate exploitable vulnerabilities. OpenAI rates it "Critical" for cybersecurity under its Preparedness Framework, up from "High" for its predecessor. On OpenAI's ExploitGym test it scored 48.5%, against 32.1% for GPT-5.6 Cyber, and it stayed within the scope researchers set far more reliably. Access is limited to approved customers of OpenAI's Daybreak programme. The same model powered OpenAI's report a day earlier of 948 privilege-escalation exploits in Linux. [OpenAI](https://openai.com/index/introducing-gpt-6-cyber/) · [eSecurity Planet](https://www.esecurityplanet.com/news/news-openai-gpt-6-cyber-security-benchmarks/).
+On 5 November OpenAI released GPT-6 Cyber, a version of GPT-6 Astra trained to find and validate exploitable vulnerabilities. OpenAI rates it "Critical" for cybersecurity under its Preparedness Framework, up from "High" for its predecessor. On OpenAI's ExploitGym test it scored 48.5%, against 32.1% for GPT-5.6 Cyber, and it stayed within the scope researchers set far more reliably. Access is limited to approved customers of OpenAI's Daybreak programme. The same model powered OpenAI's report a day earlier of 948 privilege-escalation exploits in Linux. [OpenAI](https://openai.com/index/introducing-gpt-6-cyber/) · [eSecurity Planet](https://www.esecurityplanet.com/news/news-openai-gpt-6-cyber-security-benchmarks/). · [Our report](/news/openai-gpt-6-cyber-security-model/)
 
-In Luxembourg, the question was copyright. On 3 November Advocate General Maciej Szpunar told the EU Court of Justice that a chatbot which retrieves a press article in real time and reuses it to answer users may, in certain circumstances, infringe publishers' rights. The case pits Hungarian publisher Like Company against Google over Gemini, and the court calls it the first generative AI case to reach it. Facts stay free to use; the opinion is about reusing an article's form of expression so closely that readers do not need the original. It is not binding; the court will rule later. [FourWeekMBA](https://fourweekmba.com/ai-eu-adviser-gemini-may-breach-press-rights-first-genai-case/) · [Courthouse News](https://courthousenews.com/eu-legal-adviser-finds-limited-uses-of-google-ai-could-run-afoul-of-publishers-rights/).
+In Luxembourg, the question was copyright. On 3 November Advocate General Maciej Szpunar told the EU Court of Justice that a chatbot which retrieves a press article in real time and reuses it to answer users may, in certain circumstances, infringe publishers' rights. The case pits Hungarian publisher Like Company against Google over Gemini, and the court calls it the first generative AI case to reach it. Facts stay free to use; the opinion is about reusing an article's form of expression so closely that readers do not need the original. It is not binding; the court will rule later. [FourWeekMBA](https://fourweekmba.com/ai-eu-adviser-gemini-may-breach-press-rights-first-genai-case/) · [Courthouse News](https://courthousenews.com/eu-legal-adviser-finds-limited-uses-of-google-ai-could-run-afoul-of-publishers-rights/). · [Our report](/news/eu-court-adviser-gemini-press-publishers-rights/)
 
 ## Europe
 
-- **Mistral builds a home for agents.** On 5 November Mistral expanded its Studio platform with managed agents, an Agents SDK, apps and evaluation tools, mostly in public preview, plus generally available workflows. Private-cloud and on-premises versions are due at the end of November. The release is built around Mistral Large 4, whose weights Mistral published in late October. [Magica](https://magica.com/news/mistral-studio-managed-agents-apps-enterprise-control).
+- **Mistral builds a home for agents.** On 5 November Mistral expanded its Studio platform with managed agents, an Agents SDK, apps and evaluation tools, mostly in public preview, plus generally available workflows. Private-cloud and on-premises versions are due at the end of November. The release is built around Mistral Large 4, whose weights Mistral published in late October. [Magica](https://magica.com/news/mistral-studio-managed-agents-apps-enterprise-control). · [Our report](/news/mistral-studio-managed-agents/)
 - **Germany sets AI goals.** According to a governance brief by Quantidal, the German government published a task force report on 2 November that aims for an "AI-enabled Germany" by 2030, with measurable objectives and 18 cross-government measures. [Quantidal](https://quantidal.substack.com/p/ai-governance-and-risk-brief-november).
 - **Bavaria looks at AI agents.** Bavaria's data protection authority, BayLDA, named AI agents a supervisory priority for 2027 on 3 November and published its first guidance on how GDPR applies to them. [Purple Mirror](https://purplemirror.substack.com/p/eu-asia-pacific-ai-governance-and).
 
@@ -89,8 +89,8 @@ In Luxembourg, the question was copyright. On 3 November Advocate General Maciej
 
 ## China
 
-- **Tencent's Hy4.** Tencent launched Hy4 on 4 November, adding visual understanding and computer use to its flagship model for the first time and putting it into WorkBuddy and CodeBuddy. API prices stay at $0.834 / $2.501 per million input / output tokens, with a 50% TokenHub discount until the end of the year. Tencent said open weights and a cheaper Flash version would follow. [TechNode](https://technode.com/2026/11/04/tencent-launches-hy4-with-vision-and-computer-use-capabilities/) · [AF.NET](https://af.net/realtime/tencent-launches-770b-hy4-model-with-vision-and-computer-use-capabilities/) · [Tool profile](/tools/hunyuan/).
-- **Kimi K3.1 Pro goes open.** Moonshot AI published the weights of Kimi K3.1 Pro on 4 November. Its licence grants MIT-style rights but requires a separate agreement for AI service businesses with more than $20 million in annual revenue. [Respan](https://www.respan.ai/articles/chinese-ai-models).
+- **Tencent's Hy4.** Tencent launched Hy4 on 4 November, adding visual understanding and computer use to its flagship model for the first time and putting it into WorkBuddy and CodeBuddy. API prices stay at $0.834 / $2.501 per million input / output tokens, with a 50% TokenHub discount until the end of the year. Tencent said open weights and a cheaper Flash version would follow. [TechNode](https://technode.com/2026/11/04/tencent-launches-hy4-with-vision-and-computer-use-capabilities/) · [AF.NET](https://af.net/realtime/tencent-launches-770b-hy4-model-with-vision-and-computer-use-capabilities/) · [Tool profile](/tools/hunyuan/). · [Our report](/news/tencent-hy4-vision-computer-use/)
+- **Kimi K3.1 Pro goes open.** Moonshot AI published the weights of Kimi K3.1 Pro on 4 November. Its licence grants MIT-style rights but requires a separate agreement for AI service businesses with more than $20 million in annual revenue. [Respan](https://www.respan.ai/articles/chinese-ai-models). · [Our report](/news/moonshot-kimi-k3-1-pro-open-weights/)
 - **Baidu's two-step release.** Baidu published the weights of ERNIE 5.5 Flash Base, an end-of-pre-training checkpoint, on 5 November and promised a post-trained version soon. [TechJack Solutions](https://techjacksolutions.com/?p=109653).
 
 ## What to watch next week

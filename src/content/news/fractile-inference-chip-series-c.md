@@ -2,6 +2,7 @@
 title: "UK chip start-up Fractile raises record Series C to take on Nvidia in AI inference"
 description: "Company filings show the London-based maker of memory-integrated inference chips has raised more than half a billion pounds, backed by the UK's Sovereign AI Fund, valuing it at around $7 billion."
 date: 2026-10-30
+updated: 2026-12-05
 category: compute
 region: europe
 tags: [Fractile, chips, inference, United Kingdom, funding]
@@ -10,6 +11,9 @@ sources:
   - https://www.silicon.co.uk/cloud/ai/fractile-funding-round-2-632302
   - https://finimize.com/content/ai-chip-startup-fractile-hits-7-billion-valuation
   - https://thenextweb.com/news/fractile-220m-inference-chip
+  - https://letsdatascience.com/news/fractile-reportedly-raises-720m-at-7b-valuation-according-to-b11c5d76
+  - https://techfundingnews.com/?p=73867
+  - https://pulse2.com/fractile-720-million-series-c-funding-led-by-thrive-capital-lightspeed-redpoint-and-founders-fund-to-develop-next-generation-ai-chips/
 logoDomain: fractile.ai
 keyPoints:
   - "London start-up Fractile raised a record Series C for a European chip company, announced as $720 million on 11 November."
@@ -60,7 +64,16 @@ Europe has strong AI research and a growing number of model developers, but very
 
 For the UK specifically, Fractile is a test of whether state-backed investment and procurement can help build a domestic champion in a market where Nvidia's position is extremely strong.
 
-*Update, December 2026: on 11 November, Fractile officially announced a $720 million Series C, led by Thrive Capital, Founders Fund, Lightspeed and Redpoint, at a valuation of about $7 billion.*
+## Update: round confirmed on 11 November
+
+On 11 November 2026 Fractile officially announced the round as a **$720 million Series C**, co-led by **Thrive Capital, Founders Fund, Lightspeed and Redpoint**. The UK government confirmed the deal the same day, describing it as worth more than £500 million and valuing the company at over £5 billion. The Financial Times put the valuation at about $7 billion, roughly seven times the level of the May Series B.
+
+- **Government investors:** the UK's Sovereign AI Venture Fund and the British Business Bank backed the round.
+- **Other investors:** the government also named CapitalG among the participants.
+- **Filings vs announcement:** the Companies House filings reported in October showed about £577 million (around $774 million) of Series C shares issued between September and October, somewhat more than the announced $720 million.
+- **Plans:** the money will fund engineering and the commercial launch of Fractile's first chips and systems, planned for 2027.
+
+The confirmation landed in a strong week for European AI hardware and robotics: Munich's Agile Robots raised $500 million a day later, and the European Investment Bank set up a €10 billion pool for tech scale-ups.
 
 ## What to watch
 
