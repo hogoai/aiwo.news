@@ -17,7 +17,7 @@ const allIcon = 'M4 4h7v7H4z M13 4h7v7h-7z M4 13h7v7H4z M13 13h7v7h-7z';
 const href = (c: string) => (mode === 'anchor' ? `#cat-${c}` : `/tools/category/${c}/`);
 ---
 
-<nav class="tool-nav" aria-label="Tool categories" data-mode={mode}>
+<div class="tool-nav" role="navigation" aria-label="Tool categories" data-mode={mode}>
   <p class="tool-nav-title">Categories</p>
   <ul>
     <li>
@@ -35,7 +35,7 @@ const href = (c: string) => (mode === 'anchor' ? `#cat-${c}` : `/tools/category/
       </li>
     ))}
   </ul>
-</nav>
+</div>
 
 <style>
   .tool-nav { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 10px; box-shadow: var(--shadow); max-height: calc(100vh - 110px); overflow-y: auto; }

@@ -55,6 +55,10 @@ const { regions, total, sections = false, placeholder = 'Search tools, companies
   select { font: inherit; font-size: .9rem; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); min-height: 44px; }
   .reset { font: inherit; font-size: .9rem; font-weight: 600; border: 0; background: none; color: var(--link); cursor: pointer; min-height: 44px; padding: 0 6px; }
   .tool-count { margin: 0 0 18px; }
+  @media (max-width: 640px) {
+    .tool-filters label:not(.search) { flex: 1 1 30%; }
+    select { width: 100%; padding: 0 8px; font-size: .85rem; }
+  }
 </style>
 
 <script>
