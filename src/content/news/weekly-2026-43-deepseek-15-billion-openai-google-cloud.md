@@ -1,11 +1,11 @@
 ---
 title: "The week in AI: DeepSeek raises $15 billion, OpenAI lands on Google Cloud, and Beijing drafts AI export rules"
-description: "Issue #3 of AIWO Global AI Weekly: a record round for DeepSeek, OpenAI models on all three big clouds, Mistral's Voxtral 3 voice agents, and China's new export-control draft."
+description: "Issue #8 of AIWO Global AI Weekly: a record round for DeepSeek, OpenAI models on all three big clouds, Mistral's Voxtral 3 voice agents, and China's new export-control draft."
 date: 2026-10-23T20:00:00+01:00
 kind: weekly
 category: industry
 region: global
-issue: 3
+issue: 8
 weekStart: 2026-10-19
 weekEnd: 2026-10-23
 tags: [AI Weekly, DeepSeek, OpenAI, Google Cloud, Mistral, Huawei, Unitree, Moonshot, Export controls]
@@ -59,7 +59,7 @@ picks:
 sponsored: false
 ---
 
-Welcome to issue #3 of **AIWO Global AI Weekly**, where we put the most important AI stories from Europe, the United States and China side by side every Friday. This was China's week: its best-known AI lab closed one of the country's largest funding rounds, reportedly began shaping Huawei's chips, and found itself inside a new export-control regime.
+Welcome to issue #8 of **AIWO Global AI Weekly**, where we put the most important AI stories from Europe, the United States and China side by side every Friday. This was China's week: its best-known AI lab closed one of the country's largest funding rounds, reportedly began shaping Huawei's chips, and found itself inside a new export-control regime.
 
 ## The big picture
 

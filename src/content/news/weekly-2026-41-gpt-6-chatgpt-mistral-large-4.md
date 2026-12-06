@@ -1,11 +1,11 @@
 ---
 title: "The week in AI: GPT-6 reaches ChatGPT, Mistral previews a trillion-parameter model, and DeepSeek goes fundraising"
-description: "Issue #1 of AIWO Global AI Weekly: OpenAI rolls GPT-6 out to all ChatGPT users, Mistral and Aleph Alpha release new European models, and DeepSeek nears a record round."
+description: "Issue #6 of AIWO Global AI Weekly: OpenAI rolls GPT-6 out to all ChatGPT users, Mistral and Aleph Alpha release new European models, and DeepSeek nears a record round."
 date: 2026-10-09T20:00:00+01:00
 kind: weekly
 category: industry
 region: global
-issue: 1
+issue: 6
 weekStart: 2026-10-05
 weekEnd: 2026-10-09
 tags: [AI Weekly, OpenAI, ChatGPT, Mistral, Aleph Alpha, Anthropic, DeepSeek, Google]
@@ -64,7 +64,7 @@ picks:
 sponsored: false
 ---
 
-Welcome to the first issue of **AIWO Global AI Weekly**. Every Friday we pick the most important AI stories from Europe, the United States and China and put them side by side, so you can see how the three regions are moving in the same week. This week the biggest AI product in the world changed its engine, two European labs released new models, and China's best-known AI start-up went looking for record funding.
+Welcome to issue #6 of **AIWO Global AI Weekly**, where we put the most important AI stories from Europe, the United States and China side by side every Friday. This week the biggest AI product in the world changed its engine, two European labs released new models, and China's best-known AI start-up went looking for record funding.
 
 ## The big picture
 
