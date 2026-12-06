@@ -1,11 +1,11 @@
 ---
 title: "The week in AI: Anthropic opens its books, Google unveils Gemini 4 Carbon, and Mistral releases Large 4"
-description: "Issue #4 of AIWO Global AI Weekly: Anthropic's public S-1, Google's strongest model for cyber defenders, Mistral's open trillion-parameter weights and Alibaba Cloud's move into Amsterdam."
+description: "Issue #9 of AIWO Global AI Weekly: Anthropic's public S-1, Google's strongest model for cyber defenders, Mistral's open trillion-parameter weights and Alibaba Cloud's move into Amsterdam."
 date: 2026-10-30T20:00:00+01:00
 kind: weekly
 category: industry
 region: global
-issue: 4
+issue: 9
 weekStart: 2026-10-26
 weekEnd: 2026-10-30
 tags: [AI Weekly, Anthropic, IPO, Google, Gemini, Mistral, Fractile, Alibaba Cloud, OpenAI, GitHub]
@@ -64,7 +64,7 @@ picks:
 sponsored: false
 ---
 
-Welcome to issue #4 of **AIWO Global AI Weekly**, where we put the most important AI stories from Europe, the United States and China side by side every Friday. This week the most anticipated AI listing showed its numbers, Google claimed the top of the rankings with a model most people cannot use yet, and Europe got its first trillion-parameter open model.
+Welcome to issue #9 of **AIWO Global AI Weekly**, where we put the most important AI stories from Europe, the United States and China side by side every Friday. This week the most anticipated AI listing showed its numbers, Google claimed the top of the rankings with a model most people cannot use yet, and Europe got its first trillion-parameter open model.
 
 ## The big picture
 

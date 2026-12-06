@@ -1,11 +1,11 @@
 ---
 title: "The week in AI: Gemini 4 Argon opens up, Meta's Muse Wonder, and Kling 4.0 goes global"
-description: "Issue #2 of AIWO Global AI Weekly: Google and Meta ship new frontier models, Nvidia pledges $250m of compute to UK safety research, and Kuaishou launches 30-second AI video."
+description: "Issue #7 of AIWO Global AI Weekly: Google and Meta ship new frontier models, Nvidia pledges $250m of compute to UK safety research, and Kuaishou launches 30-second AI video."
 date: 2026-10-16T20:00:00+01:00
 kind: weekly
 category: industry
 region: global
-issue: 2
+issue: 7
 weekStart: 2026-10-12
 weekEnd: 2026-10-16
 tags: [AI Weekly, Google, Gemini, Meta, Nvidia, Black Forest Labs, Kuaishou, Kling, Apple]
@@ -61,7 +61,7 @@ picks:
 sponsored: false
 ---
 
-Welcome to issue #2 of **AIWO Global AI Weekly**, where we put the most important AI stories from Europe, the United States and China side by side every Friday. This week two US giants shipped frontier models within a day of each other, Nvidia put money behind agent safety in Britain, and Chinese AI video took another step forward.
+Welcome to issue #7 of **AIWO Global AI Weekly**, where we put the most important AI stories from Europe, the United States and China side by side every Friday. This week two US giants shipped frontier models within a day of each other, Nvidia put money behind agent safety in Britain, and Chinese AI video took another step forward.
 
 ## The big picture
 

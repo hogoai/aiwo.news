@@ -1,11 +1,11 @@
 ---
 title: "The week in AI: GPT-6 Cyber, an EU court opinion on Gemini, and Tencent's Hy4"
-description: "Issue #5 of AIWO Global AI Weekly: OpenAI ships a 'Critical'-rated cyber model, an EU court adviser says chatbots can breach publishers' rights, and Tencent launches Hy4."
+description: "Issue #10 of AIWO Global AI Weekly: OpenAI ships a 'Critical'-rated cyber model, an EU court adviser says chatbots can breach publishers' rights, and Tencent launches Hy4."
 date: 2026-11-06T20:00:00+01:00
 kind: weekly
 category: industry
 region: global
-issue: 5
+issue: 10
 weekStart: 2026-11-02
 weekEnd: 2026-11-06
 tags: [AI Weekly, OpenAI, Copyright, EU, Mistral, Tencent, Moonshot, Anthropic, Google]
@@ -67,7 +67,7 @@ picks:
 sponsored: false
 ---
 
-Welcome to issue #5 of **AIWO Global AI Weekly**. Every Friday we pick the stories that mattered most in AI and put Europe, the United States and China side by side. This week, two questions dominated: how dangerous AI's security skills have become, and who gets paid when chatbots reuse other people's work.
+Welcome to issue #10 of **AIWO Global AI Weekly**. Every Friday we pick the stories that mattered most in AI and put Europe, the United States and China side by side. This week, two questions dominated: how dangerous AI's security skills have become, and who gets paid when chatbots reuse other people's work.
 
 ## The big picture
 
