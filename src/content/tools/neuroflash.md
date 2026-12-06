@@ -6,8 +6,8 @@ website: https://neuroflash.com
 company: "neuroflash"
 country: Germany
 region: europe
-category: writing
-subcategory: writing-assistants
+category: marketing
+subcategory: content-and-seo
 pricing: paid
 platforms: [web, api]
 tags: [neuroflash, Germany, AI writing, marketing, SEO]

@@ -6,8 +6,8 @@ website: https://www.jasper.ai
 company: "Jasper AI, Inc."
 country: United States
 region: us
-category: writing
-subcategory: writing-assistants
+category: marketing
+subcategory: content-and-seo
 pricing: paid
 platforms: [web, api]
 tags: [Jasper, marketing, content creation, brand voice, writing]
