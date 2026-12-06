@@ -6,7 +6,7 @@ website: https://synthflow.ai
 company: "AgentFlow AI GmbH"
 country: Germany
 region: europe
-category: agents
+category: marketing
 subcategory: customer-service
 pricing: paid
 platforms: [web, api]

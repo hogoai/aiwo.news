@@ -6,7 +6,7 @@ website: https://legora.com
 company: "Legora"
 country: Sweden
 region: europe
-category: writing
+category: industries
 subcategory: legal
 pricing: paid
 platforms: [web]

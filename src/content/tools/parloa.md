@@ -6,7 +6,7 @@ website: https://www.parloa.com
 company: "Parloa"
 country: Germany
 region: europe
-category: agents
+category: marketing
 subcategory: customer-service
 pricing: paid
 platforms: [web, api]
