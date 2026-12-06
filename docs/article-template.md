@@ -18,6 +18,7 @@ tags: [Company, Topic]
 sources:                        # at least one; primary source first
   - https://example.com/announcement
 tools: [deepseek]               # ids of tools in the directory, shown in the sidebar
+reviewOf: deepseek               # reviews only: id of the tool this review tests (fact card + "Read our review" on the tool)
 logoDomain: example.com         # company logo on the cover
 keyPoints:                      # 3–5 one-sentence takeaways
   - "What happened."

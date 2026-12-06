@@ -11,6 +11,7 @@ sources:
   - https://cursor.com/pricing
   - https://dev.to/zacvibecodez/cursor-ai-what-it-is-pricing-and-how-it-compares-in-2026-1930
   - https://www.morphllm.com/comparisons/trae-vs-cursor
+reviewOf: cursor
 tools: [cursor, github-copilot, trae, claude]
 logoDomain: cursor.com
 verdict: "The most complete AI editor for professional developers who want agents inside their IDE. Budget for usage beyond the base plan if you rely on agents with top models."

@@ -17,6 +17,7 @@ const news = defineCollection({
     tags: z.array(z.string()).default([]),
     sources: z.array(z.string().url()).min(1), // every piece must cite at least one source
     tools: z.array(z.string()).default([]), // ids of related tool pages, e.g. [deepseek]
+    reviewOf: z.string().optional(), // reviews: id of the tool page this review tests (links review and tool both ways)
     logoDomain: z.string().optional(), // company website domain (e.g. nvidia.com): shows the company logo on the cover
     image: z.string().optional(), // optional own/licensed image (e.g. /images/x.jpg); otherwise a generated cover is shown
     imageAlt: z.string().optional(),

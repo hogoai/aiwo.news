@@ -1,5 +1,6 @@
 ---
-// Search box and secondary filters (price, origin, platform) for the tool directory.
+// Search box and secondary filters (price, origin, platform, open source, API, reviewed) for the tool directory.
+// Filter state is kept in the URL (e.g. ?region=europe&open=1), so every filtered view can be shared and linked.
 // Filters the .tool-card elements inside #tool-grid. With `sections`, the page shows
 // category sections by default and switches to the flat #tool-grid only while a search
 // or filter is active (used on /tools/).
@@ -41,6 +42,12 @@ const { regions, total, sections = false, placeholder = 'Search tools, companies
       {PLATFORMS.map((p) => <option value={p}>{label(p)}</option>)}
     </select>
   </label>
+  <fieldset class="toggles">
+    <legend class="sr-only">More filters</legend>
+    <label class="toggle"><input type="checkbox" name="open" value="1" /> Open source</label>
+    <label class="toggle"><input type="checkbox" name="api" value="1" /> API</label>
+    <label class="toggle"><input type="checkbox" name="reviewed" value="1" /> Reviewed by aiwo.news</label>
+  </fieldset>
   <button type="reset" class="reset" hidden>Clear</button>
 </form>
 <p class="meta tool-count" id="tool-count" aria-live="polite">{total} tools</p>
@@ -54,9 +61,13 @@ const { regions, total, sections = false, placeholder = 'Search tools, companies
   .search input { flex: 1; border: 0; background: transparent; color: var(--ink); font: inherit; font-size: .95rem; outline: none; padding: 10px 0; }
   select { font: inherit; font-size: .9rem; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); min-height: 44px; }
   .reset { font: inherit; font-size: .9rem; font-weight: 600; border: 0; background: none; color: var(--link); cursor: pointer; min-height: 44px; padding: 0 6px; }
+  .toggles { display: flex; gap: 8px; flex-wrap: wrap; border: 0; margin: 0; padding: 0; }
+  .toggle { align-items: center; gap: 6px; font-size: .88rem; font-weight: 600; padding: 0 14px; min-height: 40px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); cursor: pointer; user-select: none; }
+  .toggle input { accent-color: var(--brand-2); margin: 0; }
+  .toggle:has(input:checked) { border-color: var(--brand-2); background: color-mix(in srgb, var(--accent) 22%, var(--surface)); }
   .tool-count { margin: 0 0 18px; }
   @media (max-width: 640px) {
-    .tool-filters label:not(.search) { flex: 1 1 30%; }
+    .tool-filters > label:not(.search) { flex: 1 1 30%; }
     select { width: 100%; padding: 0 8px; font-size: .85rem; }
   }
 </style>
@@ -80,7 +91,10 @@ const { regions, total, sections = false, placeholder = 'Search tools, companies
     const pricing = String(f.get('pricing') || '');
     const region = String(f.get('region') || '');
     const platform = String(f.get('platform') || '');
-    const active = Boolean(q || pricing || region || platform);
+    const open = f.get('open') === '1';
+    const api = f.get('api') === '1';
+    const reviewed = f.get('reviewed') === '1';
+    const active = Boolean(q || pricing || region || platform || open || api || reviewed);
     const words = q.split(/\s+/).filter(Boolean);
     let shown = 0;
     for (const card of cards) {
@@ -89,7 +103,10 @@ const { regions, total, sections = false, placeholder = 'Search tools, companies
         words.every((w) => text.includes(w)) &&
         (!pricing || card.dataset.pricing === pricing) &&
         (!region || card.dataset.region === region) &&
-        (!platform || (card.dataset.platforms || '').split(' ').includes(platform));
+        (!platform || (card.dataset.platforms || '').split(' ').includes(platform)) &&
+        (!open || card.dataset.open === '1') &&
+        (!api || card.dataset.api === '1') &&
+        (!reviewed || card.dataset.reviewed === '1');
       card.hidden = !ok;
       if (ok) shown++;
     }
@@ -104,14 +121,30 @@ const { regions, total, sections = false, placeholder = 'Search tools, companies
     if (count) count.textContent = active ? `${shown} of ${total} tools` : `${total} tools`;
     if (noMatch) noMatch.hidden = shown !== 0 || total === 0;
     if (reset) reset.hidden = !active;
+    syncUrl(f);
+  }
+
+  // Keep the URL in step with the filters so the current view can be shared or bookmarked.
+  const KEYS = ['q', 'pricing', 'region', 'platform', 'open', 'api', 'reviewed'];
+  function syncUrl(f: FormData) {
+    const p = new URLSearchParams(location.search);
+    for (const key of KEYS) {
+      const v = String(f.get(key) || '').trim();
+      if (v) p.set(key, v);
+      else p.delete(key);
+    }
+    const qs = p.toString();
+    history.replaceState(null, '', `${location.pathname}${qs ? `?${qs}` : ''}${location.hash}`);
   }
 
   // Pre-fill from the URL, e.g. /tools/?q=video or /tools/?region=europe
   const params = new URLSearchParams(location.search);
-  for (const key of ['q', 'pricing', 'region', 'platform']) {
+  for (const key of KEYS) {
     const v = params.get(key);
     const el = form?.elements.namedItem(key) as HTMLInputElement | HTMLSelectElement | null;
-    if (v && el) el.value = v;
+    if (!v || !el) continue;
+    if (el instanceof HTMLInputElement && el.type === 'checkbox') el.checked = v === '1';
+    else el.value = v;
   }
   apply();
 

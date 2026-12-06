@@ -60,7 +60,10 @@ const jsonLd: Record<string, unknown>[] = [
   },
 ];
 const allArticles = await getArticles();
-const relatedTools = (await getTools()).filter((t) => d.tools.includes(t.id));
+const allTools = await getTools();
+// Reviews: the tested tool gets its own fact card with a link to the official website.
+const reviewed = isReview && d.reviewOf ? allTools.find((t) => t.id === d.reviewOf) : undefined;
+const relatedTools = allTools.filter((t) => d.tools.includes(t.id) && t.id !== reviewed?.id);
 const relatedNews = relatedArticles(entry, allArticles, 3);
 const moreFromRegion = allArticles
   .filter((a) => a.id !== entry.id && a.data.region === d.region && !relatedNews.includes(a))
@@ -77,7 +80,7 @@ const share = {
   linkedin: `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`,
   email: `mailto:?subject=${encodeURIComponent(d.title)}&body=${encodeURIComponent(url)}`,
 };
-const hasAside = d.facts.length > 0 || relatedTools.length > 0 || moreFromRegion.length > 0;
+const hasAside = Boolean(reviewed) || d.facts.length > 0 || relatedTools.length > 0 || moreFromRegion.length > 0;
 ---
 
 <Base title={d.title} description={d.description} type="article" publishedTime={d.date} tags={d.tags} image={d.image} jsonLd={jsonLd}>
@@ -197,6 +200,26 @@ const hasAside = d.facts.length > 0 || relatedTools.length > 0 || moreFromRegion
 
       {hasAside && (
         <aside class="article-aside">
+          {reviewed && (
+            <section class="side-box tool-box">
+              <h2>Reviewed tool</h2>
+              <div class="tb-head">
+                <ToolLogo name={reviewed.data.name} region={reviewed.data.region} logo={reviewed.data.logo} domain={reviewed.data.logoDomain ?? domainOf(reviewed.data.website)} size={44} />
+                <div>
+                  <a class="tb-name" href={`/tools/${reviewed.id}/`}>{reviewed.data.name}</a>
+                  {reviewed.data.tagline && <span class="meta">{reviewed.data.tagline}</span>}
+                </div>
+              </div>
+              <dl>
+                <div><dt>Made by</dt><dd>{reviewed.data.company} · {reviewed.data.country}</dd></div>
+                <div><dt>Pricing</dt><dd>{reviewed.data.startingPrice ?? label(reviewed.data.pricing)}</dd></div>
+                <div><dt>Platforms</dt><dd>{reviewed.data.platforms.map(label).join(', ')}</dd></div>
+                {reviewed.data.openSource && <div><dt>Licence</dt><dd>Open weights / open source</dd></div>}
+              </dl>
+              <a class="tb-visit" href={reviewed.data.website} rel="noopener" target="_blank">Visit {reviewed.data.name} ↗</a>
+              <a class="tb-profile" href={`/tools/${reviewed.id}/`}>Full profile, pricing &amp; alternatives →</a>
+            </section>
+          )}
           {d.facts.length > 0 && (
             <section class="side-box">
               <h2>At a glance</h2>
@@ -324,6 +347,14 @@ const hasAside = d.facts.length > 0 || relatedTools.length > 0 || moreFromRegion
   .side-box dl div:last-child { border-bottom: 0; }
   .side-box dt { font-size: .8rem; color: var(--muted); }
   .side-box dd { margin: 2px 0 0; font-weight: 600; line-height: 1.4; }
+  .tb-head { display: flex; gap: 12px; align-items: center; margin-bottom: 6px; }
+  .tb-head > div { display: flex; flex-direction: column; gap: 2px; }
+  .tb-name { font-weight: 700; font-size: 1.05rem; color: var(--ink); text-decoration: none; }
+  .tb-name:hover { color: var(--link); }
+  .tb-visit { display: block; text-align: center; margin-top: 12px; background: var(--brand); color: #fff; font-weight: 600; text-decoration: none; padding: 10px 16px; border-radius: 999px; }
+  .tb-visit:hover { background: var(--brand-2); }
+  .tb-profile { display: block; margin-top: 10px; font-size: .88rem; font-weight: 600; color: var(--link); text-decoration: none; }
+  .tb-profile:hover { text-decoration: underline; }
   .side-tools, .side-news { list-style: none; margin: 0; padding: 0; }
   .side-tools li { display: flex; gap: 10px; align-items: center; padding: 7px 0; }
   .side-tools li div { display: flex; flex-direction: column; }

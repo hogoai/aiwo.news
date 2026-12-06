@@ -7,7 +7,7 @@ import ArticleList from '../../components/ArticleList.astro';
 import ToolLogo from '../../components/ToolLogo.astro';
 import ToolCard from '../../components/ToolCard.astro';
 import { label, tagSlug, formatDate } from '../../consts';
-import { getArticles, getTools, subcategoriesInUse } from '../../lib/content';
+import { getArticles, getTools, subcategoriesInUse, getReviewsByTool } from '../../lib/content';
 
 export async function getStaticPaths() {
   const tools = await getTools();
@@ -70,7 +70,8 @@ if (d.faq.length > 0) {
     mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   });
 }
-const related = articlesForTool(tool, await getArticles(), 6);
+const review = (await getReviewsByTool()).get(tool.id);
+const related = articlesForTool(tool, await getArticles(), 6).filter((a) => a.id !== review?.id);
 const title = d.tagline ? `${d.name}: ${d.tagline}` : `${d.name} — ${label(d.category)} AI tool`;
 ---
 
@@ -93,6 +94,7 @@ const title = d.tagline ? `${d.name}: ${d.tagline}` : `${d.name} — ${label(d.c
     </div>
     <div class="tool-hero-cta">
       <a class="visit" href={d.website} rel="noopener" target="_blank">Visit {d.name} ↗</a>
+      {review && <a class="read-review" href={`/news/${review.id}/`}>Read our review →</a>}
       <span class="meta">Facts checked {formatDate(d.updated)}</span>
     </div>
   </header>
@@ -249,6 +251,8 @@ const title = d.tagline ? `${d.name}: ${d.tagline}` : `${d.name} — ${label(d.c
   .tool-hero-cta { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
   .visit { background: var(--brand); color: #fff; text-decoration: none; font-weight: 600; padding: 11px 20px; border-radius: 999px; white-space: nowrap; }
   .visit:hover { background: var(--brand-2); }
+  .read-review { font-weight: 600; font-size: .92rem; color: var(--link); text-decoration: none; }
+  .read-review:hover { text-decoration: underline; }
   @media (max-width: 720px) {
     .tool-hero { grid-template-columns: auto 1fr; }
     .tool-hero-cta { grid-column: 1 / -1; align-items: flex-start; }
