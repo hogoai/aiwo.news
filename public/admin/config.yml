@@ -88,6 +88,14 @@ collections:
         display_fields: [name]
         multiple: true
         required: false
+      - name: reviewOf
+        label: "Reviews only: the tool this review tests"
+        widget: relation
+        collection: tools
+        value_field: "{{slug}}"
+        search_fields: [name, company]
+        display_fields: [name]
+        required: false
       - { name: logoDomain, label: "Company logo domain (e.g. nvidia.com)", widget: string, required: false }
       - { name: image, label: "Cover image (own or licensed only)", widget: image, required: false }
       - { name: imageAlt, label: Cover image description (alt text), widget: string, required: false }

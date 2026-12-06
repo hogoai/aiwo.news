@@ -11,6 +11,7 @@ sources:
   - https://www.layer3labs.io/guides/flux-3-image-pricing
   - https://dev.to/techsifted/flux-ai-pricing-2026-api-costs-hosted-platform-rates-and-free-options-1ol1
   - https://bfl.ai/blog/flux-3-video
+reviewOf: flux
 tools: [flux, midjourney, stability-ai]
 logoDomain: bfl.ai
 verdict: "The best choice for developers who want to build image generation into their own products, with an open-weight option for self-hosting. Casual users are better served elsewhere."

@@ -12,6 +12,7 @@ sources:
   - https://www.siliconreport.com/qwen4-max-scores-43-on-artificial-analysis-intelligence-index
   - https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/
   - https://aitoolsreview.co.uk/tool/qwen4-max
+reviewOf: qwen
 tools: [qwen]
 logoDomain: qwen.ai
 verdict: "Excellent value for agent and coding workloads through the API, with near-frontier results at a fraction of US prices. Not an option if you need to self-host the model."

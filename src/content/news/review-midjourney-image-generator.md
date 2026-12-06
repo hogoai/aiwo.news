@@ -12,6 +12,7 @@ sources:
   - https://dupple.com/learn/is-midjourney-free
   - https://wavespeed.ai/blog/posts/what-is-midjourney-v8-features-pricing-how-to-use-2026
   - https://emergent.sh/news/midjourney-niji-v8-launches-built-anime
+reviewOf: midjourney
 tools: [midjourney, flux, dreamina]
 logoDomain: midjourney.com
 verdict: "The go-to choice for stylised, high-quality visuals, now faster with V8. Worth it if you are happy to pay and don't need an API or private images on cheaper plans."

@@ -49,3 +49,21 @@ export function subcategoriesInUse(category: (typeof TOOL_CATEGORIES)[number], t
     .filter((s) => s.tools.length);
   return used.length >= 2 ? used : [];
 }
+
+/** Reviews by tool id: the newest review whose `reviewOf` names the tool. The build fails on an unknown tool id. */
+let reviewCache: Promise<Map<string, Awaited<ReturnType<typeof getArticles>>[number]>> | undefined;
+export function getReviewsByTool() {
+  reviewCache ??= (async () => {
+    const [reviews, tools] = await Promise.all([getArticles('review'), getTools()]);
+    const ids = new Set(tools.map((t) => t.id));
+    const map = new Map<string, (typeof reviews)[number]>();
+    for (const r of reviews) {
+      const id = r.data.reviewOf;
+      if (!id) continue;
+      if (!ids.has(id)) throw new Error(`Review "${r.id}": reviewOf "${id}" is not a tool in src/content/tools/.`);
+      if (!map.has(id)) map.set(id, r); // reviews are sorted newest first
+    }
+    return map;
+  })();
+  return reviewCache;
+}

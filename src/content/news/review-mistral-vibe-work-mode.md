@@ -12,6 +12,7 @@ sources:
   - https://mistral.ai/news/vibe-agent/
   - https://the-decoder.com/mistrals-new-flagship-medium-3-5-folds-chat-reasoning-and-code-into-one-model/
   - https://www.zemith.com/en/learn/mistral-le-chat-pricing
+reviewOf: le-chat
 tools: [le-chat, chatgpt, claude]
 logoDomain: mistral.ai
 verdict: "The most serious European alternative to ChatGPT and Claude for professionals and teams, especially where data location and privacy matter. The free tier is too limited to judge it properly."

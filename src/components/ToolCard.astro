@@ -3,12 +3,14 @@ import { domainOf } from '../lib/logo';
 import type { CollectionEntry } from 'astro:content';
 import { label } from '../consts';
 import ToolLogo from './ToolLogo.astro';
+import { getReviewsByTool } from '../lib/content';
 
 interface Props {
   tool: CollectionEntry<'tools'>;
 }
 const { tool } = Astro.props;
 const d = tool.data;
+const review = (await getReviewsByTool()).get(tool.id);
 // Lower-case text the directory search matches against
 const search = [d.name, d.company, d.country, d.description, label(d.category), ...d.tags].join(' ').toLowerCase();
 ---
@@ -19,6 +21,9 @@ const search = [d.name, d.company, d.country, d.description, label(d.category), 
   data-pricing={d.pricing}
   data-region={d.region}
   data-platforms={d.platforms.join(' ')}
+  data-open={d.openSource ? '1' : undefined}
+  data-api={d.platforms.includes('api') ? '1' : undefined}
+  data-reviewed={review ? '1' : undefined}
   data-search={search}
 >
   <div class="tool-head">
@@ -29,9 +34,21 @@ const search = [d.name, d.company, d.country, d.description, label(d.category), 
     <span class:list={['badge', d.region]}>{d.country}</span>
     <span class="badge">{label(d.category)}</span>
     <span class="badge muted">{label(d.pricing)}</span>
+    {d.openSource && <span class="badge muted">Open source</span>}
     {d.sponsored && <span class="badge sponsored">Sponsored</span>}
     {d.affiliated && <span class="badge affiliated">Our product</span>}
   </div>
   <p>{d.description}</p>
   <span class="meta">{d.company} · {d.platforms.map(label).join(', ')}</span>
+  {review && (
+    <a class="review-link" href={`/news/${review.id}/`}>
+      <span class="badge reviewed">Reviewed</span> Read our review <span aria-hidden="true">↗</span>
+    </a>
+  )}
 </article>
+
+<style>
+  .review-link { display: inline-flex; align-items: center; gap: 8px; font-size: .88rem; font-weight: 600; color: var(--link); text-decoration: none; position: relative; z-index: 1; }
+  .review-link:hover { text-decoration: underline; }
+  .badge.reviewed { background: light-dark(#e3f4ea, #12372a); color: light-dark(#1f6b40, #8fe0b4); }
+</style>

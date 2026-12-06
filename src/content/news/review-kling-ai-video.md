@@ -11,6 +11,7 @@ sources:
   - https://www.eesel.ai/en/blog/kling-ai-pricing
   - https://kling.ai/quickstart/klingai-video-3-model-user-guide
   - https://www.zemith.com/learn/kling-pricing
+reviewOf: kling
 tools: [kling, hailuo-ai, dreamina]
 logoDomain: kling.ai
 verdict: "A top pick for realistic AI video, with native audio, multi-shot scenes and an easy free start. Heavy 4K and long-clip use gets expensive."

@@ -11,6 +11,7 @@ sources:
   - https://wavespeed.ai/blog/cost-and-billing/hailuo-ai-pricing-2026/
   - https://minimax.io/blog/minimax-h3
   - https://magichour.ai/blog/hailuo-23-pricing
+reviewOf: hailuo-ai
 tools: [hailuo-ai, kling, runway]
 logoDomain: hailuoai.video
 verdict: "A strong choice for cinematic shots with sound and for creators who want to try several video models in one place. Budget for a paid plan, as the free tier is only a trial."
