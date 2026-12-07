@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import ArticleList from '../components/ArticleList.astro';
 import ToolCard from '../components/ToolCard.astro';
-import { SITE, formatDate, label, REGION_FOCUS } from '../consts';
+import { SITE, formatDate, label, REGION_FOCUS, TOOL_CATEGORIES, TOOL_CATEGORY_INFO } from '../consts';
 import AdSlot from '../components/AdSlot.astro';
 import { getArticles, getTools } from '../lib/content';
 
@@ -17,7 +17,10 @@ const shown = new Set(topStories.map((article) => article.id));
 const reviews = articles.filter((article) => article.data.kind === 'review').slice(0, 3);
 const weekly = articles.find((article) => article.data.kind === 'weekly');
 // Featured tools (incl. our own products, marked as such) first, then the rest alphabetically
-const tools = (await getTools()).sort((a, b) => Number(b.data.featured) - Number(a.data.featured)).slice(0, 6);
+const allTools = await getTools();
+const tools = [...allTools].sort((a, b) => Number(b.data.featured) - Number(a.data.featured)).slice(0, 6);
+// Tool finder in the hero: every category with its tool count
+const toolCategories = TOOL_CATEGORIES.map((id) => ({ id, icon: TOOL_CATEGORY_INFO[id].icon, count: allTools.filter((t) => t.data.category === id).length })).filter((c) => c.count > 0);
 
 const regions = [
   { slug: 'europe', name: 'Europe', note: REGION_FOCUS.europe!.focus },
@@ -42,14 +45,32 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
   potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${SITE.url}/search/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' },
 }} title="AI World News & AI Tools" description="AI World News and an AI tools directory: news, analysis and tool guides from Europe, the United States and China — in English.">
   <section class="hero bleed intelligence-hero">
-    <p class="hero-kicker">AI World News &amp; AI Tools</p>
-    <h1>The AI World,<br /><em>Beyond Borders.</em></h1>
-    <p class="lead">AI news, tools and insights from Europe, the United States and China — in English.</p>
-    <div class="hero-links">
-      <a class="primary" href="#top-stories">Read the top stories <span aria-hidden="true">↗</span></a>
-      <a href="/tools/">Explore AI tools <span aria-hidden="true">→</span></a>
+    <div class="hero-grid">
+      <div class="hero-copy">
+      <p class="hero-kicker">AI World News &amp; AI Tools</p>
+      <h1>The AI World,<br /><em>Beyond Borders.</em></h1>
+      <p class="lead">AI news, tools and insights from Europe, the United States and China — in English.</p>
+      <div class="hero-links">
+        <a class="primary" href="#top-stories">Read the top stories <span aria-hidden="true">↗</span></a>
+        <a href="/tools/">Explore AI tools <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="hero-regions"><span>Europe</span><i></i><span>United States</span><i></i><span>China</span></p>
+      </div>
+      <aside class="tool-finder" aria-labelledby="finder-title">
+        <p class="finder-kicker" id="finder-title">Find an AI tool</p>
+        <form class="finder-search" action="/tools/" method="get" role="search">
+          <label class="sr-only" for="finder-q">Search {allTools.length} AI tools</label>
+          <input id="finder-q" name="q" type="search" placeholder={`Search ${allTools.length} AI tools…`} autocomplete="off" />
+          <button type="submit" aria-label="Search tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13z M15.5 15.5 20 20" /></svg></button>
+        </form>
+        <ul class="finder-cats">
+          {toolCategories.map((c) => (
+            <li><a href={`/tools/${c.id}/`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={c.icon} /></svg><span>{label(c.id)}</span><small>{c.count}</small></a></li>
+          ))}
+        </ul>
+        <a class="finder-all" href="/tools/">Browse the full directory <span aria-hidden="true">→</span></a>
+      </aside>
     </div>
-    <p class="hero-regions"><span>Europe</span><i></i><span>United States</span><i></i><span>China</span></p>
   </section>
 
   <section id="top-stories" class="home-section" aria-labelledby="top-stories-title">
@@ -74,6 +95,34 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
       <p class="empty">No articles yet — check back soon.</p>
     )}
   </section>
+
+  <section class="home-section" aria-labelledby="tools-title">
+    <div class="section-head">
+      <div>
+        <p class="section-kicker">Find the right tool for the work</p>
+        <h2 id="tools-title">Discover AI Tools</h2>
+      </div>
+      <a href="/tools/">Explore the directory <span aria-hidden="true">→</span></a>
+    </div>
+    {tools.length ? (
+      <div class="grid tools-grid">{tools.map((tool) => <ToolCard tool={tool} />)}</div>
+    ) : (
+      <p class="empty">The tool directory is coming soon.</p>
+    )}
+  </section>
+
+  {reviews.length > 0 && (
+    <section class="home-section" aria-labelledby="reviews-title">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">Hands-on perspectives</p>
+          <h2 id="reviews-title">Reviews</h2>
+        </div>
+        <a href="/reviews/">All reviews <span aria-hidden="true">→</span></a>
+      </div>
+      <ArticleList entries={reviews} />
+    </section>
+  )}
 
   <section class="home-section region-section" aria-labelledby="regions-title">
     <div class="section-head">
@@ -125,35 +174,10 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
     )}
   </section>
 
+
+
+
   <AdSlot placement="home" />
-
-  {reviews.length > 0 && (
-    <section class="home-section" aria-labelledby="reviews-title">
-      <div class="section-head">
-        <div>
-          <p class="section-kicker">Hands-on perspectives</p>
-          <h2 id="reviews-title">Reviews</h2>
-        </div>
-        <a href="/reviews/">All reviews <span aria-hidden="true">→</span></a>
-      </div>
-      <ArticleList entries={reviews} />
-    </section>
-  )}
-
-  <section class="home-section" aria-labelledby="tools-title">
-    <div class="section-head">
-      <div>
-        <p class="section-kicker">Find the right tool for the work</p>
-        <h2 id="tools-title">Discover AI Tools</h2>
-      </div>
-      <a href="/tools/">Explore the directory <span aria-hidden="true">→</span></a>
-    </div>
-    {tools.length ? (
-      <div class="grid tools-grid">{tools.map((tool) => <ToolCard tool={tool} />)}</div>
-    ) : (
-      <p class="empty">The tool directory is coming soon.</p>
-    )}
-  </section>
 
   <section class="weekly-panel" aria-labelledby="weekly-title">
     <div class="weekly-copy">
@@ -194,8 +218,6 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
   .hero-kicker { color: #b7d3ee; }
   .intelligence-hero { padding-top: clamp(28px, 3.6vw, 48px); padding-bottom: clamp(26px, 3.4vw, 44px); }
   .intelligence-hero h1 { max-width: none; margin: 0 0 12px; font-size: clamp(2.2rem, 4.4vw, 3.5rem); line-height: 1.02; letter-spacing: -.045em; }
-  .intelligence-hero h1 br { display: none; }
-  .intelligence-hero h1 em::before { content: ' '; }
   .intelligence-hero h1 em { color: #b8ddff; }
   .intelligence-hero .lead { max-width: 64ch; margin-bottom: 20px; font-size: clamp(1.05rem, 1.6vw, 1.2rem); }
   .intelligence-hero .hero-links { gap: 12px; }
@@ -204,6 +226,22 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
   .intelligence-hero .hero-links a.primary:hover { background: #fff; border-color: #fff; }
   .hero-regions { display: flex; align-items: center; gap: 10px; margin: 18px 0 0; color: rgba(235, 244, 252, .67); font-size: .82rem; letter-spacing: .04em; }
   .hero-regions i { width: 3px; height: 3px; border-radius: 50%; background: #b8ddff; }
+
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(320px, .85fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
+  .tool-finder { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14); border-radius: 18px; padding: 20px; backdrop-filter: blur(6px); }
+  .finder-kicker { margin: 0 0 10px; color: #b7d3ee; font-size: .73rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+  .finder-search { display: flex; align-items: center; background: #fff; border-radius: 999px; padding: 4px 4px 4px 16px; margin-bottom: 14px; }
+  .finder-search input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font: inherit; font-size: .95rem; color: #0b2744; padding: 8px 0; }
+  .finder-search button { width: 38px; height: 38px; border: 0; border-radius: 50%; background: #0b2744; color: #fff; display: grid; place-items: center; cursor: pointer; }
+  .finder-search svg, .finder-cats svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .finder-cats { list-style: none; margin: 0 0 12px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .finder-cats a { display: flex; align-items: center; gap: 7px; padding: 8px 10px; border-radius: 10px; background: rgba(255,255,255,.06); color: #eaf4fd; text-decoration: none; font-size: .84rem; font-weight: 500; line-height: 1.2; transition: background .15s; }
+  .finder-cats a:hover { background: rgba(255,255,255,.16); }
+  .finder-cats svg { flex: none; color: #b8ddff; }
+  .finder-cats span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .finder-cats small { color: rgba(234,244,253,.55); font-size: .75rem; }
+  .finder-all { color: #d3ecff; font-size: .88rem; font-weight: 600; text-decoration: none; }
+  .finder-all:hover { color: #fff; }
 
   .home-section { margin-top: clamp(42px, 6vw, 68px); }
   .home-section .section-head { margin-bottom: 18px; }
@@ -248,6 +286,7 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
   .weekly-link:hover { border-color: #d3ecff; background: rgba(211, 236, 255, .1); }
 
   @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; }
     .top-stories { grid-template-columns: 1fr; }
     .top-story-stack { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: auto; }
     .region-columns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -257,6 +296,7 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
   }
 
   @media (max-width: 680px) {
+    .finder-cats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .intelligence-hero { margin-bottom: 4px; }
     .intelligence-hero h1 { font-size: clamp(2.1rem, 10vw, 3rem); }
     .hero-regions { gap: 7px; flex-wrap: wrap; font-size: .74rem; }
