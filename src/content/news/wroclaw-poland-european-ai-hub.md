@@ -14,9 +14,9 @@ sources:
   - https://startupblink.com/startup-ecosystem/wroclaw-pl
   - https://craft.pwr.edu.pl/?p=18663
   - https://alcor.com/poland-technology-sector/
-image: /images/news/wroclaw-ai-hub-illustration.jpg
-imageAlt: "Illustration: stylised city skyline by a river with a neural network and circuit lines above it"
-imageCredit: "Illustration: aiwo.news"
+image: /images/news/wroclaw-university-old-town-photo.jpg
+imageAlt: "The baroque main building of the University of Wrocław and its tower next to a modern glass office building in Wrocław's old town"
+imageCredit: "Photo: aiwo.news"
 keyPoints:
   - "Wrocław, in south-western Poland, has about 78,000 tech specialists and is moving from software outsourcing to AI and engineering R&D."
   - "Wrocław University of Science and Technology led the consortium that built PLLuM, Poland's open national family of language models."
