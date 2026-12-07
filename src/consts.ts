@@ -75,6 +75,7 @@ export const TOOL_SUBCATEGORIES: Record<(typeof TOOL_CATEGORIES)[number], ToolSu
   ],
   search: [
     { id: 'answer-engines', label: 'Answer engines', intro: 'Search engines that answer questions directly, with links to their sources.' },
+    { id: 'search-apis', label: 'Search APIs for AI', intro: 'Web search APIs that give AI agents and apps fresh, citable results.' },
   ],
   agents: [
     { id: 'general-agents', label: 'General-purpose agents', intro: 'Agents that take a goal and carry out research, documents, slides or code on their own.' },
@@ -116,6 +117,7 @@ export const TOOL_SUBCATEGORIES: Record<(typeof TOOL_CATEGORIES)[number], ToolSu
   education: [
     { id: 'research-assistants', label: 'Research assistants', intro: 'AI that finds, reads and summarises scientific papers.' },
     { id: 'ai-notebooks', label: 'AI notebooks', intro: 'Notebooks that answer questions from your own documents and sources.' },
+    { id: 'ai-tutors', label: 'AI tutors & learning apps', intro: 'Apps that teach languages, school subjects and exam skills with an AI tutor.' },
   ],
   marketing: [
     { id: 'content-and-seo', label: 'Content & SEO', intro: 'AI for marketing copy, SEO and visibility in AI search engines.' },
