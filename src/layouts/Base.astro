@@ -176,10 +176,10 @@ const nav = [
   .logo { font: 800 1.45rem/1 var(--head); text-decoration: none; color: #fff; letter-spacing: -0.03em; display: inline-flex; align-items: center; }
   .logo::before { content: ''; margin-right: 10px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(184,221,255,.2); }
   .logo span { color: var(--accent); }
-  nav { display: flex; gap: 2px; flex-wrap: wrap; margin-left: auto; }
-  nav a { text-decoration: none; color: rgba(255,255,255,.78); padding: 7px 12px; border-radius: 999px; font-size: .93rem; font-weight: 500; transition: background .15s, color .15s; }
-  nav a:hover { color: #fff; background: rgba(255,255,255,.1); }
-  nav a.active { color: var(--brand); background: var(--accent); }
+  .site-header nav { display: flex; gap: 2px; flex-wrap: wrap; margin-left: auto; }
+  .site-header nav a { text-decoration: none; color: rgba(255,255,255,.78); padding: 7px 12px; border-radius: 999px; font-size: .93rem; font-weight: 500; transition: background .15s, color .15s; }
+  .site-header nav a:hover { color: #fff; background: rgba(255,255,255,.1); }
+  .site-header nav a.active { color: var(--brand); background: var(--accent); }
 
   /* Full-bleed band (home hero, page heads) */
   .bleed { margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw); padding-left: max(calc(50vw - 50%), 16px); padding-right: max(calc(50vw - 50%), 16px); }
@@ -233,6 +233,8 @@ const nav = [
   .badge.affiliated { background: color-mix(in srgb, var(--accent) 45%, var(--surface)); color: var(--brand); }
   .disclosure-note { max-width: 720px; padding: 12px 16px; border-radius: var(--radius); background: color-mix(in srgb, var(--accent) 30%, var(--surface)); color: var(--ink); font-size: .95rem; }
   .meta { color: var(--muted); font-size: .86rem; }
+  /* The hidden attribute must win over display rules such as .card { display: flex } */
+  [hidden] { display: none !important; }
 
   /* Cards */
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 20px; }
