@@ -7,6 +7,7 @@ company: "Gauthtech Pte. Ltd. (ByteDance)"
 country: Singapore
 region: global
 category: education
+subcategory: ai-tutors
 pricing: freemium
 platforms: [web, ios, android]
 tags: [Gauth, Gauthmath, ByteDance, homework helper, education]

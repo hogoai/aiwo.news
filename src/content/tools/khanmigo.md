@@ -7,6 +7,7 @@ company: "Khan Academy"
 country: United States
 region: us
 category: education
+subcategory: ai-tutors
 pricing: freemium
 platforms: [web, ios, android]
 tags: [Khanmigo, Khan Academy, education, AI tutor, teachers]
