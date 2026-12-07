@@ -9,8 +9,11 @@ import { getArticles, getTools } from '../lib/content';
 
 const articles = await getArticles();
 const news = articles.filter((article) => article.data.kind === 'news');
-const topStories = news.slice(0, 3);
-const [leadStory, ...supportingStories] = topStories;
+const topStories = news.slice(0, 6);
+const [leadStory, ...otherTop] = topStories;
+// Lead story with two headlines beside it, then a row of three more stories
+const supportingStories = otherTop.slice(0, 2);
+const moreTopStories = otherTop.slice(2);
 // Each story appears only once on the homepage: Top Stories first, then the
 // region columns pick from the rest, and Latest News shows whatever is left.
 const shown = new Set(topStories.map((article) => article.id));
@@ -93,6 +96,9 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
       </div>
     ) : (
       <p class="empty">No articles yet — check back soon.</p>
+    )}
+    {moreTopStories.length > 0 && (
+      <div class="grid top-story-row">{moreTopStories.map((entry) => <ArticleCard entry={entry} />)}</div>
     )}
   </section>
 
@@ -193,6 +199,30 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
   </section>
 </Base>
 
+<script>
+  // The hero has its own large tool search. While it is on screen, hide the header search
+  // so two search boxes don't sit next to each other; it comes back once you scroll past.
+  const finder = document.querySelector('.tool-finder');
+  const root = document.documentElement;
+  if (finder && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => root.classList.toggle('finder-visible', e.isIntersecting), { rootMargin: '-64px 0px 0px 0px' }).observe(finder);
+  }
+  // "/" focuses the hero search while the header search is hidden
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== '/' || !root.classList.contains('finder-visible')) return;
+    const t = e.target as HTMLElement | null;
+    if (t && (t.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(t.tagName))) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    (document.getElementById('finder-q') as HTMLInputElement | null)?.focus();
+  }, true);
+</script>
+
+<style is:global>
+  .header-search { transition: opacity .2s ease, visibility .2s ease; }
+  html.finder-visible .header-search { opacity: 0; visibility: hidden; pointer-events: none; }
+</style>
+
 <style>
   .intelligence-hero {
     position: relative;
@@ -254,6 +284,7 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
   .top-story-feature :global(.card.lead) { grid-column: auto; height: 100%; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-content: stretch; }
   .top-story-feature :global(.card.lead .card-cover) { min-height: 320px; aspect-ratio: auto; }
   .top-story-feature :global(.card.lead .card-body) { justify-content: center; }
+  .top-story-row { margin-top: 18px; }
   .top-story-stack { display: grid; grid-auto-rows: 1fr; gap: 18px; }
   .top-story-stack :global(.card-cover) { display: none; }
   .top-story-stack :global(.card:has(.card-cover)) { gap: 0; }
