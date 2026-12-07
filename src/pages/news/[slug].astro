@@ -87,7 +87,7 @@ const hasAside = Boolean(reviewed) || d.facts.length > 0 || relatedTools.length 
   <article class="article">
     <header class="article-head">
       <nav class="crumbs meta" aria-label="Breadcrumb">
-        <a href="/">Home</a> / <a href={section.href}>{section.name}</a> / <a href={`/category/${d.category}/`}>{label(d.category)}</a>
+        <a href="/">Home</a><span aria-hidden="true">/</span><a href={section.href}>{section.name}</a><span aria-hidden="true">/</span><a href={`/category/${d.category}/`}>{label(d.category)}</a>
       </nav>
       <div class="badges">
         {d.kind !== 'news' && <span class="badge kind">{label(d.kind)}</span>}
@@ -266,7 +266,8 @@ const hasAside = Boolean(reviewed) || d.facts.length > 0 || relatedTools.length 
 
 <style>
   .article-head { max-width: 860px; }
-  .crumbs { margin: 6px 0 12px; }
+  .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 6px 0 12px; line-height: 1.4; }
+  .crumbs span { color: var(--line-strong, #b6c2cf); }
   .crumbs a { color: var(--muted); }
   .article h1 { margin: 14px 0 12px; font-size: clamp(1.9rem, 4vw, 2.8rem); line-height: 1.12; letter-spacing: -0.02em; }
   .deck { font-size: clamp(1.1rem, 1.6vw, 1.28rem); line-height: 1.55; color: var(--muted); margin: 0 0 18px; max-width: 760px; }
