@@ -23,7 +23,9 @@ const weekly = articles.find((article) => article.data.kind === 'weekly');
 const allTools = await getTools();
 const tools = [...allTools].sort((a, b) => Number(b.data.featured) - Number(a.data.featured)).slice(0, 6);
 // Tool finder in the hero: every category with its tool count
-const toolCategories = TOOL_CATEGORIES.map((id) => ({ id, icon: TOOL_CATEGORY_INFO[id].icon, count: allTools.filter((t) => t.data.category === id).length })).filter((c) => c.count > 0);
+// Short names so the chips fit in the hero panel (full names stay on the category pages)
+const SHORT: Record<string, string> = { chat: 'Chat', search: 'Search', agents: 'Agents', productivity: 'Office', writing: 'Writing', image: 'Image', video: 'Video', audio: 'Audio', coding: 'Coding', education: 'Learning', marketing: 'Marketing', industries: 'Industry' };
+const toolCategories = TOOL_CATEGORIES.map((id) => ({ id, name: SHORT[id] ?? label(id), icon: TOOL_CATEGORY_INFO[id].icon, count: allTools.filter((t) => t.data.category === id).length })).filter((c) => c.count > 0);
 
 const regions = [
   { slug: 'europe', name: 'Europe', note: REGION_FOCUS.europe!.focus },
@@ -68,7 +70,7 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
         </form>
         <ul class="finder-cats">
           {toolCategories.map((c) => (
-            <li><a href={`/tools/${c.id}/`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={c.icon} /></svg><span>{label(c.id)}</span><small>{c.count}</small></a></li>
+            <li><a href={`/tools/${c.id}/`} title={label(c.id)}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={c.icon} /></svg><span>{c.name}</span><small>{c.count}</small></a></li>
           ))}
         </ul>
         <a class="finder-all" href="/tools/">Browse the full directory <span aria-hidden="true">→</span></a>
@@ -268,7 +270,7 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
   .finder-cats a { display: flex; align-items: center; gap: 7px; padding: 8px 10px; border-radius: 10px; background: rgba(255,255,255,.06); color: #eaf4fd; text-decoration: none; font-size: .84rem; font-weight: 500; line-height: 1.2; transition: background .15s; }
   .finder-cats a:hover { background: rgba(255,255,255,.16); }
   .finder-cats svg { flex: none; color: #b8ddff; }
-  .finder-cats span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .finder-cats span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
   .finder-cats small { color: rgba(234,244,253,.55); font-size: .75rem; }
   .finder-all { color: #d3ecff; font-size: .88rem; font-weight: 600; text-decoration: none; }
   .finder-all:hover { color: #fff; }
