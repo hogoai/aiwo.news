@@ -2,6 +2,9 @@
 title: "AI in PCB Design: From Intelligent Routing to Autonomous Hardware Engineering"
 description: "How reinforcement learning, engineering agents and physics-based simulation are transforming PCB design, with insights from Europe's electronic design automation ecosystem."
 date: 2026-12-08
+image: /images/news/pcb-board-cover.svg
+imageAlt: "Illustration of a populated printed circuit board with integrated circuits, copper traces and surface-mount components"
+imageCredit: "Original vector illustration: aiwo.news"
 kind: technology
 category: industry
 region: europe

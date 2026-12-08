@@ -82,3 +82,6 @@ Every article is built from `docs/article-template.md`: a clear headline and dec
 
 ## Technology
 Long-form technical analysis uses `kind: technology`, existing topic categories and region tags. Explain mechanisms, engineering constraints and practical applications; distinguish research prototypes, vendor claims and conceptual designs. Articles appear in `/technology/` and their region and topic archives, with a single canonical article URL.
+
+## Weekly internal-first publishing
+Select reports already published on AIWO within the issue's reporting window. If important coverage is missing, verify primary sources, write a standalone original AIWO report with source links, and publish it before or alongside the weekly issue. Link all weekly picks and regional briefs to canonical internal article URLs; retain external sources as attribution, not substitutes for internal reports. Check links against the content collection, avoid duplicate issue numbers, and label retrospective updates. Do not invent news or backdate newly written reports.
