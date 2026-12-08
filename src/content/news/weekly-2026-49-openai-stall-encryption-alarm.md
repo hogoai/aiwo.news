@@ -2,6 +2,7 @@
 title: "The week in AI: OpenAI stalls, an encryption alarm, and Europe bets on rules and physics"
 description: "Issue #14 of AIWO Global AI Weekly: OpenAI's flat revenue rattles markets, the NSA urges a post-quantum switch, new EU AI Act rules bite, and China's tech giants turn to domestic chips."
 date: 2026-12-04T20:00:00+01:00
+updated: 2026-12-09
 kind: weekly
 category: industry
 region: global
@@ -73,6 +74,8 @@ The second story may matter longer. The US National Security Agency told operato
 
 ## Europe
 
+- **European industrial cooperation.** Our report on the Paris Tech Creators Summit examines joint AI and semiconductor projects announced by eight European companies. [Read our report](/news/europe-tech-creators-summit-paris-eight-companies/).
+
 - **EU AI Act, new phase.** Since 2 December, the AI Act bans systems that generate non-consensual intimate images of real people or child sexual abuse material, and generative AI tools already on the market before August must mark their output as synthetic. Fines reach €35 million or 7% of turnover. [Details](/news/eu-ai-act-nudifier-ban-watermarking-deadline/).
 - **Mistral goes physical.** The Paris lab launched Crashtral, a physics foundation model trained on about 40,000 full-vehicle crash simulations that predicts frontal-crash deformation in seconds. Open weights are due in January. [Read more](/news/mistral-crashtral-crash-simulation-physics-model/).
 - **Mistral's sovereign pitch in Berlin.** A 1,320 m² billboard opposite the German finance ministry sells "sovereign AI for businesses", weeks after Berlin cooled on a public-sector deal. [Our photo report](/news/mistral-berlin-billboard-sovereign-ai/).
@@ -87,6 +90,8 @@ The second story may matter longer. The US National Security Agency told operato
 
 ## China
 
+- **Open weights and domestic compute.** Our coverage of Alibaba's Qwen4-35B-A3B and MiniMax's M4 examines two approaches to model accessibility and computing infrastructure. [Qwen report](/news/alibaba-qwen4-35b-a3b-open-weights/) · [MiniMax report](/news/minimax-m4-2-74-trillion-model-chinese-chips/).
+
 - **Domestic chips gain ground.** Reuters reported that Tencent, Alibaba and ByteDance are moving part of their 2027 Nvidia budgets to Huawei, Cambricon and in-house chips. Tencent alone is considering shifting up to half of a planned RMB 30 billion. In Washington, three export-control bills are set to ride on the annual defence bill. [Story](/news/china-tech-giants-domestic-chips-us-ndaa-curbs/).
 - **DeepSeek's red lines.** China's best-known open-model lab published its first systemic-risk policy: models at the frontier in areas such as cyber-offense or bio-chemical risk will only be released as open weights with a documented safety margin. [Story](/news/deepseek-risk-policy-open-weight-limits/).
 - **Robots on the control list.** From 29 December, Chinese exporters need a licence for advanced legged robots, wheel-legged robots and high-torque joints. Unitree shares fell about 8% on the news. [Story](/news/china-export-controls-legged-robots/).
@@ -97,5 +102,7 @@ The second story may matter longer. The US National Security Agency told operato
 - **London:** the UK's National Cyber Action Plan, due on 9 December after the benefits-system attack.
 - **OpenAI:** any response to the revenue report, and whether its year-end sales push closes the gap.
 - **Encryption:** how Anthropic and OpenAI respond to the reported NSA request, and whether European agencies follow the US guidance.
+
+*Editorial update, 9 December 2026: added links to three AIWO reports originally published within the covered week. The issue number and reporting window are unchanged.*
 
 That's the week. If you find this useful, follow us via [RSS](/rss.xml) and browse our [AI tools directory](/tools/). See you next Friday.
