@@ -11,7 +11,7 @@ title: "Headline: who did what, in plain words"
 description: "Deck, 1–2 sentences (20–300 characters). Shown under the headline, on cards and in search."
 date: 2026-12-04
 # updated: 2026-12-05          # set when facts change after publication
-kind: news                      # news | launch | review | weekly
+kind: news                      # news | launch | review | weekly | technology
 category: models                # models | products | robotics | industry | compute | funding | policy | research
 region: china                   # china | europe | us | global
 tags: [Company, Topic]
@@ -69,3 +69,5 @@ Two or three open questions or next dates.
 
 <!-- Reviews use instead: How we reviewed (blockquote) · What it is · What is new ·
      Performance / In practice · Pricing (table) · Who should use it · Alternatives · Bottom line -->
+
+<!-- Technology: kind: technology; use existing category and region fields. Long-form technical analysis, with primary sources and clear distinctions between research, deployed products and conceptual architectures. -->

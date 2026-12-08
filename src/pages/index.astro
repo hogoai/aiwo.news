@@ -17,6 +17,7 @@ const moreTopStories = otherTop.slice(2);
 // Each story appears only once on the homepage: Top Stories first, then the
 // region columns pick from the rest, and Latest News shows whatever is left.
 const shown = new Set(topStories.map((article) => article.id));
+const technology = articles.filter((article) => article.data.kind === 'technology').slice(0, 3);
 const reviews = articles.filter((article) => article.data.kind === 'review').slice(0, 3);
 const weekly = articles.find((article) => article.data.kind === 'weekly');
 // Featured tools (incl. our own products, marked as such) first, then the rest alphabetically
@@ -132,6 +133,12 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
     </section>
   )}
 
+  {technology.length > 0 && (
+    <section class="home-section" aria-labelledby="technology-title">
+      <div class="section-head"><h2 id="technology-title">AI Technology</h2><a href="/technology/">All technology →</a></div>
+      <div class="grid">{technology.map((entry) => <ArticleCard entry={entry} />)}</div>
+    </section>
+  )}
   <section class="home-section region-section" aria-labelledby="regions-title">
     <div class="section-head">
       <div>

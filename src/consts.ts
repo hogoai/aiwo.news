@@ -8,7 +8,7 @@ export const SITE = {
 };
 
 // Article types: regular news, product launches, hands-on reviews, weekly roundups
-export const KINDS = ['news', 'launch', 'review', 'weekly'] as const;
+export const KINDS = ['news', 'launch', 'review', 'weekly', 'technology'] as const;
 
 // News topics
 export const CATEGORIES = [
@@ -160,6 +160,7 @@ export const PLATFORMS = ['web', 'mac', 'windows', 'ios', 'android', 'api'] as c
 
 const LABELS: Record<string, string> = {
   news: 'News',
+  technology: 'Technology',
   review: 'Review',
   weekly: 'Weekly',
   models: 'Models',

@@ -28,14 +28,16 @@ const section = isReview
   ? { name: 'Reviews', href: '/reviews/' }
   : isWeekly
     ? { name: 'Weekly', href: '/weekly/' }
-    : { name: 'News', href: '/news/' };
+    : d.kind === 'technology'
+      ? { name: 'Technology', href: '/technology/' }
+      : { name: 'News', href: '/news/' };
 const issueLine = isWeekly && d.issue
   ? `Issue #${d.issue}${d.weekStart && d.weekEnd ? ` · ${formatRange(d.weekStart, d.weekEnd)}` : ''}`
   : '';
 
 const jsonLd: Record<string, unknown>[] = [
   {
-    '@type': isReview ? 'Review' : 'NewsArticle',
+    '@type': isReview ? 'Review' : d.kind === 'technology' ? 'TechArticle' : 'NewsArticle',
     headline: d.title,
     description: d.description,
     datePublished: d.date.toISOString(),
