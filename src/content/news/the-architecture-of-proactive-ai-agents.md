@@ -2,6 +2,9 @@
 title: "The Architecture of Proactive AI Agents"
 description: "A technical reference architecture for persistent, event-driven AI agents combining probabilistic decision-making, prospective memory, planning, and constrained execution."
 date: 2026-12-08
+image: /images/news/proactive-agent-cover.svg
+imageAlt: "Event-driven AI agent architecture with persistent memory, goal management, decision engine, authorized execution and feedback"
+imageCredit: "Original vector illustration: aiwo.news"
 kind: technology
 category: research
 region: global
