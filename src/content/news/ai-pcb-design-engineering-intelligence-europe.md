@@ -55,6 +55,10 @@ AI introduces a new possibility: engineering software that interprets design obj
 
 These technologies are complementary rather than interchangeable. An effective platform may combine several with conventional EDA algorithms.
 
+![AI PCB design workflow from requirements to manufacturing with verification feedback](/images/news/ai-pcb-workflow.svg)
+
+*Figure 1. AI-assisted PCB design workflow. Conceptual illustration: aiwo.news.*
+
 ## From natural language to circuit schematics
 
 An engineer might describe a compact industrial sensor controller with a 24V DC input, a microcontroller, CAN communication and protection against interference.
@@ -72,6 +76,10 @@ A reinforcement-learning agent observes the current board configuration, selects
 Engineering rules and geometric algorithms restrict invalid actions. Unlike a conventional autorouter operating primarily through predefined strategies, a learning-based system can potentially adapt its search behavior to different board configurations.
 
 Reinforcement learning does not eliminate deterministic routing algorithms. Hybrid architectures combining machine learning, graph search, constraint solvers and conventional optimization are particularly relevant to industrial applications.
+
+![Conceptual PCB layout showing existing traces and two alternative routing candidates](/images/news/ai-pcb-routing.svg)
+
+*Figure 2. Reinforcement learning can explore alternative routing paths. Conceptual illustration, not a manufacturable circuit: aiwo.news.*
 
 ## Graph neural networks and electronic connectivity
 
@@ -92,6 +100,10 @@ High-fidelity simulations can be expensive. Machine-learning surrogate models ca
 **Generate → Simulate → Evaluate → Optimize → Verify**
 
 Rather than relying on a language model to predict physical behavior directly, established engineering tools evaluate the consequences of AI-generated decisions. This is a foundation of trustworthy industrial AI.
+
+![Closed-loop engineering intelligence: generate, simulate, evaluate, optimize and verify](/images/news/ai-pcb-engineering-loop.svg)
+
+*Figure 3. Closed-loop engineering intelligence. Failed verification requires further iteration; successful verification permits release after engineering sign-off. Conceptual illustration: aiwo.news.*
 
 ## Engineering agents and autonomous workflows
 
