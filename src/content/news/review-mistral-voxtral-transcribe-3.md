@@ -37,6 +37,9 @@ facts:
   - label: "Review basis"
     value: "Documentation, technical report, pricing"
 sponsored: false
+image: /images/news/review-mistral-voxtral-transcribe-3-cover.svg
+imageAlt: "Original editorial illustration of Voxtral 3 — Speech to text"
+imageCredit: "Original vector illustration: aiwo.news"
 ---
 
 > **How we reviewed:** this review is based on Mistral's documentation, technical report and pricing. aiwo.news has not yet run its own long-term test.

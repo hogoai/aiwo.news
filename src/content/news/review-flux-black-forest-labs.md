@@ -38,6 +38,9 @@ facts:
   - label: "Review basis"
     value: "Documentation, pricing, public tests"
 sponsored: false
+image: /images/news/review-flux-black-forest-labs-cover.svg
+imageAlt: "Original editorial illustration of FLUX — Image synthesis"
+imageCredit: "Original vector illustration: aiwo.news"
 ---
 
 > **How we reviewed:** this review is based on Black Forest Labs' documentation and pricing and on independent tests. aiwo.news has not yet run its own long-term test.

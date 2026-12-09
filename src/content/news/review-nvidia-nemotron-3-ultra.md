@@ -37,6 +37,9 @@ facts:
   - label: "Review basis"
     value: "Documentation, independent benchmarks"
 sponsored: false
+image: /images/news/review-nvidia-nemotron-3-ultra-cover.svg
+imageAlt: "Original editorial illustration of Nemotron 3 Ultra — Open-weight model"
+imageCredit: "Original vector illustration: aiwo.news"
 ---
 
 > **How we reviewed:** this review is based on Nvidia's documentation and on independent benchmark results. aiwo.news has not yet run its own long-term test.

@@ -38,6 +38,9 @@ facts:
   - label: "Review basis"
     value: "Documentation, pricing, public tests"
 sponsored: false
+image: /images/news/review-cursor-ai-code-editor-cover.svg
+imageAlt: "Original editorial illustration of Cursor — Agentic coding"
+imageCredit: "Original vector illustration: aiwo.news"
 ---
 
 > **How we reviewed:** this review is based on Cursor's documentation and pricing and on independent comparisons. aiwo.news has not yet run its own long-term test.

@@ -39,6 +39,9 @@ facts:
   - label: "Review basis"
     value: "Documentation, pricing, published reviews"
 sponsored: false
+image: /images/news/review-mistral-vibe-work-mode-cover.svg
+imageAlt: "Original editorial illustration of Mistral Vibe — Agent workspace"
+imageCredit: "Original vector illustration: aiwo.news"
 ---
 
 > **How we reviewed:** this review is based on Mistral's documentation and pricing and on published hands-on reviews. aiwo.news has not yet run its own long-term test.
