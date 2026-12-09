@@ -9,9 +9,9 @@ tags: [Berlin, PCB, EDA, Industrial AI, Hardware, KiCad, AI Agents]
 sources:
   - https://www.kicad.org/
   - https://www.we-online.com/
-image: /images/news/pcb-board-cover.svg
-imageAlt: "Illustration of a populated printed circuit board"
-imageCredit: "Original vector illustration: aiwo.news; not an event photograph"
+image: /images/news/berlin-idea-to-pcb-masterclass-photo.jpg
+imageAlt: "Screen at The Delta in Berlin showing the unfair_hardware IDEA TO PCB masterclass title slide with an exploded dev-board drawing and the steps idea, schematic, manufacturing and scale"
+imageCredit: "Photo: aiwo.news"
 keyPoints:
   - "The IDEA TO PCB masterclass took place in Berlin on December 8."
   - "The session explored AI-assisted component selection, schematic changes and EDA workflows."
@@ -21,7 +21,7 @@ sponsored: false
 
 **BERLIN, December 9 —** A hardware masterclass at The Delta Campus on Tuesday evening explored how artificial intelligence could help engineers turn design requirements into electronic circuits and printed circuit boards.
 
-The event, presented under the unfair_hardware banner as IDEA TO PCB — Masterclass, included contributions from Tom Elliot of COSCOPE and Andy Ziegert of Würth Elektronik, according to attendee notes and event materials supplied to AIWO.
+The event, presented under the unfair_hardware banner as IDEA TO PCB — Masterclass, included contributions from Tom Elliot of COSCOPE and Andy Ziegert of Würth Elektronik, according to attendee notes and event materials supplied to AIWO. The title slide, photographed by AIWO at the venue, laid out the evening's path in four steps — idea, schematic, manufacturing and scale — next to an exploded drawing of a development board, labelled as a concept drawing rather than a finished build.
 
 ## From natural language to engineering tools
 
