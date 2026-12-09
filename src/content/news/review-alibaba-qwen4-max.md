@@ -39,6 +39,9 @@ facts:
   - label: "Review basis"
     value: "Documentation, pricing, independent benchmarks"
 sponsored: false
+image: /images/news/review-alibaba-qwen4-max-cover.svg
+imageAlt: "Original editorial illustration of Qwen4-Max — Language model"
+imageCredit: "Original vector illustration: aiwo.news"
 ---
 
 > **How we reviewed:** this review is based on Alibaba's documentation and pricing and on independent benchmark results. aiwo.news has not yet run its own long-term test.

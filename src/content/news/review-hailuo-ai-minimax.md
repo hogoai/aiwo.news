@@ -38,6 +38,9 @@ facts:
   - label: "Review basis"
     value: "Documentation, pricing, public tests"
 sponsored: false
+image: /images/news/review-hailuo-ai-minimax-cover.svg
+imageAlt: "Original editorial illustration of Hailuo AI — Cinematic generation"
+imageCredit: "Original vector illustration: aiwo.news"
 ---
 
 > **How we reviewed:** this review is based on MiniMax's documentation and pricing and on independent tests. aiwo.news has not yet run its own long-term test.

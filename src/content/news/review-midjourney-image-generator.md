@@ -39,6 +39,9 @@ facts:
   - label: "Review basis"
     value: "Documentation, pricing, public tests"
 sponsored: false
+image: /images/news/review-midjourney-image-generator-cover.svg
+imageAlt: "Original editorial illustration of Midjourney — Creative imagery"
+imageCredit: "Original vector illustration: aiwo.news"
 ---
 
 > **How we reviewed:** this review is based on Midjourney's documentation and pricing and on independent tests. aiwo.news has not yet run its own long-term test.

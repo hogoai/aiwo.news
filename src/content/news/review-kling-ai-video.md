@@ -38,6 +38,9 @@ facts:
   - label: "Review basis"
     value: "Documentation, pricing, public tests"
 sponsored: false
+image: /images/news/review-kling-ai-video-cover.svg
+imageAlt: "Original editorial illustration of Kling AI — Motion & video"
+imageCredit: "Original vector illustration: aiwo.news"
 ---
 
 > **How we reviewed:** this review is based on Kuaishou's documentation and pricing and on independent tests. aiwo.news has not yet run its own long-term test.
