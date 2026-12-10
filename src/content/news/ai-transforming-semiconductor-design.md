@@ -5,9 +5,9 @@ date: "2026-12-10"
 kind: "technology"
 category: "industry"
 region: "global"
-image: "/images/news/ai-transforming-semiconductor-design-cover.svg"
+image: "/images/news/ai-transforming-semiconductor-design-cover.jpg"
 imageAlt: "Conceptual AI hardware illustration for How AI Is Transforming Semiconductor Design"
-imageCredit: "Original vector illustration: aiwo.news"
+imageCredit: "AI-generated editorial illustration: aiwo.news"
 tags: ["AI Hardware","Semiconductors","EDA","Chip Design","Reinforcement Learning"]
 sources: ["https://www.nature.com/articles/s41586-021-03544-w","https://arxiv.org/abs/2004.10746","https://doi.org/10.1145/3316781.3317803","https://theopenroadproject.org/"]
 keyPoints: ["Learning can guide expensive design-space searches without replacing sign-off.","Placement is a constrained graph optimization problem.","Reproducible baselines and downstream verification determine industrial value."]
