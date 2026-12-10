@@ -5,9 +5,9 @@ date: "2026-12-10"
 kind: "technology"
 category: "compute"
 region: "global"
-image: "/images/news/edge-ai-intelligence-beyond-cloud-cover.svg"
-imageAlt: "Conceptual AI hardware illustration for The Rise of Edge AI: Intelligence Beyond the Cloud"
-imageCredit: "Original vector illustration: aiwo.news"
+image: "/images/news/edge-ai-intelligence-beyond-cloud-cover.webp"
+imageAlt: "An industrial motor monitored by an edge AI device, with selected data sent to the cloud."
+imageCredit: "Original AI-generated cover: aiwo.news"
 tags: ["AI Hardware","Edge AI","TinyML","Embedded Systems","Quantization"]
 sources: ["https://arxiv.org/abs/2007.10319","https://arxiv.org/abs/1712.05877","https://mlcommons.org/2026/07/mlperf-tiny-v1-4-results/","https://arxiv.org/abs/2611.03392"]
 keyPoints: ["Edge AI is a placement decision across device, gateway and cloud.","Peak memory, duty cycle and tail latency constrain embedded inference.","Local inference requires lifecycle security and failure handling."]
