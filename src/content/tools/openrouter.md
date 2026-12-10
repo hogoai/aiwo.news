@@ -6,8 +6,8 @@ website: "https://openrouter.ai/"
 company: "OpenRouter"
 country: "United States"
 region: "us"
-category: "coding"
-subcategory: "developer-platforms"
+category: "infrastructure"
+subcategory: "model-routing"
 pricing: "paid"
 platforms: ["web","api"]
 tags: ["AI Infrastructure","Model routing","Unified API","Provider selection"]

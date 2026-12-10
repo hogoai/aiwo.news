@@ -27,6 +27,8 @@ const reviews = await getReviewsByTool();
 const hasApi = (t: Tool) => t.data.platforms.includes('api');
 const QUICK: { label: string; href: string; match: (t: Tool) => boolean }[] = [
   { label: 'Open-source coding tools', href: '/tools/coding/?open=1', match: (t) => t.data.category === 'coding' && Boolean(t.data.openSource) },
+  { label: 'AI data & training', href: '/tools/data-training/', match: (t) => t.data.category === 'data-training' },
+  { label: 'AI infrastructure', href: '/tools/infrastructure/', match: (t) => t.data.category === 'infrastructure' },
   { label: 'AI tools from Europe', href: '/tools/?region=europe', match: (t) => t.data.region === 'europe' },
   { label: 'Chinese AI models with API', href: '/tools/chat/?region=china&api=1', match: (t) => t.data.category === 'chat' && t.data.region === 'china' && hasApi(t) },
   { label: 'Open-weight models', href: '/tools/?open=1', match: (t) => Boolean(t.data.openSource) },
@@ -39,7 +41,7 @@ const quick = QUICK.map((c) => ({ ...c, n: tools.filter(c.match).length })).filt
 
 <Base
   title="AI Tool Directory"
-  description="AI tools from Europe, the US and China, with filters for open source, API access and our reviews: chat, search, agents, coding, image, video, marketing, industry AI and more."
+  description="AI tools from Europe, the US and China, with filters for open source, API access and reviews: chat, search, agents, coding, AI data and training, infrastructure, image, video, marketing, industry AI and more."
 >
   <div id="top"></div>
   <h1>AI Tool Directory</h1>

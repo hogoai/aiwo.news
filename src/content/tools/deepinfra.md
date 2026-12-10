@@ -6,8 +6,8 @@ website: "https://deepinfra.com/"
 company: "DeepInfra"
 country: "United States"
 region: "us"
-category: "coding"
-subcategory: "developer-platforms"
+category: "infrastructure"
+subcategory: "model-inference"
 pricing: "paid"
 platforms: ["web","api"]
 tags: ["AI Infrastructure","Language model APIs","Multimodal inference","Managed serving"]

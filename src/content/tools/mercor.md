@@ -6,8 +6,8 @@ website: "https://www.mercor.com/"
 company: "Mercor"
 country: "United States"
 region: "us"
-category: "coding"
-subcategory: "developer-platforms"
+category: "data-training"
+subcategory: "expert-workforce"
 pricing: "paid"
 platforms: ["web"]
 tags: ["AI Training Data","Expert matching","Domain-specific evaluations","Training environments"]

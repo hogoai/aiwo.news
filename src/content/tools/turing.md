@@ -6,8 +6,8 @@ website: "https://www.turing.com/"
 company: "Turing"
 country: "United States"
 region: "us"
-category: "coding"
-subcategory: "developer-platforms"
+category: "data-training"
+subcategory: "expert-workforce"
 pricing: "paid"
 platforms: ["web"]
 tags: ["AI Training Data","Technical experts","Training examples","Evaluation tasks"]

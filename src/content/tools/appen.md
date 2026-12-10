@@ -6,8 +6,8 @@ website: "https://appen.com/"
 company: "Appen"
 country: "Australia"
 region: "global"
-category: "coding"
-subcategory: "developer-platforms"
+category: "data-training"
+subcategory: "data-annotation"
 pricing: "paid"
 platforms: ["web"]
 tags: ["AI Training Data","Data collection","Language annotation","Human evaluation"]

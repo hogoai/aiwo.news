@@ -25,7 +25,7 @@ const allTools = await getTools();
 const tools = [...allTools].sort((a, b) => Number(b.data.featured) - Number(a.data.featured)).slice(0, 6);
 // Tool finder in the hero: every category with its tool count
 // Short names so the chips fit in the hero panel (full names stay on the category pages)
-const SHORT: Record<string, string> = { chat: 'Chat', search: 'Search', agents: 'Agents', productivity: 'Office', writing: 'Writing', image: 'Image', video: 'Video', audio: 'Audio', coding: 'Coding', education: 'Learning', marketing: 'Marketing', industries: 'Industry' };
+const SHORT: Record<string, string> = { chat: 'Chat', search: 'Search', agents: 'Agents', productivity: 'Office', writing: 'Writing', image: 'Image', video: 'Video', audio: 'Audio', coding: 'Coding', 'data-training': 'Data & training', infrastructure: 'Infrastructure', education: 'Learning', marketing: 'Marketing', industries: 'Industry' };
 const toolCategories = TOOL_CATEGORIES.map((id) => ({ id, name: SHORT[id] ?? label(id), icon: TOOL_CATEGORY_INFO[id].icon, count: allTools.filter((t) => t.data.category === id).length })).filter((c) => c.count > 0);
 
 const regions = [

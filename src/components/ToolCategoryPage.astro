@@ -33,11 +33,17 @@ const groups = !sub && subs.length
     ].filter((g) => g.tools.length)
   : [];
 
-const title = sub ? `${sub.label} – ${label(category)} AI tools` : `${label(category)} AI tools`;
+const avoidsRepeatedAi = category === 'data-training' || category === 'infrastructure';
+const title = sub
+  ? `${sub.label} – ${label(category)}${avoidsRepeatedAi ? '' : ' AI'} tools`
+  : `${label(category)}${avoidsRepeatedAi ? '' : ' AI'} tools`;
 const intro = sub ? sub.intro : info.intro;
+const description = avoidsRepeatedAi
+  ? `${tools.length} ${sub ? `${sub.label} tools` : `${label(category)} tools`} from Europe, the US and China. ${intro}`
+  : `${tools.length} ${(sub ? sub.label : label(category)).toLowerCase()} AI tools from Europe, the US and China. ${intro}`;
 ---
 
-<Base title={title} description={`${tools.length} ${(sub ? sub.label : label(category)).toLowerCase()} AI tools from Europe, the US and China. ${intro}`}>
+<Base title={title} description={description}>
   <p class="meta">
     <a href="/tools/">Tools</a> / {sub ? <><a href={catUrl}>{label(category)}</a> / {sub.label}</> : label(category)}
   </p>

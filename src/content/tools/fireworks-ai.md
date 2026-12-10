@@ -6,8 +6,8 @@ website: "https://fireworks.ai/"
 company: "Fireworks AI"
 country: "United States"
 region: "us"
-category: "coding"
-subcategory: "developer-platforms"
+category: "infrastructure"
+subcategory: "model-inference"
 pricing: "paid"
 platforms: ["web","api"]
 tags: ["AI Infrastructure","Serverless inference","Dedicated endpoints","Structured generation"]

@@ -6,8 +6,8 @@ website: "https://fal.ai/"
 company: "fal"
 country: "United States"
 region: "us"
-category: "coding"
-subcategory: "developer-platforms"
+category: "infrastructure"
+subcategory: "model-inference"
 pricing: "paid"
 platforms: ["web","api"]
 tags: ["AI Infrastructure","Image generation APIs","Video model APIs","Managed inference"]

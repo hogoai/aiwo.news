@@ -6,8 +6,8 @@ website: "https://www.baseten.co/"
 company: "Baseten"
 country: "United States"
 region: "us"
-category: "coding"
-subcategory: "developer-platforms"
+category: "infrastructure"
+subcategory: "model-inference"
 pricing: "paid"
 platforms: ["web","api"]
 tags: ["AI Infrastructure","Model serving","Autoscaling","Custom deployments"]

@@ -6,8 +6,8 @@ website: "https://www.together.ai/"
 company: "Together AI"
 country: "United States"
 region: "us"
-category: "coding"
-subcategory: "developer-platforms"
+category: "infrastructure"
+subcategory: "model-inference"
 pricing: "paid"
 platforms: ["web","api"]
 tags: ["AI Infrastructure","Model APIs","Fine-tuning","Dedicated deployment"]

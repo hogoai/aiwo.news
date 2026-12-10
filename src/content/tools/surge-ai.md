@@ -6,8 +6,8 @@ website: "https://www.surgehq.ai/"
 company: "Surge AI"
 country: "United States"
 region: "us"
-category: "coding"
-subcategory: "developer-platforms"
+category: "data-training"
+subcategory: "human-feedback"
 pricing: "paid"
 platforms: ["web"]
 tags: ["AI Training Data","Expert demonstrations","Preference data","Model evaluation"]
