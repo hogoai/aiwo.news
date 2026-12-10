@@ -5,9 +5,9 @@ date: "2026-12-10"
 kind: "technology"
 category: "compute"
 region: "global"
-image: "/images/news/gpu-npu-asic-architecture-ai-computing-cover.svg"
+image: "/images/news/gpu-npu-asic-architecture-ai-computing-cover.jpg"
 imageAlt: "Conceptual AI hardware illustration for GPU vs NPU vs ASIC: The Architecture of AI Computing"
-imageCredit: "Original vector illustration: aiwo.news"
+imageCredit: "AI-generated editorial illustration: aiwo.news"
 tags: ["AI Hardware","GPU","NPU","ASIC","Roofline","Memory Bandwidth"]
 sources: ["https://doi.org/10.1145/3079856.3080246","https://doi.org/10.1109/JSSC.2016.2616357","https://doi.org/10.1145/1498765.1498785","https://mlcommons.org/benchmarks/inference-datacenter/"]
 keyPoints: ["GPU and NPU describe functional architectures; ASIC describes a physical implementation category.","Memory traffic and utilization determine attainable performance.","Compare complete workloads at equal quality, latency and power boundaries."]
