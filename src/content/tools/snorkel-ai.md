@@ -6,8 +6,8 @@ website: "https://snorkel.ai/"
 company: "Snorkel AI"
 country: "United States"
 region: "us"
-category: "coding"
-subcategory: "developer-platforms"
+category: "data-training"
+subcategory: "data-annotation"
 pricing: "paid"
 platforms: ["web"]
 tags: ["AI Training Data","Programmatic data development","Expert datasets","Evaluation workflows"]

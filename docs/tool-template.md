@@ -6,7 +6,7 @@
 #   - Chinese tools: the common Latin/pinyin brand name (yuanbao, doubao, kling); put the Chinese name in tags
 #   - no category, year, version or company suffix unless the brand itself needs it
 #   - must not equal a category id (chat, search, agents, productivity, writing, image, video, audio,
-#     coding, education, marketing, industries) or a reserved word (category, compare, alternatives, page, new, all)
+#     coding, data-training, infrastructure, education, marketing, industries) or a reserved word (category, compare, alternatives, page, new, all)
 #   - never rename a published tool file: its URL is permanent
 # Every field below is shown on the tool page in this order:
 #   hero → key takeaways → overview → features → use cases → pricing → pros & cons
@@ -21,7 +21,7 @@ website: https://example.com
 company: "Company"
 country: China                # as shown on the badge
 region: china                 # china | europe | us | global
-category: chat                # chat | search | agents | productivity | writing | image | video | audio | coding | education | marketing | industries
+category: chat                # chat | search | agents | productivity | writing | image | video | audio | coding | data-training | infrastructure | education | marketing | industries
 subcategory: ai-assistants    # optional; ids per category in TOOL_SUBCATEGORIES (src/consts.ts), checked at build
 pricing: freemium             # free | freemium | paid
 platforms: [web, ios, android, api]   # web | mac | windows | ios | android | api

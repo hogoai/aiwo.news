@@ -6,8 +6,8 @@ website: "https://www.prolific.com/"
 company: "Prolific"
 country: "United Kingdom"
 region: "europe"
-category: "coding"
-subcategory: "developer-platforms"
+category: "data-training"
+subcategory: "human-feedback"
 pricing: "paid"
 platforms: ["web"]
 tags: ["AI Training Data","Participant screening","Study recruitment","Human judgments"]

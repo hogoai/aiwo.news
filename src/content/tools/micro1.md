@@ -6,8 +6,8 @@ website: "https://www.micro1.ai/"
 company: "micro1"
 country: "United States"
 region: "us"
-category: "coding"
-subcategory: "developer-platforms"
+category: "data-training"
+subcategory: "expert-workforce"
 pricing: "paid"
 platforms: ["web"]
 tags: ["AI Training Data","Expert sourcing","Domain tasks","Model feedback"]

@@ -60,6 +60,8 @@ export const TOOL_CATEGORIES = [
   'video', // video generation and editing, avatars
   'audio', // voice, speech, music
   'coding', // coding assistants, app builders, developer platforms
+  'data-training', // AI data collection, human feedback and expert training services
+  'infrastructure', // AI compute, model hosting and routing infrastructure
   'education', // learning and research assistants
   'marketing', // marketing, SEO, sales and customer service
   'industries', // AI for specific industries: healthcare, legal, finance, industrial
@@ -114,6 +116,16 @@ export const TOOL_SUBCATEGORIES: Record<(typeof TOOL_CATEGORIES)[number], ToolSu
     { id: 'app-builders', label: 'App builders', intro: 'Tools that build web apps from a description, for people who do not want to write code.' },
     { id: 'developer-platforms', label: 'Developer platforms', intro: 'Platforms for finding, hosting and running AI models.' },
   ],
+  'data-training': [
+    { id: 'data-annotation', label: 'Data collection & annotation', intro: 'Services that collect, label and curate datasets for AI model development.' },
+    { id: 'human-feedback', label: 'Human feedback & evaluation', intro: 'Research panels and evaluation services that provide human judgments, preference data and model feedback.' },
+    { id: 'expert-workforce', label: 'Expert AI workforce', intro: 'Platforms that recruit domain specialists and technical contributors for AI training and evaluation.' },
+  ],
+  infrastructure: [
+    { id: 'model-inference', label: 'Model inference & hosting', intro: 'Managed platforms for hosting AI models and serving production inference APIs.' },
+    { id: 'ai-compute', label: 'AI compute & deployment', intro: 'Cloud and specialized compute platforms for deploying and scaling AI workloads.' },
+    { id: 'model-routing', label: 'Model APIs & routing', intro: 'Unified APIs and gateways that route requests across AI model providers.' },
+  ],
   education: [
     { id: 'research-assistants', label: 'Research assistants', intro: 'AI that finds, reads and summarises scientific papers.' },
     { id: 'ai-notebooks', label: 'AI notebooks', intro: 'Notebooks that answer questions from your own documents and sources.' },
@@ -151,6 +163,8 @@ export const TOOL_CATEGORY_INFO: Record<(typeof TOOL_CATEGORIES)[number], { intr
   video: { intro: 'Text-to-video and image-to-video generators, AI video editors and avatar presenters.', icon: 'M4 6h12v12H4z M16 10l4-2.5v9L16 14' },
   audio: { intro: 'AI voices, speech recognition and music generation.', icon: 'M9 18V6l10-2v12 M9 18a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z M19 16a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z' },
   coding: { intro: 'Coding assistants, AI-native editors, app builders and platforms for developers.', icon: 'M8.5 8 4.5 12l4 4 M15.5 8l4 4-4 4 M13.5 5l-3 14' },
+  'data-training': { intro: 'AI data, human feedback and expert services that help teams train and evaluate models.', icon: 'M5 4h14v16H5z M8 8h8 M8 12h8 M8 16h5' },
+  infrastructure: { intro: 'Compute, hosted inference, model-serving platforms and unified APIs for running AI workloads.', icon: 'M4 5h16v5H4z M4 14h16v5H4z M8 7.5h.01 M8 16.5h.01 M12 7.5h4 M12 16.5h4' },
   education: { intro: 'Assistants for learning and research that work from your own sources.', icon: 'M3 9l9-4 9 4-9 4z M7 11v4.5c0 1.5 2.2 2.5 5 2.5s5-1 5-2.5V11 M21 9v5' },
   marketing: { intro: 'AI for marketing, SEO, sales and customer service, from content tools to sales and support agents.', icon: 'M4 10v4h3l6 4V6L7 10z M16.5 9a4 4 0 0 1 0 6 M19 6.5a7.5 7.5 0 0 1 0 11' },
   industries: { intro: 'AI built for specific industries: healthcare, legal, finance and industrial engineering.', icon: 'M3 20h18 M5 20V10l5 3V10l5 3V6h4v14 M8 16h1 M12 16h1 M16 16h1' },
@@ -185,6 +199,8 @@ const LABELS: Record<string, string> = {
   video: 'Video',
   audio: 'Voice & Audio',
   coding: 'Coding',
+  'data-training': 'AI Data & Training',
+  infrastructure: 'AI Infrastructure',
   education: 'Learning & Research',
   marketing: 'Marketing & Sales',
   industries: 'Industry AI',

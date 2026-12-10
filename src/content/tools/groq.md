@@ -6,8 +6,8 @@ website: "https://groq.com/"
 company: "Groq"
 country: "United States"
 region: "us"
-category: "coding"
-subcategory: "developer-platforms"
+category: "infrastructure"
+subcategory: "model-inference"
 pricing: "paid"
 platforms: ["web","api"]
 tags: ["AI Infrastructure","Hosted model APIs","Specialized inference hardware","Streaming responses"]

@@ -6,8 +6,8 @@ website: "https://www.cerebras.ai/"
 company: "Cerebras Systems"
 country: "United States"
 region: "us"
-category: "coding"
-subcategory: "developer-platforms"
+category: "infrastructure"
+subcategory: "ai-compute"
 pricing: "paid"
 platforms: ["web","api"]
 tags: ["AI Infrastructure","Hosted inference","Streaming generation","Specialized hardware"]

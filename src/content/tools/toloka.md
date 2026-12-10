@@ -6,8 +6,8 @@ website: "https://toloka.ai/"
 company: "Toloka"
 country: "Netherlands"
 region: "europe"
-category: "coding"
-subcategory: "developer-platforms"
+category: "data-training"
+subcategory: "human-feedback"
 pricing: "paid"
 platforms: ["web"]
 tags: ["AI Training Data","Expert annotation","Preference judgments","Agent evaluation"]

@@ -6,8 +6,8 @@ website: "https://modal.com/"
 company: "Modal"
 country: "United States"
 region: "us"
-category: "coding"
-subcategory: "developer-platforms"
+category: "infrastructure"
+subcategory: "ai-compute"
 pricing: "paid"
 platforms: ["web","api"]
 tags: ["AI Infrastructure","GPU functions","Python deployment","Batch execution"]
