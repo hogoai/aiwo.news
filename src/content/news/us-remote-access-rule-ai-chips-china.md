@@ -12,7 +12,9 @@ sources:
   - https://www.akingump.com/en/insights/alerts/bis-issues-interim-final-rule-restricting-remote-access-to-advanced-semiconductors-adding-five-countries-to-advanced-computing-license-requirements-and-formally-rescinding-ai-diffusion-rule
   - https://www.morganlewis.com/pubs/2026/11/commerce-targets-remote-access-to-advanced-semiconductors-in-new-interim-final-rule
   - https://semiconductors.org/sia-statement-on-new-export-control-rule-to-address-remote-access-to-advanced-semiconductors
-logoDomain: bis.gov
+image: /images/news/us-remote-access-rule-ai-chips-china-cover.svg
+imageAlt: "Editorial illustration of AI chips, overseas data centres and a cross-border licensing barrier between the United States and China"
+imageCredit: "Original vector illustration: AIWO"
 keyPoints:
   - "The Commerce Department's Bureau of Industry and Security released the remote-access rule on 16 November; it took effect on 19 November."
   - "Data centres anywhere need a licence for advanced AI chips if they could give Chinese or other restricted companies access to large amounts of compute."
