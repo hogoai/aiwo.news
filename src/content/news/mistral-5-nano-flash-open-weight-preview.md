@@ -9,6 +9,9 @@ tags: ["AI Weekly","AI Models"]
 sources: ["https://mistral.ai/news/mistral-5/","https://www.siliconrepublic.com/machines/frances-mistral-takes-aim-at-chinese-open-ai-models-with-new-launch"]
 tools: ["le-chat"]
 sponsored: false
+image: /images/news/mistral-5-nano-flash-open-weight-preview-editorial.svg
+imageAlt: "Two sparse expert model architectures, with selected compute paths"
+imageCredit: "AIWO original editorial illustration"
 ---
 
 On 17 December, Mistral announced previews of two mixture-of-experts models developed with NVIDIA. Nano has 95 billion total parameters and activates seven billion per token; Flash has 422 billion total and 24 billion active. The company positions them for cost-sensitive reasoning and agent applications.

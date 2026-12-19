@@ -30,9 +30,6 @@ sources:
   - https://thenextweb.com/news/europe-data-centres-leaving-flap-d-grid-queues-land
   - https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/112726-europes-data-center-demand-tests-grid-limit-drives-new-approaches-experts
   - https://thenextweb.com/news/denmark-data-centre-grid-pause-ai-energy
-image: /images/news/europe-ai-compute-map-illustration.jpg
-imageAlt: "Illustration: on a dark dotted background, glowing labelled nodes for Narvik, Kajaani, Bristol, Jülich, Paris, Munich, Bologna, Barcelona and Sines, coloured as public supercomputers or private AI campuses"
-imageCredit: "Illustration: aiwo.news"
 keyPoints:
   - "Europe's AI compute is built in three layers: EuroHPC public supercomputers, 19 EU AI factories and a planned tier of up to seven AI gigafactories, plus a fast-growing private layer."
   - "JUPITER in Germany is Europe's only operational exascale system and ranks fifth worldwide; Alice Recoque in France and LUMI-AI in Finland follow in 2027."
@@ -53,6 +50,9 @@ facts:
   - label: "Article type"
     value: "Infrastructure overview, status as of 17 December 2026"
 sponsored: false
+image: /images/news/europe-ai-compute-map-supercomputers-ai-factories-gigafactories-editorial.svg
+imageAlt: "European compute infrastructure network, schematic not a geographic map"
+imageCredit: "AIWO original editorial illustration"
 ---
 
 Europe wants to train and run frontier AI on its own soil. To do that, it needs computing power on a scale the continent has never built before. Over the past two years, a dense and sometimes confusing landscape has emerged: EU-funded supercomputers, national "AI factories", a planned generation of "gigafactories", sovereign clouds from telecom operators and AI labs, and giant campuses backed by US cloud providers and Gulf investors.
