@@ -5,6 +5,9 @@ date: 2026-09-11T20:00:00+01:00
 kind: weekly
 category: industry
 region: global
+image: /images/news/weekly-2026-37-distillation-advisory-mistral-muse-editorial.svg
+imageAlt: "AIWO Weekly #2 illustration: a large model sphere drips through a lab funnel into small models, beside a stack of euro coins and a Nordic data centre"
+imageCredit: "Illustration: aiwo.news"
 issue: 2
 weekStart: 2026-09-07
 weekEnd: 2026-09-11

@@ -6,6 +6,9 @@ updated: 2026-12-09
 kind: weekly
 category: industry
 region: global
+image: /images/news/weekly-2026-49-openai-stall-encryption-alarm-editorial.svg
+imageAlt: "AIWO Weekly #14 illustration: a revenue line that flattens, a padlock inside quantum orbits, an EU rulebook, a pendulum and a chip"
+imageCredit: "Illustration: aiwo.news"
 issue: 14
 weekStart: 2026-11-30
 weekEnd: 2026-12-04
