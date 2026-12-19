@@ -5,6 +5,9 @@ date: 2026-10-09T20:00:00+01:00
 kind: weekly
 category: industry
 region: global
+image: /images/news/weekly-2026-41-gpt-6-chatgpt-mistral-large-4-editorial.svg
+imageAlt: "AIWO Weekly #6 illustration: a chat bubble that opens into charts and forms, a trillion-point constellation and rising coin stacks"
+imageCredit: "Illustration: aiwo.news"
 issue: 6
 weekStart: 2026-10-05
 weekEnd: 2026-10-09
