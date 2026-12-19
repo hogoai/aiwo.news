@@ -11,7 +11,7 @@ subcategory: coding-agents
 pricing: freemium
 platforms: [web, mac, windows, ios, api]
 tags: [Codex, OpenAI, ChatGPT, coding agents]
-updated: 2026-12-05
+updated: 2026-12-19
 founded: "2025 (agent)"
 headquarters: "San Francisco, USA"
 startingPrice: "Included in ChatGPT; Plus $20/month"
@@ -32,6 +32,8 @@ features:
     description: "Automatic reviews of pull requests in GitHub."
   - name: "Slack and mobile"
     description: "Start or follow tasks from Slack and the ChatGPT iOS app."
+  - name: "GPT-6.3 Astra and persistent mode"
+    description: "Runs on GPT-6.3 Astra; persistent mode lets it work on one hard task for up to 24 hours, testing and revising its approach."
   - name: "Shared allowance with ChatGPT"
     description: "From December 2026, ChatGPT and Codex draw from one shared usage allowance on Plus, Pro and Business."
 useCases:
@@ -89,6 +91,8 @@ faq:
     a: "No. Today's Codex is a coding agent launched in 2025; the name was previously used for an older code model."
   - q: "Can I use Codex with an API key?"
     a: "Yes. Sessions signed in with an API key are billed at API token prices instead of drawing on your ChatGPT allowance."
+  - q: "What is persistent mode?"
+    a: "A Codex setting that gives GPT-6.3 Astra far more time than max reasoning effort, up to 24 hours on one task. It suits problems where progress can be tested."
   - q: "What changes in December 2026?"
     a: "OpenAI is merging ChatGPT and Codex usage into one shared allowance for Plus, Pro and Business subscribers."
 alternatives: [claude-code, cursor, github-copilot, devin]
@@ -97,6 +101,8 @@ sources:
   - https://markaicode.com/pricing/openai-codex-pricing/
   - https://www.morphllm.com/codex-pricing
   - https://thenewstack.io/openai-chatgpt-codex-shared-limits/
+  - https://openai.com/index/introducing-gpt-6-3-astra/
+  - https://developers.openai.com/api/docs/guides/latest-model
 ---
 
 OpenAI Codex is OpenAI's coding agent. Launched in 2025, it now runs in several places: as cloud tasks that work in a sandbox and return pull requests, as a command-line agent, as an IDE extension, in a desktop app and from Slack and the ChatGPT mobile app.
@@ -104,5 +110,7 @@ OpenAI Codex is OpenAI's coding agent. Launched in 2025, it now runs in several 
 Codex can implement features, fix bugs, answer questions about a codebase and review pull requests on GitHub. Because cloud tasks run independently, developers can hand off several issues at once and review the results later.
 
 Codex is bundled with ChatGPT plans rather than sold separately. In 2026 OpenAI moved to token-based usage, added a $100 Pro tier and later a $500 tier, and announced that from December ChatGPT and Codex will share a single usage allowance on Plus, Pro and Business.
+
+Since 11 December 2026 Codex runs on **GPT-6.3 Astra**, OpenAI's new flagship. It also gains **persistent mode**: switched on in Codex settings, it lets the model keep working on a single hard problem for up to 24 hours, questioning its assumptions and learning from failed attempts. In OpenAI's tests, persistent runs solved noticeably more open math problems and custom hardware kernels than max reasoning effort. Our [GPT-6.3 Astra explainer](/news/gpt-6-3-astra-native-audio-video-persistent-mode-explained/) covers the details.
 
 The main caveat is predictability. Allowances have changed several times, and heavy users may need Pro. Developers who want a terminal-first agent from another lab can compare it with Claude Code, and those who prefer an AI editor may choose Cursor.

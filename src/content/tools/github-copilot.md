@@ -12,7 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows]
 logoDomain: github.com
 tags: [GitHub, Microsoft, coding agents, IDE]
-updated: 2026-12-04
+updated: 2026-12-19
 founded: "2021 (GitHub founded 2008)"
 headquarters: "San Francisco, USA"
 startingPrice: "Free; Pro $10/month"
@@ -26,7 +26,7 @@ features:
   - name: "Code completion"
     description: "Inline suggestions as you type in VS Code, Visual Studio, JetBrains IDEs, Xcode and more."
   - name: "Copilot Chat"
-    description: "Ask questions about your code and choose among models from several AI labs."
+    description: "Ask questions about your code and choose among models from several AI labs, including OpenAI's GPT-6.3 Astra."
   - name: "Agent mode"
     description: "Copilot plans and makes multi-file changes, runs commands and iterates inside the editor."
   - name: "Copilot coding agent"
@@ -101,6 +101,7 @@ alternatives: [cursor, claude, trae, zai-glm]
 sources:
   - https://docs.github.com/en/copilot/get-started/plans
   - https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/
+  - https://beinsure.com/news/openai-launches-gpt-6-3-astra-with-native-audio-video-and-persistent-ai/
 ---
 
 GitHub Copilot is the AI coding assistant from **GitHub**, the Microsoft-owned code hosting platform. Launched as a preview in 2021, it was the first AI coding tool to reach mass adoption and remains one of the most used, thanks to its presence in almost every major IDE and its tight link to GitHub itself.
