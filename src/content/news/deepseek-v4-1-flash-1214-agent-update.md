@@ -9,6 +9,9 @@ tags: ["AI Weekly","AI Models"]
 sources: ["https://api-docs.deepseek.com/news/news261214/","https://api-docs.deepseek.com/updates/?release=deepseek-coder","https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"]
 tools: ["deepseek"]
 sponsored: false
+image: /images/news/deepseek-v4-1-flash-1214-agent-update-editorial.svg
+imageAlt: "Parallel agent tool execution represented by branching paths and a control console"
+imageCredit: "AIWO original editorial illustration"
 ---
 
 DeepSeek announced its V4.1-Flash-1214 update on 14 December, making it available through its consumer services and API. Its documentation describes parallel tool execution and improvements in extended computer-operation tasks. The developer says API pricing and calling conventions remain unchanged.

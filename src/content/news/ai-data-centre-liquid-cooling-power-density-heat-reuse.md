@@ -17,9 +17,6 @@ sources:
   - https://www.bnl.gov/modsim/events/2024/files/talks/fredrik-robertsen.pdf
   - https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj
   - https://www.iea.org/commentaries/overcoming-energy-constraints-is-key-to-delivering-on-europe-s-data-centre-goals
-image: /images/news/ai-data-centre-liquid-cooling-illustration.jpg
-imageAlt: "Illustration: a server rack with blue and orange coolant pipes connected to a heat exchanger, from which a warm orange pipe leads to a row of houses"
-imageCredit: "Illustration: aiwo.news"
 keyPoints:
   - "The most common data-centre rack still draws about 11 kW, but Nvidia's GB300 NVL72 AI rack needs up to 142 kW, and 600 kW racks are planned for 2027."
   - "Air cannot carry that much heat away, so AI racks now use direct-to-chip liquid cooling; immersion cooling is a niche alternative."
@@ -39,6 +36,9 @@ facts:
   - label: "Article type"
     value: "Technical explainer"
 sponsored: false
+image: /images/news/ai-data-centre-liquid-cooling-power-density-heat-reuse-editorial.svg
+imageAlt: "Liquid cooling loop connecting server racks to recovered heat"
+imageCredit: "AIWO original editorial illustration"
 ---
 
 For most of the internet's history, data centres were cooled the way offices are: with cold air. Fans pushed air through servers, and big air-conditioning units removed the heat. AI has broken that model. A single rack of modern AI servers now draws as much power as dozens of homes, and almost all of that electricity ends up as heat that has to go somewhere.

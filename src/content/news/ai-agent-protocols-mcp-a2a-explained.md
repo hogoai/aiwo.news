@@ -15,9 +15,6 @@ sources:
   - https://agents.md/
   - https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/
   - https://owasp.org/www-project-top-10-for-large-language-model-applications/
-image: /images/news/ai-agent-protocols-illustration.jpg
-imageAlt: "Illustration: a central agent node with plug-shaped connectors linking down to tool icons for a database, files and a calendar, and sideways to two other agent nodes, with a shield-shaped gate on each connection"
-imageCredit: "Illustration: aiwo.news"
 keyPoints:
   - "The Model Context Protocol (MCP) is an open standard that lets an AI application connect to tools and data through 'servers', much as USB lets a computer use any peripheral."
   - "MCP is now governed by the Agentic AI Foundation at the Linux Foundation; its July 2026 revision moved it to a stateless design built for large enterprise deployments."
@@ -37,6 +34,9 @@ facts:
   - label: "Article type"
     value: "Technical explainer"
 sponsored: false
+image: /images/news/ai-agent-protocols-mcp-a2a-explained-editorial.svg
+imageAlt: "Agent interoperability through tool and peer connections"
+imageCredit: "AIWO original editorial illustration"
 ---
 
 A language model on its own can only produce text. To book a meeting, query a database or fix a bug, an AI agent needs to reach other software. For the first two years of the chatbot boom, every AI product built those connections itself, one integration at a time. In 2025 and 2026 that changed. A small set of open protocols emerged, and they are becoming the plumbing of the agent economy.
