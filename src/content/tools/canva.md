@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android]
 tags: [Canva, Magic Studio, design, Affinity, Leonardo.Ai]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2012"
 headquarters: "Sydney, Australia"
 startingPrice: "Free; Pro from about $15/month"

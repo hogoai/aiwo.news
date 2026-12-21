@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Pigment, FP&A, business planning, EPM, AI agents, Modeler Agent, finance]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 founded: "2019"
 headquarters: "Paris, France"
 startingPrice: "Enterprise pricing on request; free trial available"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web]
 tags: [n8n, automation, AI agents, Germany]
 updated: 2026-12-04
+added: 2026-12-03T19:34:44+01:00
 founded: "2019"
 headquarters: "Berlin, Germany"
 startingPrice: "Free self-hosted; Cloud from €20/month (yearly)"

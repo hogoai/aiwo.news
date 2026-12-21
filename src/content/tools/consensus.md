@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Consensus, research, scientific papers, literature review]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 headquarters: "Boston, USA"
 startingPrice: "Free; Pro $12/month billed yearly"
 sponsored: false

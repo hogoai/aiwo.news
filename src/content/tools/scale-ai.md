@@ -12,6 +12,7 @@ pricing: "paid"
 platforms: ["web"]
 tags: ["AI Training Data","Data annotation","Post-training datasets","Model evaluations"]
 updated: "2026-12-10"
+added: 2026-12-10T19:00:27+01:00
 sponsored: false
 startingPrice: "Contact provider for project pricing"
 bestFor: ["Prepare and evaluate datasets for a production model.","AI labs and data procurement teams"]

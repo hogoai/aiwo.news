@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, api]
 tags: [Devin, Cognition, Windsurf, AI coding, coding agents]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2023"
 headquarters: "San Francisco, USA"
 startingPrice: "Free; Pro $20/month"

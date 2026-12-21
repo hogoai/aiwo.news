@@ -12,6 +12,7 @@ pricing: "paid"
 platforms: ["web"]
 tags: ["Component selection","Circuit design assistance","Engineering data","Industrial AI"]
 updated: "2026-12-09"
+added: 2026-12-09T13:52:26+01:00
 sponsored: false
 startingPrice: "Commercial access; consult provider"
 bestFor: ["Explore candidate electronic circuit designs","Teams evaluating component selection","Users who need circuit design assistance"]

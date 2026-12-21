@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [HeyGen, AI avatars, video translation, AI video, marketing]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2020"
 headquarters: "Los Angeles, USA"
 startingPrice: "Free plan; Creator $29/month ($24 yearly)"

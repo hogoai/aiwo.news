@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android, api]
 tags: [Brave Search, Ask Brave, AI search, search API, privacy, independent index, LLM context]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2015"
 headquarters: "San Francisco, California, USA"
 startingPrice: "Search free; API with $5 monthly credit, then usage-based"

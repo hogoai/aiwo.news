@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, windows, mac]
 tags: [Fathom, meeting notes, notetaker, transcription, Zoom, sales calls, CRM]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 founded: "2020"
 headquarters: "San Francisco, USA"
 startingPrice: "Free; Premium $20/month"

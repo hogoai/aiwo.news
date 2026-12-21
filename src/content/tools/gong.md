@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, ios, android, api]
 tags: ["Gong", "revenue intelligence", "sales AI", "conversation intelligence", "forecasting", "AI agents"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 founded: "2015"
 headquarters: "San Francisco, United States"
 startingPrice: "Custom quote"

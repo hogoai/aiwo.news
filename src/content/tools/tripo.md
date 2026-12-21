@@ -11,6 +11,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Tripo, VAST, 3D generation, text to 3D, image to 3D, game development]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2023"
 headquarters: "Beijing, China"
 startingPrice: "Free (300 credits/month); Professional $15.90/month (yearly)"

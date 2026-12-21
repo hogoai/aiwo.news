@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [ElevenLabs, text to speech, voice cloning, audio generation]
 updated: 2026-12-04
+added: 2026-12-04T14:19:02+01:00
 founded: "2022"
 headquarters: "New York, USA, with a large office in London"
 startingPrice: "Free; Starter $6/month"

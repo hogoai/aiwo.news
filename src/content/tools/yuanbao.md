@@ -13,6 +13,7 @@ platforms: [web, windows, mac, ios, android]
 logoDomain: tencent.com
 tags: [Tencent, Yuanbao, Hunyuan, WeChat, Chinese AI]
 updated: 2026-12-04
+added: 2026-12-04T14:19:02+01:00
 founded: "2024"
 headquarters: "Shenzhen, China"
 startingPrice: "Free"

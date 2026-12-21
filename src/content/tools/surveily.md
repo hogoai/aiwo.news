@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: [Surveily, workplace safety, computer vision, edge AI, CCTV, EHS, manufacturing, Wroclaw]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2018"
 headquarters: "Wrocław, Poland"
 startingPrice: "Enterprise pricing on request"

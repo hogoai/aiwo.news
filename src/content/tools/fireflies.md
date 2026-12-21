@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Fireflies, meeting notes, transcription, sales, CRM]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2016"
 headquarters: "San Francisco, USA"
 startingPrice: "Free; Pro $10/seat/month (yearly)"

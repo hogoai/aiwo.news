@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Jasper, marketing, content creation, brand voice, writing]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2021"
 headquarters: "Austin, Texas, USA"
 startingPrice: "Pro $59/seat/month (yearly); 7-day free trial"

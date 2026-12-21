@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android, api]
 tags: [Youdao, NetEase, translation, dictionary, Confucius LLM, Hi Echo, LobsterAI, language learning]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 founded: "2006"
 headquarters: "Hangzhou, China"
 startingPrice: "Free dictionary and translation; VIP memberships and API priced in yuan"

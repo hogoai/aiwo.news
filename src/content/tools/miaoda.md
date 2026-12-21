@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [Miaoda, MeDo, Baidu, no-code, app builder, vibe coding]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2025"
 headquarters: "Beijing, China"
 startingPrice: "Free to start; paid plans in app"

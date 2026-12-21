@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web]
 tags: [Colossyan, AI avatars, training videos, e-learning, SCORM]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2020"
 headquarters: "London, UK"
 startingPrice: "Free Starter; Professional $59/month billed yearly"

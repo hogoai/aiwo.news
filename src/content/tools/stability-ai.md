@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Stability AI, Stable Diffusion, image generation, open source, United Kingdom]
 updated: 2026-12-04
+added: 2026-12-04T14:19:02+01:00
 founded: "2019"
 headquarters: "London, United Kingdom"
 startingPrice: "Free under $1M revenue; API $0.01 per credit"

@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Cognite, Atlas AI, industrial AI, AI agents, energy, manufacturing, Norway]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2016 (Cognite); Atlas AI 2024"
 headquarters: "Norway"
 startingPrice: "Pricing on request"

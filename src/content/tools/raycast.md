@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [mac, windows, ios]
 tags: [Raycast, United Kingdom, launcher, productivity, AI chat]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2020"
 headquarters: "London, United Kingdom"
 startingPrice: "Free; Pro $10/month ($8 yearly)"

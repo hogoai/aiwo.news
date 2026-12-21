@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [Otter.ai, meeting notes, transcription, United States]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2016"
 headquarters: "Mountain View, USA"
 startingPrice: "Free; Pro $8.33/month (yearly)"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, api]
 tags: [Runway, video generation, AI video, filmmaking]
 updated: 2026-12-04
+added: 2026-12-04T14:19:02+01:00
 founded: "2018"
 headquarters: "New York, USA"
 startingPrice: "Free credits; Standard $15/month ($12 yearly)"

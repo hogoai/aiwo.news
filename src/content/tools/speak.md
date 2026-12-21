@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [ios, android]
 tags: [Speak, language learning, AI tutor, speaking practice, English, Spanish, OpenAI]
 updated: 2026-12-07
+added: 2026-12-07T21:46:26+01:00
 founded: "2016"
 headquarters: "San Francisco, California, USA"
 startingPrice: "Free to start; premium about $20/month or $99/year"

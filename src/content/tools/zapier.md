@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Zapier, automation, AI agents, no-code, MCP]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2011"
 headquarters: "San Francisco, USA (remote-first)"
 startingPrice: "Free; Professional from $19.99/month (yearly)"

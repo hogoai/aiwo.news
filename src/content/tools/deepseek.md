@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [DeepSeek, open source, Chinese AI, reasoning]
 updated: 2026-12-04
+added: 2026-12-03T18:11:54+01:00
 founded: "2023"
 headquarters: "Hangzhou, China"
 startingPrice: "App free; API pay per token"

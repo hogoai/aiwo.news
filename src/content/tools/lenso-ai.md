@@ -11,6 +11,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [LENSO AI, reverse image search, visual search, image search, copyright, Poland, Wroclaw]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2024"
 headquarters: "Wrocław, Poland"
 startingPrice: "Free searches; paid plans from about $7.99/month"

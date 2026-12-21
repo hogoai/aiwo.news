@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, ios, android]
 tags: [AlphaSense, finance AI, market intelligence, investment research, AI agents]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2011"
 headquarters: "New York, USA"
 startingPrice: "Subscriptions on request"

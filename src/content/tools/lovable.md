@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web]
 tags: [Lovable, vibe coding, Sweden, app builder]
 updated: 2026-12-04
+added: 2026-12-03T19:34:44+01:00
 founded: "2023"
 headquarters: "Stockholm, Sweden"
 startingPrice: "Free; Pro from $25/month"

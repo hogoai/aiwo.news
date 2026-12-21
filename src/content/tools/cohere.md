@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Cohere, Aleph Alpha, Command A, North, Embed, Rerank, sovereign AI, enterprise AI]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 founded: "2019"
 headquarters: "Toronto, Canada and Berlin, Germany"
 startingPrice: "Free trial API key; paid API from $0.15 per 1M input tokens"

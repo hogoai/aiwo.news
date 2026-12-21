@@ -11,6 +11,7 @@ pricing: "free"
 platforms: ["api"]
 tags: ["Composable retrieval pipelines","AI Agents"]
 updated: "2026-12-15"
+added: 2026-12-15T20:24:57+01:00
 sponsored: false
 tagline: "Composable retrieval pipelines"
 startingPrice: "Free software; infrastructure and model costs may apply"

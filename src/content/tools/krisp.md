@@ -12,6 +12,7 @@ pricing: paid
 platforms: [windows, mac, web, api]
 tags: [Krisp, noise cancellation, accent conversion, meeting assistant, transcription, call centre]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 founded: "2017"
 headquarters: "Berkeley, California, USA"
 startingPrice: "7-day trial; Core $8/user/month (annual)"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [mac, windows, ios, android]
 tags: [Wispr Flow, dictation, voice typing, speech to text, productivity, voice AI]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 founded: "2021"
 headquarters: "San Francisco, California, USA"
 startingPrice: "Free basic tier; Pro about $12/month"

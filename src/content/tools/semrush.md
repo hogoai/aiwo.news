@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Semrush, Adobe, SEO, AI search, GEO, AI Visibility Toolkit]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2008; acquired by Adobe in April 2026"
 headquarters: "Boston, Massachusetts, USA"
 startingPrice: "SEO Toolkit from $139.95/month; Semrush One from $199/month"

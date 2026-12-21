@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [neuroflash, Germany, AI writing, marketing, SEO]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2021"
 headquarters: "Hamburg, Germany"
 startingPrice: "7-day trial; Essential €42/month (billed yearly)"

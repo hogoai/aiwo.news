@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Rossum, document AI, invoice processing, accounts payable, Aurora, AI agents, IDP]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 founded: "2017"
 headquarters: "Prague, Czechia"
 startingPrice: "Starter from $18,000 per year (unlimited seats)"

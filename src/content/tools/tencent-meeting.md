@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, windows, mac, ios, android]
 tags: ["Tencent Meeting", "腾讯会议", "VooV", "AI minutes", "Yuanbao", "video conferencing", "meeting notes"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 founded: "2019"
 headquarters: "Shenzhen, China"
 startingPrice: "Free plan; paid Professional, Business and Enterprise"

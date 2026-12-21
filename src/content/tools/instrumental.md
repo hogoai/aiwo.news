@@ -11,6 +11,7 @@ pricing: "paid"
 platforms: ["web"]
 tags: ["Visual defect analysis","Industrial AI"]
 updated: "2026-12-15"
+added: 2026-12-15T20:24:57+01:00
 sponsored: false
 tagline: "Visual defect analysis"
 startingPrice: "Consult provider for current rates"

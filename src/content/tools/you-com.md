@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [You.com, search API, research API, AI agents, RAG, web search, enterprise AI]
 updated: 2026-12-07
+added: 2026-12-07T21:46:26+01:00
 founded: "2020"
 headquarters: "Palo Alto, California, USA"
 startingPrice: "Free API key with $100 credit; Web Search API from $5 per 1,000 calls"

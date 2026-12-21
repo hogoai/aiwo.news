@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, ios, android]
 tags: [Shopify, Sidekick, e-commerce, AI assistant, online store]
 updated: 2026-12-06
+added: 2026-12-06T23:29:33+01:00
 founded: "2023 (Sidekick); Shopify 2006"
 headquarters: "Ottawa, Canada"
 startingPrice: "Included with Shopify plans at no extra cost"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android, api]
 tags: [Tidio, Lyro, live chat, help desk, AI agent, customer service, e-commerce]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 founded: "2013"
 headquarters: "Szczecin, Poland and San Francisco, USA"
 startingPrice: "Free; Starter $24.17/month (annual); Lyro AI add-on from $32.50/month"

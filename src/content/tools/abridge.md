@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, ios, android]
 tags: [Abridge, healthcare AI, medical scribe, clinical documentation, Epic]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2018"
 headquarters: "Pittsburgh, Pennsylvania, USA"
 startingPrice: "Enterprise pricing for health systems"

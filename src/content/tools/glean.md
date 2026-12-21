@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Glean, enterprise search, AI agents, knowledge management]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2019"
 headquarters: "Palo Alto, USA"
 startingPrice: "Custom enterprise pricing"

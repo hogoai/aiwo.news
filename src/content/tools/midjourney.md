@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: [Midjourney, image generation, design, AI art]
 updated: 2026-12-04
+added: 2026-12-03T19:34:44+01:00
 founded: "2021 (public beta 2022)"
 headquarters: "San Francisco, USA"
 startingPrice: "From $10/month (no free trial)"

@@ -12,6 +12,7 @@ pricing: "paid"
 platforms: ["web"]
 tags: ["Learned simulation models","Engineering optimization","Physical system modelling","Industrial AI"]
 updated: "2026-12-09"
+added: 2026-12-09T13:52:26+01:00
 sponsored: false
 startingPrice: "Commercial access; consult provider"
 bestFor: ["Investigate design alternatives using simulation data","Teams evaluating learned simulation models","Users who need engineering optimization"]

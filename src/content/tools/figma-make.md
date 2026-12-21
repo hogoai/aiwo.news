@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows]
 tags: [Figma, Figma Make, prompt to app, prototyping, vibe coding, design, AI credits]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 founded: "2012"
 headquarters: "San Francisco, California, USA"
 startingPrice: "AI credits included with Figma seats; extra credits from about $25/month per 1,000"

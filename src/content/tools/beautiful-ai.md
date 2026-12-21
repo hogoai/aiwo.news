@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, mac, windows]
 tags: ["Beautiful.ai", "presentations", "AI slides", "Smart Slides", "pitch decks", "PowerPoint export"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 headquarters: "San Francisco, United States"
 startingPrice: "Pro from $12/month billed annually"
 openSource: false

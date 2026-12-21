@@ -12,6 +12,7 @@ pricing: "paid"
 platforms: ["web"]
 tags: ["Visual workflows","Engineering tool integration","Design automation","Industrial AI"]
 updated: "2026-12-09"
+added: 2026-12-09T13:52:26+01:00
 sponsored: false
 startingPrice: "Commercial access; consult provider"
 bestFor: ["Automate repetitive engineering preparation steps","Teams evaluating visual workflows","Users who need engineering tool integration"]

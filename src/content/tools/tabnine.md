@@ -12,6 +12,7 @@ pricing: "paid"
 platforms: ["mac","windows"]
 tags: ["Code completion","IDE assistance","Enterprise controls","AI Coding"]
 updated: "2026-12-09"
+added: 2026-12-09T13:52:26+01:00
 sponsored: false
 startingPrice: "Commercial access; consult provider"
 bestFor: ["Assist development in an existing codebase","Teams evaluating code completion","Users who need ide assistance"]

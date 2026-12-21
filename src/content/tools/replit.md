@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android]
 tags: [Replit, vibe coding, AI agents, app builder, coding]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2016"
 headquarters: "Foster City, California, USA"
 startingPrice: "Free Starter; Core about $20/month (yearly)"

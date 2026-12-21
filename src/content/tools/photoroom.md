@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Photoroom, photo editing, e-commerce, France, image generation]
 updated: 2026-12-04
+added: 2026-12-04T14:19:02+01:00
 founded: "2019"
 headquarters: "Paris, France"
 startingPrice: "Free; Pro $12.99/month (about $7.50 yearly)"

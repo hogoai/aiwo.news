@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: [Harvey, legal AI, law firms, AI agents, contract review]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2022"
 headquarters: "San Francisco, USA"
 startingPrice: "Enterprise pricing on request"

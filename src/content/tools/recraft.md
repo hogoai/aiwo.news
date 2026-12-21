@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Recraft, Recraft V4, vector, SVG, image generation, brand styles, design]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 founded: "2022"
 headquarters: "London, United Kingdom"
 startingPrice: "Free; Basic $12/month"

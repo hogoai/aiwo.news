@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Langfuse, ClickHouse, LLM observability, evals, prompt management, open source, Berlin, YC]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 founded: "2023"
 headquarters: "Berlin, Germany"
 startingPrice: "Free (Hobby and self-hosted); Core $29/month"

@@ -13,6 +13,7 @@ platforms: [web, windows, mac, ios, android]
 logoDomain: meitu.com
 tags: [Meitu, RoboNeo, photo editing, image generation, Chinese AI]
 updated: 2026-12-04
+added: 2026-12-04T14:19:02+01:00
 founded: "2008"
 headquarters: "Xiamen, China"
 startingPrice: "Free; VIP subscriptions by app"

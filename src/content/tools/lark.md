@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android, api]
 tags: [Lark, Feishu, ByteDance, collaboration, AI meeting notes, no-code, AI agents]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 headquarters: "Singapore (Lark) and Beijing (Feishu)"
 startingPrice: "Free for up to 20 users; Basic $6 and Pro $12 per user/month (billed annually)"
 openSource: false

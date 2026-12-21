@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [Zuoyebang, homework help, AI learning tablet, AI tutor, K-12, China education]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2015"
 headquarters: "Beijing, China"
 startingPrice: "Free app; learning tablets sold in China from a few thousand yuan"

@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Scite, Smart Citations, research assistant, citation analysis, literature search, MCP]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2018"
 headquarters: "Henderson, Nevada, USA"
 startingPrice: "Basic from about $12/month billed annually; 7-day trial"

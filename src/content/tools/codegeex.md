@@ -12,6 +12,7 @@ pricing: free
 platforms: [windows, mac, web, api]
 tags: [CodeGeeX, Zhipu, Z.ai, 智谱, Tsinghua, open source, coding assistant, GLM]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 founded: "2022"
 headquarters: "Beijing, China"
 startingPrice: "Free"

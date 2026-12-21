@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: ["Juro", "contract management", "CLM", "legal AI", "contract review", "London"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 founded: "2016"
 headquarters: "London, United Kingdom"
 startingPrice: "Custom quote"

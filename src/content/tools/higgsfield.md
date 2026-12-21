@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios]
 tags: [Higgsfield, AI video, video generation, Kling, Veo, Sora]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2023"
 headquarters: "San Francisco, USA"
 startingPrice: "Free; Starter $19/month"

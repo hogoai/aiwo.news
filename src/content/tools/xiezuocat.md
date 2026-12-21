@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios]
 tags: [Xiezuocat, MetaSota, Chinese writing, proofreading, rewriting, AI writing, Metaso]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 headquarters: "Shanghai, China"
 startingPrice: "Free plan; Pro around 49 yuan/month (third-party reports)"
 openSource: false

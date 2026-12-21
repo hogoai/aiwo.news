@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [VEED, United Kingdom, video editing, subtitles, AI video]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2018"
 headquarters: "London, United Kingdom"
 startingPrice: "Free; Creator from $12.25/month (yearly)"

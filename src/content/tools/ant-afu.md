@@ -12,6 +12,7 @@ pricing: free
 platforms: [ios, android]
 tags: [Ant Afu, 蚂蚁阿福, Ant Group, Alipay, AQ, healthcare AI, Bailing]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2025 (launched as AQ)"
 headquarters: "Hangzhou, China"
 startingPrice: "Free"

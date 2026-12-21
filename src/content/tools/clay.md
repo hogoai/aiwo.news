@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Clay, sales AI, lead enrichment, GTM, Claygent, prospecting]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2017"
 headquarters: "New York, USA"
 startingPrice: "Free; paid plans from about $185/month"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, windows, mac, ios, android]
 tags: [iFlytek, 讯飞听见, Tingjian, transcription, speech recognition, meeting minutes, Spark]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 founded: "2015"
 headquarters: "Hefei, China"
 startingPrice: "Free trial minutes; membership from ¥198/year"

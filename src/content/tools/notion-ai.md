@@ -13,6 +13,7 @@ platforms: [web, mac, windows, ios, android]
 logoDomain: notion.com
 tags: [Notion, AI agents, productivity, knowledge base]
 updated: 2026-12-04
+added: 2026-12-04T14:19:02+01:00
 founded: "2013 (Notion); Notion AI 2023"
 headquarters: "San Francisco, USA"
 startingPrice: "Trial on Free/Plus; included in Business $20/member"

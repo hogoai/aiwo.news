@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: [CNKI, Huazhi model, academic research, literature review, Chinese papers, research assistant]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 headquarters: "Beijing, China"
 startingPrice: "Mainly through institutional subscriptions; individual options vary"
 openSource: false

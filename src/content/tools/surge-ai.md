@@ -12,6 +12,7 @@ pricing: "paid"
 platforms: ["web"]
 tags: ["AI Training Data","Expert demonstrations","Preference data","Model evaluation"]
 updated: "2026-12-10"
+added: 2026-12-10T19:00:27+01:00
 sponsored: false
 startingPrice: "Contact provider for project pricing"
 bestFor: ["Improve instruction following with curated examples and human judgments.","AI labs and data procurement teams"]

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [MiniMax, Hailuo, video generation, AI video]
 updated: 2026-12-04
+added: 2026-12-03T19:34:44+01:00
 founded: "2024 (Hailuo); MiniMax founded 2021"
 headquarters: "Shanghai, China"
 startingPrice: "Trial credits; paid from $14.99/month (web)"

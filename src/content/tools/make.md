@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Make, Celonis, Czech Republic, automation, AI agents, no-code]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2012 (as Integromat)"
 headquarters: "Prague, Czech Republic"
 startingPrice: "Free; Core from $9/month (yearly)"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android]
 tags: [WPS AI, Kingsoft Office, WPS Office, China, office AI]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "1988 (Kingsoft); WPS AI 2023"
 headquarters: "Beijing, China"
 startingPrice: "Free basic office; AI on paid plans"

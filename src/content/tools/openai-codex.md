@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, api]
 tags: [Codex, OpenAI, ChatGPT, coding agents]
 updated: 2026-12-19
+added: 2026-12-05T23:40:11+01:00
 founded: "2025 (agent)"
 headquarters: "San Francisco, USA"
 startingPrice: "Included in ChatGPT; Plus $20/month"

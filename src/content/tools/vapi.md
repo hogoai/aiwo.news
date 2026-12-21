@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Vapi, voice agents, phone agents, telephony, speech-to-text, text-to-speech, developers]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 founded: "2023"
 headquarters: "San Francisco, USA"
 startingPrice: "$0.05/minute platform fee plus provider costs"

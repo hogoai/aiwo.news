@@ -12,6 +12,7 @@ pricing: "freemium"
 platforms: ["mac","windows"]
 tags: ["Repository context","Agentic editing","Code completion","AI Coding"]
 updated: "2026-12-09"
+added: 2026-12-09T13:52:26+01:00
 sponsored: false
 startingPrice: "Free entry or community option; paid services may apply"
 bestFor: ["Refactor a small application across multiple files","Teams evaluating repository context","Users who need agentic editing"]

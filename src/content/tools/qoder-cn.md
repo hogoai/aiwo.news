@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [mac, windows, ios, android]
 tags: [Qoder CN, Tongyi Lingma, Alibaba Cloud, Qwen]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2023 (as Tongyi Lingma)"
 headquarters: "Hangzhou, China"
 startingPrice: "Free Community plan; Pro ¥59/month"

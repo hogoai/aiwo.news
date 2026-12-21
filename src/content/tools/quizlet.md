@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [Quizlet, flashcards, study tools, AI study guide, practice tests, exam prep, students]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2005"
 headquarters: "San Francisco, California, USA"
 startingPrice: "Free; Plus $7.99/month or $35.99/year; Plus Unlimited $9.99/month or $44.99/year"

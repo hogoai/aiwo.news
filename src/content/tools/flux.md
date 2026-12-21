@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Black Forest Labs, FLUX, image generation, Germany, video generation]
 updated: 2026-12-04
+added: 2026-12-03T19:34:44+01:00
 founded: "2024"
 headquarters: "Freiburg, Germany"
 startingPrice: "Pay per image via API; open weights free to self-host"

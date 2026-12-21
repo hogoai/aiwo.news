@@ -12,6 +12,7 @@ pricing: "free"
 platforms: ["web","api"]
 tags: ["Graph-based execution","Persistent state","Human approval","AI Agents"]
 updated: "2026-12-09"
+added: 2026-12-09T13:52:26+01:00
 sponsored: false
 startingPrice: "Free access; infrastructure or model costs may apply"
 bestFor: ["Build a resumable research workflow","Teams evaluating graph-based execution","Users who need persistent state"]

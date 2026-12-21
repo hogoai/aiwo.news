@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [mac, windows, api]
 tags: [Cline, open source, coding agent, VS Code, BYOK]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2024"
 headquarters: "San Francisco, USA"
 startingPrice: "Free (pay for model usage); ClinePass from $9.99/month"

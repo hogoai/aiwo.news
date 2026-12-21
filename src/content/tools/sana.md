@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, mac, windows, ios, android]
 tags: ["Sana", "Sana Agents", "Workday", "enterprise search", "AI agents", "meeting notes", "Stockholm"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 founded: "2016"
 headquarters: "Stockholm, Sweden"
 startingPrice: "Custom (Enterprise)"

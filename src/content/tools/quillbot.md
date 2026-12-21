@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android]
 tags: [QuillBot, paraphrasing, grammar checker, summarizer, AI detector, students, academic writing]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2017"
 headquarters: "Chicago, Illinois, USA"
 startingPrice: "Free; Premium $8.33/month billed annually ($19.95 monthly)"

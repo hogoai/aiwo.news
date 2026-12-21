@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Kuaishou, Kling, video generation, AI video]
 updated: 2026-12-04
+added: 2026-12-03T19:34:44+01:00
 founded: "2024"
 headquarters: "Beijing, China"
 startingPrice: "Free daily credits; paid from about $10/month"

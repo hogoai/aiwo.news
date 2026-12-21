@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: [Hebbia, Matrix, finance AI, due diligence, private equity, investment banking]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2020"
 headquarters: "New York, USA"
 startingPrice: "Enterprise pricing on request"

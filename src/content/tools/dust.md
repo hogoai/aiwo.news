@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Dust, France, AI agents, enterprise AI, knowledge management]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2022"
 headquarters: "Paris, France"
 startingPrice: "Free plan; Pro about $30 per seat/month"

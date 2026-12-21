@@ -12,6 +12,7 @@ pricing: "freemium"
 platforms: ["mac","windows"]
 tags: ["Editor integration","Model configuration","Repository context","AI Coding"]
 updated: "2026-12-09"
+added: 2026-12-09T13:52:26+01:00
 sponsored: false
 startingPrice: "Free entry or community option; paid services may apply"
 bestFor: ["Adapt coding assistance to a team's stack","Teams evaluating editor integration","Users who need model configuration"]

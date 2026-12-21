@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, windows, mac]
 tags: [SenseTime, Raccoon, Xiao Huanxiong, office agent, data analysis, PPT, SenseNova]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 founded: "2024"
 headquarters: "Shanghai, China"
 startingPrice: "Free to start; paid memberships use a points system; enterprise editions on request"

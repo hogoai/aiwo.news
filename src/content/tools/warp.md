@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [mac, windows, api]
 tags: [Warp, terminal, coding agents, Oz, agentic development environment, open source, CLI]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 founded: "2020"
 headquarters: "New York, USA"
 startingPrice: "Free; Build about $20/month including $20 of agent usage"

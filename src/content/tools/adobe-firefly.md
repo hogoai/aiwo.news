@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [Adobe, Firefly, Photoshop, image generation, AI video]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2023 (product); Adobe 1982"
 headquarters: "San Jose, USA"
 startingPrice: "Free tier; Firefly Standard $9.99/month"

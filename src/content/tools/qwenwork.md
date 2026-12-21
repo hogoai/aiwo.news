@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, windows, mac]
 tags: [QwenWork, Alibaba, Qwen, AI agent, workplace AI, DingTalk, Wukong]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 founded: "2026"
 headquarters: "Hangzhou, China"
 startingPrice: "Free personal tier; paid personal plans from 78 yuan/month; enterprise 198 yuan per seat/month"

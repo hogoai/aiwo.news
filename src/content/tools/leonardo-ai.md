@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Leonardo.Ai, Canva, image generation, AI video]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2022"
 headquarters: "Sydney, Australia"
 startingPrice: "Free daily tokens; paid from $12/month"

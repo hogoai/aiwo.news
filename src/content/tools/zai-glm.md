@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Zhipu AI, GLM, Z.ai, Chinese AI, coding agents, open source]
 updated: 2026-12-04
+added: 2026-12-03T19:34:44+01:00
 founded: "2019 (Zhipu AI)"
 headquarters: "Beijing, China"
 startingPrice: "Free chat; GLM Coding Plan from $18/month"

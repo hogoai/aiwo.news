@@ -12,6 +12,7 @@ pricing: paid
 platforms: [api, web]
 tags: [Huawei, Pangu, 盘古, openPangu, Ascend, industrial AI, Huawei Cloud]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 founded: "2021"
 headquarters: "Shenzhen, China"
 startingPrice: "Enterprise pricing; openPangu weights free"

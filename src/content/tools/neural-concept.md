@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: [Neural Concept, engineering AI, CAD, simulation, Switzerland, EPFL]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2019"
 headquarters: "Lausanne, Switzerland"
 startingPrice: "Enterprise pricing on request"

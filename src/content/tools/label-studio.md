@@ -11,6 +11,7 @@ pricing: "freemium"
 platforms: ["api"]
 tags: ["Configurable annotation interfaces","AI Training Data"]
 updated: "2026-12-15"
+added: 2026-12-15T20:24:57+01:00
 sponsored: false
 tagline: "Configurable annotation interfaces"
 startingPrice: "Free and commercial options; check provider terms"

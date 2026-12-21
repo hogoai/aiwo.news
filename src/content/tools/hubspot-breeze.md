@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [HubSpot, Breeze, CRM, AI agents, sales AI, customer service]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2024 (Breeze); HubSpot 2006"
 headquarters: "Cambridge, Massachusetts, USA"
 startingPrice: "Agents from $0.50 per resolved conversation; needs a HubSpot Professional or Enterprise plan"

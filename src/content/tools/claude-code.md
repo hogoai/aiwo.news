@@ -12,6 +12,7 @@ pricing: paid
 platforms: [mac, windows, web, api]
 tags: [Claude Code, Anthropic, coding agents, Claude]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2025 (product)"
 headquarters: "San Francisco, USA"
 startingPrice: "Included in Claude Pro $20/month; Max $100, Ultra $200"

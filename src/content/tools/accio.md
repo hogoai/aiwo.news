@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: [Accio, Alibaba, Alibaba.com, sourcing, e-commerce, B2B, AI agents]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2024"
 startingPrice: "From about $9.90/month; 7-day free trial"
 openSource: false

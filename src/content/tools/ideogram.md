@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, api]
 tags: [Ideogram, image generation, typography, design, posters]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2022"
 headquarters: "Toronto, Canada"
 startingPrice: "Free plan; Plus $15/month (yearly)"
