@@ -217,6 +217,13 @@ const LABELS: Record<string, string> = {
 
 export const label = (key: string) => LABELS[key] ?? key;
 
+// Trade fairs page (/trade-fairs/, linked in the footer). Entries live in src/content/fairs/.
+export const FAIRS = {
+  lead: 'The key AI conferences and trade fairs in Europe, the US, China and beyond, with dates, venues and our coverage.',
+  partnerPitch:
+    'Organising an AI conference or trade fair? We work with organisers as a media partner: English-language previews and on-site reporting, event listings, banners and newsletter features that reach AI companies and buyers in Europe, the US and China — including Chinese companies looking abroad.',
+};
+
 // "30 Nov – 4 Dec 2026" (same month: "7 – 11 Dec 2026"); used for weekly issues
 export const formatRange = (start: Date, end: Date) => {
   const o = (opts: Intl.DateTimeFormatOptions) => ({ ...opts, timeZone: 'UTC' });
