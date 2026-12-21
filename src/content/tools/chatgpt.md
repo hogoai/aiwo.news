@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android, api]
 tags: [OpenAI, GPT, AI assistant, chatbot]
 updated: 2026-12-19
+added: 2026-12-03T19:34:44+01:00
 founded: "2022 (ChatGPT); OpenAI founded 2015"
 headquarters: "San Francisco, USA"
 startingPrice: "Free; Go $8, Plus $20/month"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: ["SiliconFlow", "硅基流动", "model API", "inference", "DeepSeek", "Qwen", "token factory"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 founded: "2023"
 headquarters: "Beijing, China"
 startingPrice: "Pay-as-you-go per token; some small models free"

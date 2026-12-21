@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [SciSpace, research assistant, literature review, chat with PDF, academic writing, AI agent]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2015"
 headquarters: "Milpitas, California, USA"
 startingPrice: "Free; Premium $20/month ($12/month billed annually); Advanced $90/month"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Tencent, Hunyuan, Hy4, China, open source, LLM]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2023"
 headquarters: "Shenzhen, China"
 startingPrice: "Free in Tencent apps; API from $0.07 per million input tokens"

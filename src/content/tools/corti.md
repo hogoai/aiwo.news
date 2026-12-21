@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: ["Corti", "healthcare AI", "medical coding", "clinical documentation", "speech recognition", "Copenhagen"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 founded: "2014"
 headquarters: "Copenhagen, Denmark"
 startingPrice: "Custom (API and enterprise contracts)"

@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, ios, android, api]
 tags: [Infermedica, symptom checker, triage, digital health, healthcare AI, Symptomate, Wroclaw]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 founded: "2012"
 headquarters: "Wrocław, Poland"
 startingPrice: "B2B pricing on request; Symptomate symptom checker free for individuals"

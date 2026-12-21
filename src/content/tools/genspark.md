@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [Genspark, Super Agent, AI agents, Sparkpages]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2023"
 headquarters: "Palo Alto, USA"
 startingPrice: "Free credits; Plus from $24.99/month"

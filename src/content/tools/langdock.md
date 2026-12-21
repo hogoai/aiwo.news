@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Langdock, Germany, GDPR, AI agents, enterprise AI]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2023"
 headquarters: "Berlin, Germany"
 startingPrice: "7-day free trial; Business from €25 per user/month"

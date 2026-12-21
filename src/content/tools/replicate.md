@@ -12,6 +12,7 @@ pricing: "paid"
 platforms: ["web","api"]
 tags: ["AI Infrastructure","Hosted model catalog","Custom model packaging","Prediction API"]
 updated: "2026-12-10"
+added: 2026-12-10T19:00:27+01:00
 sponsored: false
 startingPrice: "Usage-based or commercial plans; check current terms"
 bestFor: ["Prototype an image or audio generation feature without operating GPUs.","AI application developers"]

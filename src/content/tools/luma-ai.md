@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, ios, api]
 tags: [Luma AI, Dream Machine, Ray3, AI video, creative agents]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2021"
 headquarters: "Palo Alto, USA"
 startingPrice: "Plus $30/month"

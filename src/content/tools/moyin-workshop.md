@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: ["Moyin Workshop", "魔音工坊", "Mobvoi", "text-to-speech", "AI voice-over", "voice cloning", "Douyin"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 headquarters: "Beijing, China"
 startingPrice: "Free trial; membership from about ¥48/month"
 openSource: false

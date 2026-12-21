@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Brevo, Sendinblue, email marketing, CRM, France, marketing automation]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2012 (as Sendinblue)"
 headquarters: "Paris, France"
 startingPrice: "Free; paid plans from $9/month"

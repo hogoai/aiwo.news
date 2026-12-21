@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [mac, windows, web]
 tags: [Kiro, AWS, Amazon, AI IDE, spec-driven development, Amazon Q Developer]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2025"
 headquarters: "Seattle, Washington, USA"
 startingPrice: "Free; Pro $20/month"

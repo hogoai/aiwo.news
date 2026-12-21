@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Exa, search API, AI agents, neural search, Websets, RAG, deep research]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2021"
 headquarters: "San Francisco, California, USA"
 startingPrice: "Free tier; Lite search from $4 per 1,000 requests"

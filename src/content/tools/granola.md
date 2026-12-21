@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [mac, windows, ios]
 tags: [Granola, meeting notes, productivity, United Kingdom]
 updated: 2026-12-04
+added: 2026-12-04T14:19:02+01:00
 founded: "2023"
 headquarters: "London, United Kingdom"
 startingPrice: "Free; Business $14/user/month"

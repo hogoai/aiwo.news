@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: [Hostinger, Horizons, AI builder, vibe coding, no-code, web apps, hosting]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 founded: "2004"
 headquarters: "Kaunas, Lithuania"
 startingPrice: "From about $6.99/month on promotional terms; 30-day money-back guarantee"

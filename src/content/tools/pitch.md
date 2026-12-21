@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows]
 tags: [Pitch, presentations, Berlin, AI slides, sales enablement]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2018"
 headquarters: "Berlin, Germany"
 startingPrice: "Free; paid plans from about €10/month billed yearly"

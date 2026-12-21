@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, windows, ios, android]
 tags: [AiPPT, PPT, 像素绽放, presentation generator, slides, templates, Honor]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 headquarters: "Shenzhen, China"
 startingPrice: "Free daily generations; membership shown in app"
 openSource: false

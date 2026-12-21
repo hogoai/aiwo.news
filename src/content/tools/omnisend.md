@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Omnisend, email marketing, SMS marketing, e-commerce, Lithuania, Shopify]
 updated: 2026-12-06
+added: 2026-12-06T23:29:33+01:00
 founded: "2014 (as Soundest)"
 headquarters: "Vilnius, Lithuania"
 startingPrice: "Free for 250 contacts; Standard from $16/month"

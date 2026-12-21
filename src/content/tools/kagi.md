@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, ios, android, api]
 tags: [Kagi, search engine, privacy, Kagi Assistant, ad-free]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2018"
 headquarters: "Palo Alto, California, USA"
 startingPrice: "Starter $5/month; free trial with 100 searches"

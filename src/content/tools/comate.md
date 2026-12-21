@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [windows, mac, web]
 tags: [Baidu, Comate, 文心快码, Wenxin Kuaima, ERNIE, coding assistant, Figma2Code]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 founded: "2023"
 headquarters: "Beijing, China"
 startingPrice: "Free personal version; enterprise on request"

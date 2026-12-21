@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, windows, mac, ios, android]
 tags: [CapCut, ByteDance, Jianying, 剪映, video editing, auto captions, Seedance, TikTok]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 founded: "2020 (international launch)"
 headquarters: "Singapore (operations); parent ByteDance, Beijing"
 startingPrice: "Free; Pro $19.99/month (US)"

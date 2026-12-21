@@ -12,6 +12,7 @@ pricing: "paid"
 platforms: ["web"]
 tags: ["AI Training Data","Programmatic data development","Expert datasets","Evaluation workflows"]
 updated: "2026-12-10"
+added: 2026-12-10T19:00:27+01:00
 sponsored: false
 startingPrice: "Contact provider for project pricing"
 bestFor: ["Develop labeled training data with domain-specific quality controls.","AI labs and data procurement teams"]

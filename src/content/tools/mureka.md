@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Mureka, Kunlun Tech, Skywork, AI music]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2024 (product)"
 headquarters: "Beijing, China"
 startingPrice: "Free; Pro about $10/month ($8 billed yearly)"

@@ -12,6 +12,7 @@ pricing: free
 platforms: [web, ios, android]
 tags: [OpenEvidence, healthcare AI, medical search, doctors, clinical evidence]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2021"
 headquarters: "Miami, Florida, USA"
 startingPrice: "Free for verified US healthcare professionals"

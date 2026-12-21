@@ -12,6 +12,7 @@ pricing: "paid"
 platforms: ["web"]
 tags: ["AI Training Data","Annotation workflows","Dataset management","Human evaluation"]
 updated: "2026-12-10"
+added: 2026-12-10T19:00:27+01:00
 sponsored: false
 startingPrice: "Contact provider for project pricing"
 bestFor: ["Organize a multimodal labeling project and inspect reviewer disagreements.","AI labs and data procurement teams"]

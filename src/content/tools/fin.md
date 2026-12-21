@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Fin, Intercom, Salesforce, customer service, AI agents, helpdesk]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2011 (as Intercom); Fin AI Agent launched 2023"
 headquarters: "San Francisco, USA"
 startingPrice: "$0.99 per outcome"

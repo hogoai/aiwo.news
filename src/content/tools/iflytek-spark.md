@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, windows, mac, ios, android, api]
 tags: [iFlytek, Spark, Xinghuo, Chinese AI, speech, education]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "1999 (iFlytek); Spark 2023"
 headquarters: "Hefei, China"
 startingPrice: "App free; API from ¥1.5 per million input tokens"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [mac, windows, web]
 tags: [ByteDance, Trae, coding agents, IDE, Chinese AI]
 updated: 2026-12-04
+added: 2026-12-04T14:19:02+01:00
 founded: "2025"
 headquarters: "ByteDance; international version run from Singapore"
 startingPrice: "Free; Lite $3, Pro $10/month"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [Duolingo, language learning, AI tutor, Video Call, gamification, English, Spanish]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2011"
 headquarters: "Pittsburgh, Pennsylvania, USA"
 startingPrice: "Free; Super subscription priced by country"

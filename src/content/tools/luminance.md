@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: [Luminance, legal AI, contract review, United Kingdom, Cambridge, AI agents]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2015"
 headquarters: "Cambridge, United Kingdom"
 startingPrice: "Enterprise pricing on request"

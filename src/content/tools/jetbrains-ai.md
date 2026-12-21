@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [mac, windows]
 tags: [JetBrains, Junie, AI Assistant, IntelliJ IDEA, PyCharm]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2000 (JetBrains)"
 headquarters: "Prague, Czech Republic"
 startingPrice: "AI Free; AI Pro $10/month"

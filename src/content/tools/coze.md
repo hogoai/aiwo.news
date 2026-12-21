@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Coze, ByteDance, AI agents, no-code, workflows, open source]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2023"
 headquarters: "Beijing, China"
 startingPrice: "Free plan; Coze Studio free to self-host"

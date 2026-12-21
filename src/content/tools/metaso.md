@@ -12,6 +12,7 @@ pricing: free
 platforms: [web, ios, android, api]
 tags: [Metaso, MetaSota, China, AI search, research]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2018 (company); AI search 2024"
 headquarters: "Shanghai, China"
 startingPrice: "Free"

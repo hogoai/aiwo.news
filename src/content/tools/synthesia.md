@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web]
 tags: [Synthesia, AI avatars, United Kingdom, video generation]
 updated: 2026-12-04
+added: 2026-12-03T19:34:44+01:00
 founded: "2017"
 headquarters: "London, United Kingdom"
 startingPrice: "Free; Starter $19/month"

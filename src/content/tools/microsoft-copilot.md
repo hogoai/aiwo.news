@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, windows, mac, ios, android]
 tags: [Microsoft, Copilot, Microsoft 365, office]
 updated: 2026-12-04
+added: 2026-12-03T19:34:44+01:00
 founded: "2023"
 headquarters: "Redmond, USA"
 startingPrice: "Free; Microsoft 365 Personal $9.99/month"

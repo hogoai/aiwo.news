@@ -12,6 +12,7 @@ pricing: free
 platforms: [web, ios, android]
 tags: [Ecosia, green search, AI search, Mistral, privacy, climate, Europe]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2009"
 headquarters: "Berlin, Germany"
 startingPrice: "Free"

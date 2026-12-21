@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Google, Gemini, AI assistant, multimodal]
 updated: 2026-12-04
+added: 2026-12-03T19:34:44+01:00
 founded: "2023 (as Bard, renamed Gemini 2024)"
 headquarters: "Mountain View, USA"
 startingPrice: "Free; Google AI Plus $7.99/month"

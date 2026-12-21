@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android, api]
 tags: [Manus, AI agents, productivity]
 updated: 2026-12-04
+added: 2026-12-04T14:19:02+01:00
 founded: "2022 (Butterfly Effect); Manus launched 2025"
 headquarters: "Singapore"
 startingPrice: "Free daily credits; Pro from $20/month"

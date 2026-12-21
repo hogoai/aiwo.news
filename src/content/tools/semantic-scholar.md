@@ -12,6 +12,7 @@ pricing: "free"
 platforms: ["web","api"]
 tags: ["Paper search","Citation information","Research API","Research"]
 updated: "2026-12-09"
+added: 2026-12-09T13:52:26+01:00
 sponsored: false
 startingPrice: "Free access; infrastructure or model costs may apply"
 bestFor: ["Locate papers and inspect citation relationships","Teams evaluating paper search","Users who need citation information"]

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, ios, android]
 tags: [Captions, Mirage, AI video editing, subtitles, AI avatars, lip-sync, short-form video]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 headquarters: "New York, USA"
 startingPrice: "Free; Pro about $9.99/month on iOS"
 openSource: false

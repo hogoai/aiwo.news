@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Mailchimp, Intuit, email marketing, SMS marketing, Intuit Assist]
 updated: 2026-12-06
+added: 2026-12-06T23:29:33+01:00
 founded: "2001; owned by Intuit since 2021"
 headquarters: "Atlanta, Georgia, USA"
 startingPrice: "Free; paid plans from about $13/month"

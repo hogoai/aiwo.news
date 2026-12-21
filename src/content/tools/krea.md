@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, api]
 tags: [Krea, AI images, AI video, real-time generation]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2022"
 headquarters: "San Francisco, USA"
 startingPrice: "Free; Basic $9/month"

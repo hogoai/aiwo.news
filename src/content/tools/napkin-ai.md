@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web]
 tags: [Napkin AI, diagrams, infographics, visual storytelling, flowcharts, presentations]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 founded: "2023"
 headquarters: "Los Altos, California, USA"
 startingPrice: "Free; Plus $12/month"

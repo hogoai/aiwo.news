@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Elicit, research, systematic review, data extraction]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2023 (spun out of Ought)"
 headquarters: "California, USA"
 startingPrice: "Free Basic; Pro from $49/user/month billed yearly"

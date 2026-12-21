@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Tongyi Tingwu, Alibaba, Qwen, transcription, meeting notes, summaries, translation]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 founded: "2023"
 headquarters: "Hangzhou, China"
 startingPrice: "Free transcription time for users; API speech recognition from 0.6 yuan per hour"

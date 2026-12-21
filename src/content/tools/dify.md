@@ -12,6 +12,7 @@ pricing: "freemium"
 platforms: ["web"]
 tags: ["Workflow builder","Knowledge retrieval","Model integration","AI Agents"]
 updated: "2026-12-09"
+added: 2026-12-09T13:52:26+01:00
 sponsored: false
 startingPrice: "Free entry or community option; paid services may apply"
 bestFor: ["Build an internal document assistant","Teams evaluating workflow builder","Users who need knowledge retrieval"]

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Gamma, presentations, slides, design]
 updated: 2026-12-04
+added: 2026-12-04T14:19:02+01:00
 founded: "2020"
 headquarters: "San Francisco, USA"
 startingPrice: "Free; Plus $9/seat/month"

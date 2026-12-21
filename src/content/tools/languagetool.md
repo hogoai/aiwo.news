@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android, api]
 tags: [LanguageTool, grammar checker, proofreading, Germany, writing, open source]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2003"
 headquarters: "Potsdam, Germany"
 startingPrice: "Free; Premium from €4.16/month (2-year plan)"

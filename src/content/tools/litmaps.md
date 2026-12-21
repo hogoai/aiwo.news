@@ -12,6 +12,7 @@ pricing: "freemium"
 platforms: ["web"]
 tags: ["Citation maps","Related literature","Research alerts","Research"]
 updated: "2026-12-09"
+added: 2026-12-09T13:52:26+01:00
 sponsored: false
 startingPrice: "Free entry or community option; paid services may apply"
 bestFor: ["Monitor a developing research topic","Teams evaluating citation maps","Users who need related literature"]

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [Gauth, Gauthmath, ByteDance, homework helper, education]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2020"
 headquarters: "Singapore"
 startingPrice: "Free; Gauth Plus about $11.99/month in the US"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [MiniMax, MiniMax Agent, AI agents, Hailuo]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2021 (MiniMax)"
 headquarters: "Shanghai, China"
 startingPrice: "Free credits; Basic $19/month"

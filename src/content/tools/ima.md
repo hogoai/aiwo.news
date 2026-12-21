@@ -12,6 +12,7 @@ pricing: free
 platforms: [web, mac, windows, ios, android]
 tags: [ima, Tencent, China, knowledge base, AI notes, Hunyuan]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2024"
 headquarters: "Shenzhen, China"
 startingPrice: "Free"

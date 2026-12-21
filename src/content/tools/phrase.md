@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, mac, windows, api]
 tags: [Phrase, Memsource, localization, translation management, machine translation, AI agents, MCP]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2010"
 headquarters: "Prague, Czechia (also Boston, USA)"
 startingPrice: "From about $27/month; 14-day free trial; enterprise plans quoted"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web]
 tags: [Bolt, StackBlitz, vibe coding, app builder, web development]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2024 (product); StackBlitz 2017"
 headquarters: "San Francisco, USA"
 startingPrice: "Free (1M tokens/month); Pro $25/month"

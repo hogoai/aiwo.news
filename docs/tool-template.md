@@ -27,6 +27,7 @@ pricing: freemium             # free | freemium | paid
 platforms: [web, ios, android, api]   # web | mac | windows | ios | android | api
 tags: [Company, Tool name]    # tags also link related news to this tool
 updated: 2026-12-04           # date the facts were last checked
+added: 2026-12-04T10:00:00+01:00  # when the tool joined the directory; homepage shows newest first
 founded: "2023"
 headquarters: "City, Country"
 startingPrice: "Free; Pro $20/month"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [mac, windows, api]
 tags: [CodeBuddy, Tencent, China, AI coding, IDE, coding agents]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2025"
 headquarters: "Shenzhen, China"
 startingPrice: "Free; Pro $10/month ($8 yearly)"

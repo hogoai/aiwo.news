@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Surfer, SEO, AI search, GEO, content marketing, Poland]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2017; part of Positive Group since October 2025"
 headquarters: "Wrocław, Poland"
 startingPrice: "From $49/month billed annually"

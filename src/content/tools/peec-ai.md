@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: ["Peec AI", "GEO", "AI search visibility", "answer engine optimization", "SEO", "Berlin"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 founded: "2025"
 headquarters: "Berlin, Germany"
 startingPrice: "From about $89/month"

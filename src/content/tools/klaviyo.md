@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Klaviyo, K:AI, email marketing, SMS marketing, e-commerce, AI agents]
 updated: 2026-12-06
+added: 2026-12-06T23:29:33+01:00
 founded: "2012"
 headquarters: "Boston, Massachusetts, USA"
 startingPrice: "Free up to 250 active profiles; paid email plans from about $20/month"

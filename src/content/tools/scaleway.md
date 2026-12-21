@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Scaleway, Iliad, GPU cloud, Generative APIs, sovereign cloud, H100, France]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 founded: "1999 (as Online.net)"
 headquarters: "Paris, France"
 startingPrice: "Generative APIs from €0.20 per 1M tokens; H100 from about €2.73/hour"

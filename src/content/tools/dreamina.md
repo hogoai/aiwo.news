@@ -13,6 +13,7 @@ platforms: [web, ios, android, api]
 logoDomain: capcut.com
 tags: [ByteDance, Dreamina, Jimeng, Seedance, video generation, image generation]
 updated: 2026-12-04
+added: 2026-12-04T14:19:02+01:00
 founded: "2024"
 headquarters: "ByteDance; Dreamina operated internationally by CapCut"
 startingPrice: "Free daily credits; paid from about $15/month"

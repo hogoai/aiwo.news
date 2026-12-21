@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, ios, android]
 tags: [Caiyun, 彩云小译, ColorfulClouds, translation, bilingual reading, browser extension]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 founded: "2014 (company)"
 headquarters: "Beijing, China"
 startingPrice: "Free; VIP ¥12/month"

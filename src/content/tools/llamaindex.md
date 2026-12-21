@@ -11,6 +11,7 @@ pricing: "freemium"
 platforms: ["api"]
 tags: ["Document indexing and retrieval","AI Agents"]
 updated: "2026-12-15"
+added: 2026-12-15T20:24:57+01:00
 sponsored: false
 tagline: "Document indexing and retrieval"
 startingPrice: "Free and commercial options; check provider terms"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [Brainly, homework help, AI tutor, students, test prep, Poland, Krakow]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2009"
 headquarters: "Kraków, Poland and New York, USA"
 startingPrice: "Free with ads; Brainly Plus from about $15/year; Brainly Tutor about $29.99/month (US App Store)"

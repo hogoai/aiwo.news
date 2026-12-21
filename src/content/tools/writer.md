@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [WRITER, Palmyra, enterprise AI, AI agents, Knowledge Graph, marketing AI, governance]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 founded: "2020"
 headquarters: "San Francisco, California, USA"
 startingPrice: "Starter from about $39/user/month; Enterprise on request"

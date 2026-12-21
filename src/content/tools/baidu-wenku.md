@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, windows, mac]
 tags: ["Baidu Wenku", "百度文库", "AI PPT", "GenFlow", "AI writing", "documents", "Baidu"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 headquarters: "Beijing, China"
 startingPrice: "Free basic use; paid membership"
 openSource: false

@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: [Siemens, Industrial Copilot, industrial AI, manufacturing, automation, Germany, Eigen Engineering Agent]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "Siemens 1847; Industrial Copilot 2023"
 headquarters: "Munich, Germany"
 startingPrice: "Pricing on request"

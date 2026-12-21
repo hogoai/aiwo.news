@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: ["Weaviate", "vector database", "hybrid search", "RAG", "open source", "Amsterdam"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 founded: "2019"
 headquarters: "Amsterdam, Netherlands"
 startingPrice: "Free (open source and cloud free tier); Flex from $45/month"

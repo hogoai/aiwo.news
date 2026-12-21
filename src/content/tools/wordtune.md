@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web]
 tags: [Wordtune, AI21 Labs, rewriting, paraphrasing, tone, summarizer, browser extension]
 updated: 2026-12-07
+added: 2026-12-07T21:46:26+01:00
 founded: "2020"
 headquarters: "Tel Aviv, Israel"
 startingPrice: "Free; Advanced $6.99/month and Unlimited $9.99/month (billed annually)"

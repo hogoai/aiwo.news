@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios]
 tags: [Pika, AI video, video effects, social media]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2023"
 headquarters: "Palo Alto, USA"
 startingPrice: "Free; Starter $8/month (yearly)"

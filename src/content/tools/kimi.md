@@ -13,6 +13,7 @@ platforms: [web, ios, android, api]
 logoDomain: moonshot.ai
 tags: [Moonshot AI, Kimi, Chinese AI, open source, coding agents]
 updated: 2026-12-04
+added: 2026-12-03T19:34:44+01:00
 founded: "2023"
 headquarters: "Beijing, China"
 startingPrice: "Free; memberships from about $19/month"

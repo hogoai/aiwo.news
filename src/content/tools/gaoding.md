@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, windows, mac]
 tags: ["Gaoding", "稿定设计", "design", "AI posters", "background removal", "e-commerce", "templates"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 headquarters: "Xiamen, China"
 startingPrice: "Free basic use; paid memberships"
 openSource: false

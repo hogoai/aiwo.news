@@ -61,6 +61,7 @@ const tools = defineCollection({
     platforms: z.array(z.enum(PLATFORMS)).min(1),
     tags: z.array(z.string()).default([]),
     updated: z.coerce.date(), // date the facts on this page were last checked
+    added: z.coerce.date().optional(), // when the tool joined the directory (homepage shows the newest first)
     logoDomain: z.string().optional(), // domain to take the logo from, if different from the website's
     logo: z.string().optional(), // official logo file, e.g. /logos/x.svg (only from the company's press kit / with permission)
     sponsored: z.boolean().default(false), // paid listing → "Sponsored" label

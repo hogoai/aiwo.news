@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android, api]
 tags: [Perplexity, search, research, Comet]
 updated: 2026-12-04
+added: 2026-12-03T19:34:44+01:00
 founded: "2022"
 headquarters: "San Francisco, USA"
 startingPrice: "Free; Pro $20/month"

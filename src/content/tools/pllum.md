@@ -12,6 +12,7 @@ pricing: free
 platforms: [web, api]
 tags: [PLLuM, Polish language model, open source, sovereign AI, public sector, HIVE AI, Wroclaw]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2023"
 headquarters: "Wrocław and Warsaw, Poland"
 startingPrice: "Free; open models on Hugging Face"

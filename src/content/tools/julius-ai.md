@@ -11,6 +11,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [Julius AI, data analysis, spreadsheets, charts, Python, data visualisation, analytics]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 founded: "2022"
 headquarters: "San Francisco, USA"
 startingPrice: "Free; Plus $20/month"

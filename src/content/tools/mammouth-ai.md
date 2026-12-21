@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: [Mammouth AI, multi-model, France, AI aggregator]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2024"
 headquarters: "Paris, France"
 startingPrice: "Starter €12/month incl. VAT"

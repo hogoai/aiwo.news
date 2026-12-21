@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: [Lindy, AI assistant, AI agents, automation, email]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2023"
 headquarters: "San Francisco, USA"
 startingPrice: "From $29.99/user/month after a 7-day trial"

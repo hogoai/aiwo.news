@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android]
 tags: [tl;dv, meeting notes, transcription, Germany, sales]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2020"
 headquarters: "Aachen, Germany"
 startingPrice: "Free plan; Pro $18 per seat/month (billed yearly)"

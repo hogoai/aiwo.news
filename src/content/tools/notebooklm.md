@@ -13,6 +13,7 @@ platforms: [web, ios, android]
 logoDomain: google.com
 tags: [Google, NotebookLM, research, education, Gemini]
 updated: 2026-12-04
+added: 2026-12-04T14:19:02+01:00
 founded: "2023"
 headquarters: "Mountain View, USA"
 startingPrice: "Free; more with Google AI plans"

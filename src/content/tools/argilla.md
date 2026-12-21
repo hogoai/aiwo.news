@@ -11,6 +11,7 @@ pricing: "free"
 platforms: ["api"]
 tags: ["Human feedback workflows","AI Training Data"]
 updated: "2026-12-15"
+added: 2026-12-15T20:24:57+01:00
 sponsored: false
 tagline: "Human feedback workflows"
 startingPrice: "Free software; infrastructure and model costs may apply"

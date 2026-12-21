@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Nscale, GPU cloud, AI infrastructure, serverless inference, Narvik, Nvidia, sovereign AI]
 updated: 2026-12-18
+added: 2026-12-18T09:19:41+01:00
 headquarters: "London, United Kingdom"
 startingPrice: "Serverless pay per token; GPU clusters on request"
 openSource: false

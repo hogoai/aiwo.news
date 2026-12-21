@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Wan, Wanxiang, Alibaba, China, AI video, open source]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2025 (first open model)"
 headquarters: "Hangzhou, China"
 startingPrice: "Open models free; Wan3.0 API from $0.05 per second"

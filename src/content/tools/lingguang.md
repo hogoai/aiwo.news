@@ -12,6 +12,7 @@ pricing: free
 platforms: [ios, android]
 tags: [LingGuang, Ant Group, flash apps, multimodal, vibe coding]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2025"
 headquarters: "Hangzhou, China"
 startingPrice: "Free"

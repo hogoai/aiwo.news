@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android]
 tags: [Grammarly, Superhuman, writing assistant, proofreading]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2009"
 headquarters: "San Francisco, USA"
 startingPrice: "Free; Pro $12/member/month billed yearly"

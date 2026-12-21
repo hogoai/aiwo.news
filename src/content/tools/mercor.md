@@ -12,6 +12,7 @@ pricing: "paid"
 platforms: ["web"]
 tags: ["AI Training Data","Expert matching","Domain-specific evaluations","Training environments"]
 updated: "2026-12-10"
+added: 2026-12-10T19:00:27+01:00
 sponsored: false
 startingPrice: "Contact provider for project pricing"
 bestFor: ["Recruit qualified specialists to construct realistic professional tasks.","AI labs and data procurement teams"]

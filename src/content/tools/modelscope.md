@@ -12,6 +12,7 @@ pricing: free
 platforms: [web, api]
 tags: ["ModelScope", "魔搭", "open-source models", "Alibaba", "Qwen", "model hub", "MCP"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 founded: "2022"
 headquarters: "Hangzhou, China"
 startingPrice: "Free (with free compute quotas)"

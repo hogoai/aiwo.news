@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Cognigy, NiCE, Germany, customer service, AI agents, voice AI]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2016"
 headquarters: "Düsseldorf, Germany (part of NiCE)"
 startingPrice: "Custom enterprise pricing"

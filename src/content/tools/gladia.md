@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: ["Gladia", "speech-to-text", "transcription API", "OVHcloud", "voice agents", "Paris", "sovereign AI"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 founded: "2022"
 headquarters: "Paris, France"
 startingPrice: "Free credit; async from about $0.18 per audio hour"

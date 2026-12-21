@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Apify, web scraping, data extraction, MCP, AI agents, Actors, Crawlee]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 founded: "2015"
 headquarters: "Prague, Czechia"
 startingPrice: "Free with $5 of monthly usage; Starter $19/month plus usage"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: ["AssemblyAI", "speech-to-text", "transcription API", "Universal", "voice agents", "text-to-speech"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 founded: "2017"
 headquarters: "San Francisco, United States"
 startingPrice: "Free credit; from $0.15 per audio hour"

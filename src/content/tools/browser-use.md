@@ -12,6 +12,7 @@ pricing: "freemium"
 platforms: ["web","api"]
 tags: ["Browser interaction","Task execution","Managed browser infrastructure","AI Agents"]
 updated: "2026-12-09"
+added: 2026-12-09T13:52:26+01:00
 sponsored: false
 startingPrice: "Free entry or community option; paid services may apply"
 bestFor: ["Test a permitted web workflow","Teams evaluating browser interaction","Users who need task execution"]

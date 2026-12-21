@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web]
 tags: [Nabla, healthcare AI, medical scribe, France, clinical documentation]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 founded: "2018"
 headquarters: "Paris, France"
 startingPrice: "Free trial; paid plans on request"

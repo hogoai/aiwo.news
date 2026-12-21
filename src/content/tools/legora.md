@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: [Legora, legal AI, Sweden, AI agents]
 updated: 2026-12-04
+added: 2026-12-04T14:19:02+01:00
 founded: "2023 (as Leya)"
 headquarters: "Stockholm, Sweden"
 startingPrice: "Enterprise pricing on request"

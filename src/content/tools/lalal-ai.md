@@ -11,6 +11,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android, api]
 tags: [LALAL.AI, stem separation, vocal remover, audio, Switzerland]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2020"
 headquarters: "Risch-Rotkreuz, Switzerland"
 startingPrice: "Free trial; Lite $7.50/month (yearly)"

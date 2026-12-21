@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [Mistral AI, Le Chat, France, Mistral Vibe, AI agents]
 updated: 2026-12-04
+added: 2026-12-03T18:11:54+01:00
 founded: "2024 (Le Chat); Mistral AI founded 2023"
 headquarters: "Paris, France"
 startingPrice: "Free; Pro $14.99/month"

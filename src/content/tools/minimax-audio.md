@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [MiniMax, text-to-speech, voice cloning, Speech 2.8, voice design, dubbing, TTS API]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 founded: "2021"
 headquarters: "Shanghai, China"
 startingPrice: "API from $60 per million characters (Turbo); $100 (HD)"

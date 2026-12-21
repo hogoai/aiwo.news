@@ -12,6 +12,7 @@ pricing: "paid"
 platforms: ["web"]
 tags: ["Literature discovery","Document analysis","Research workflows","Research"]
 updated: "2026-12-09"
+added: 2026-12-09T13:52:26+01:00
 sponsored: false
 startingPrice: "Commercial access; consult provider"
 bestFor: ["Explore technical literature for an R&D question","Teams evaluating literature discovery","Users who need document analysis"]

@@ -12,6 +12,7 @@ pricing: "free"
 platforms: ["mac","windows"]
 tags: ["Repository context","Code edits","Git integration","AI Coding"]
 updated: "2026-12-09"
+added: 2026-12-09T13:52:26+01:00
 sponsored: false
 startingPrice: "Free access; infrastructure or model costs may apply"
 bestFor: ["Implement a small change in an existing repository","Teams evaluating repository context","Users who need code edits"]

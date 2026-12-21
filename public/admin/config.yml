@@ -153,6 +153,7 @@ collections:
       - { name: platforms, label: Platforms, widget: select, multiple: true, min: 1, options: [{ label: "web", value: web }, { label: "mac", value: mac }, { label: "windows", value: windows }, { label: "ios", value: ios }, { label: "android", value: android }, { label: "api", value: api }] }
       - { name: tags, label: Tags, widget: list, required: false }
       - { name: updated, label: Facts last checked, widget: datetime, time_format: false, format: YYYY-MM-DD }
+      - { name: added, label: "Added to directory (homepage shows newest first)", widget: datetime, required: false }
       - { name: founded, label: Founded, widget: string, required: false }
       - { name: headquarters, label: Headquarters, widget: string, required: false }
       - { name: startingPrice, label: Starting price, widget: string, required: false }

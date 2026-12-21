@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Lara Translate, Translated, AI translation, document translation, voice interpreter, Italy]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 headquarters: "Rome, Italy"
 startingPrice: "Free plan; Pro and Team plans based on a monthly character pool"
 openSource: false

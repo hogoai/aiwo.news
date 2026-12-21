@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Attio, CRM, sales, Ask Attio, AI agents, go-to-market, startups]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 headquarters: "London, United Kingdom"
 startingPrice: "Free for up to 3 seats; Plus about $35 and Pro about $79 per user/month (annual)"
 openSource: false

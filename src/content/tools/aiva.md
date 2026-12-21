@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows]
 tags: [AIVA, AI music, soundtrack, composer, Luxembourg]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2016"
 headquarters: "Luxembourg"
 startingPrice: "Free; Standard €11/month (yearly)"

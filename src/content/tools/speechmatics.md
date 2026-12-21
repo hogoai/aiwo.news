@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Speechmatics, speech-to-text, voice AI, United Kingdom, transcription]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2006"
 headquarters: "Cambridge, United Kingdom"
 startingPrice: "Free starter credit; pay-as-you-go from about $0.13 per audio hour"

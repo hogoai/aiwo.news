@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web]
 tags: [Kittl, Germany, Berlin, graphic design, AI images, print on demand]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2020"
 headquarters: "Berlin, Germany"
 startingPrice: "Free; Pro $12/month (yearly)"

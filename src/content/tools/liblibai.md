@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web]
 tags: [LiblibAI, image generation, LoRA, ComfyUI, Chinese AI, creators]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2023"
 headquarters: "Beijing, China"
 startingPrice: "Free daily credits; paid memberships"

@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, windows, mac, ios, android]
 tags: [Kuku AI, GenFlow, Baidu Wenku, Baidu Netdisk, Kooko, office agent, Baidu]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2025"
 headquarters: "Beijing, China"
 startingPrice: "Free to start; membership via Baidu Wenku"

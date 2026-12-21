@@ -12,6 +12,7 @@ pricing: "freemium"
 platforms: ["web","api"]
 tags: ["Execution tracing","Evaluation datasets","Deployment tooling","AI Agents"]
 updated: "2026-12-09"
+added: 2026-12-09T13:52:26+01:00
 sponsored: false
 startingPrice: "Free entry or community option; paid services may apply"
 bestFor: ["Diagnose failures in a production assistant","Teams evaluating execution tracing","Users who need evaluation datasets"]

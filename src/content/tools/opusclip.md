@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [OpusClip, short-form video, video repurposing, captions]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2022"
 headquarters: "San Francisco, USA"
 startingPrice: "Free; Starter $15/month"

@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Qwen DianJin, 通义点金, Tongyi Dianjin, Alibaba Cloud, Qwen, finance AI]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 headquarters: "Hangzhou, China"
 startingPrice: "Standard and Premium editions billed through Alibaba Cloud"
 openSource: false

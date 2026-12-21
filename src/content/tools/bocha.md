@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: [Bocha, search API, AI search, RAG, AI agents, MCP, China]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 startingPrice: "1,000 free API calls; packs from about 3.6 yuan per 1,000 calls"
 openSource: false
 sponsored: false

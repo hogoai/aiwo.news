@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [Lumo, Proton, privacy, Switzerland, encryption, open source]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2025"
 headquarters: "Geneva, Switzerland"
 startingPrice: "Free; Lumo Plus €12.99/month (€9.99/month yearly)"

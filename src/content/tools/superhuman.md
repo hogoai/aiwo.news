@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, mac, windows, ios, android]
 tags: [Superhuman, email, Superhuman Go, Grammarly, Coda, AI assistant, productivity]
 updated: 2026-12-07
+added: 2026-12-07T13:43:15+01:00
 headquarters: "San Francisco, California, USA"
 startingPrice: "Suite free; Pro $12/month; Mail from $25 per member/month (annual)"
 openSource: false

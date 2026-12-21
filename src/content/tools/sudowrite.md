@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, ios, android]
 tags: [Sudowrite, fiction writing, novel, Muse, Story Bible, creative writing, authors]
 updated: 2026-12-07
+added: 2026-12-07T21:46:26+01:00
 founded: "2020"
 headquarters: "United States"
 startingPrice: "Hobby & Student $10/month billed annually ($19 monthly); 3-day free trial"

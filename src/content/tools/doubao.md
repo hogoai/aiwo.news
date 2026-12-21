@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, windows, mac, ios, android]
 tags: [ByteDance, Doubao, Chinese AI, Seed]
 updated: 2026-12-04
+added: 2026-12-03T19:34:44+01:00
 founded: "2023"
 headquarters: "Beijing, China"
 startingPrice: "Free; paid tiers from ¥68/month"

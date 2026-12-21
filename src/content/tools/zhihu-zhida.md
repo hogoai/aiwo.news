@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [Zhihu Zhida, Zhihu, AI search, academic search, research assistant, DeepSeek, China]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 headquarters: "Beijing, China"
 startingPrice: "Free; Zhihu membership needed to read some full papers"
 openSource: false

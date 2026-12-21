@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [xAI, Grok, AI assistant, X]
 updated: 2026-12-04
+added: 2026-12-04T14:19:02+01:00
 founded: "2023"
 headquarters: "San Francisco Bay Area, USA"
 startingPrice: "Free; X Subscription Plus from $8/month"

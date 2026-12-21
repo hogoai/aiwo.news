@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web]
 tags: [Fyxer, United Kingdom, email, meeting notes, AI assistant]
 updated: 2026-12-05
+added: 2026-12-05T00:46:51+01:00
 founded: "2024 (product launch)"
 headquarters: "London, United Kingdom"
 startingPrice: "Free; Pro $37/month (yearly)"

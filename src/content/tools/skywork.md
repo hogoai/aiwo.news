@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, windows, mac, ios, android]
 tags: [Skywork, Kunlun Tech, AI agents, slides, deep research]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2025 (Super Agents); Kunlun Tech 2008"
 headquarters: "Singapore (operator); Kunlun Tech, Beijing, China"
 startingPrice: "Free credits; paid credit plans"

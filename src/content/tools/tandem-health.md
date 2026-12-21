@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: [Tandem Health, healthcare AI, medical scribe, Sweden, NHS, EU MDR]
 updated: 2026-12-06
+added: 2026-12-06T23:03:13+01:00
 headquarters: "Stockholm, Sweden"
 startingPrice: "Pricing on request"
 openSource: false

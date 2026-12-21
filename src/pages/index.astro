@@ -20,9 +20,19 @@ const shown = new Set(topStories.map((article) => article.id));
 const technology = articles.filter((article) => article.data.kind === 'technology').slice(0, 3);
 const reviews = articles.filter((article) => article.data.kind === 'review').slice(0, 3);
 const weekly = articles.find((article) => article.data.kind === 'weekly');
-// Featured tools (incl. our own products, marked as such) first, then the rest alphabetically
+// Discover AI Tools: the most recently added tools, newest first, so the section changes with every batch.
+// Within one batch (same `added` time) regions alternate, so Europe, the US and China all appear.
 const allTools = await getTools();
-const tools = [...allTools].sort((a, b) => Number(b.data.featured) - Number(a.data.featured)).slice(0, 6);
+type ToolEntry = (typeof allTools)[number];
+const addedAt = (t: ToolEntry) => (t.data.added ?? t.data.updated).getTime();
+const newestFirst = [...allTools].sort((a, b) => addedAt(b) - addedAt(a) || a.data.name.localeCompare(b.data.name));
+const tools: ToolEntry[] = [];
+while (tools.length < 6 && tools.length < newestFirst.length) {
+  const remaining = newestFirst.filter((t) => !tools.includes(t));
+  const batchTime = addedAt(remaining[0]);
+  const lastRegion = tools.at(-1)?.data.region;
+  tools.push(remaining.find((t) => addedAt(t) === batchTime && t.data.region !== lastRegion) ?? remaining[0]);
+}
 // Tool finder in the hero: every category with its tool count
 // Short names so the chips fit in the hero panel (full names stay on the category pages)
 const SHORT: Record<string, string> = { chat: 'Chat', search: 'Search', agents: 'Agents', productivity: 'Office', writing: 'Writing', image: 'Image', video: 'Video', audio: 'Audio', coding: 'Coding', 'data-training': 'Data & training', infrastructure: 'Infrastructure', education: 'Learning', marketing: 'Marketing', industries: 'Industry' };
@@ -108,7 +118,7 @@ const latest = news.filter((article) => !topStories.some((top) => top.id === art
   <section class="home-section" aria-labelledby="tools-title">
     <div class="section-head">
       <div>
-        <p class="section-kicker">Find the right tool for the work</p>
+        <p class="section-kicker">Newly added to the directory</p>
         <h2 id="tools-title">Discover AI Tools</h2>
       </div>
       <a href="/tools/">Explore the directory <span aria-hidden="true">→</span></a>

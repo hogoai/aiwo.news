@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Parloa, Germany, voice AI, customer service, AI agents]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2018"
 headquarters: "Berlin, Germany and New York, USA"
 startingPrice: "Custom enterprise pricing"

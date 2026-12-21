@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web]
 tags: [Udio, AI music, Universal Music Group, Warner Music Group]
 updated: 2026-12-05
+added: 2026-12-05T23:40:11+01:00
 founded: "2023"
 headquarters: "New York, USA"
 startingPrice: "Free; Standard $10/month"

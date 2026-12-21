@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, windows, mac, ios, android, api]
 tags: [DeepL, translation, Germany, writing]
 updated: 2026-12-04
+added: 2026-12-03T19:34:44+01:00
 founded: "2017"
 headquarters: "Cologne, Germany"
 startingPrice: "Free; Individual from about $8.74/month (yearly)"

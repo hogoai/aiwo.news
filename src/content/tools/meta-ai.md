@@ -12,6 +12,7 @@ pricing: free
 platforms: [web, ios, android]
 tags: [Meta, Meta AI, Muse Spark, WhatsApp, Instagram]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2023"
 headquarters: "Menlo Park, California, USA"
 startingPrice: "Free"

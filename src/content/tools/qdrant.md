@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: ["Qdrant", "vector database", "RAG", "semantic search", "open source", "Rust", "Berlin"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 founded: "2021"
 headquarters: "Berlin, Germany"
 startingPrice: "Free (open source and 1 GB cloud cluster)"

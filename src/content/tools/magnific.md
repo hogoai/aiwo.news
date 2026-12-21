@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [Magnific, Freepik, image generation, upscaler, stock images, Spain]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2010"
 headquarters: "Málaga, Spain"
 startingPrice: "Free; Premium $14.50/month (yearly)"

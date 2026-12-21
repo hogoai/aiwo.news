@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web]
 tags: [Squirrel Ai, adaptive learning, AI tutor, learning tablet, knowledge graph, K-12, China]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2014"
 headquarters: "Shanghai, China"
 startingPrice: "Learning tablets and study-centre programmes priced in yuan"

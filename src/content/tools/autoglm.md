@@ -12,6 +12,7 @@ pricing: free
 platforms: [web, ios, android]
 tags: [AutoGLM, Z.ai, Zhipu AI, phone agent, GUI agent, open source]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2024"
 headquarters: "Beijing, China"
 startingPrice: "Free"

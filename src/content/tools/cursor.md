@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [mac, windows]
 tags: [Cursor, coding agents, IDE, vibe coding]
 updated: 2026-12-04
+added: 2026-12-03T19:34:44+01:00
 founded: "2022 (Anysphere)"
 headquarters: "San Francisco, USA"
 startingPrice: "Free Hobby plan; Pro $20/month"

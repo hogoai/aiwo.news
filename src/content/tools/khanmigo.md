@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android]
 tags: [Khanmigo, Khan Academy, education, AI tutor, teachers]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2023"
 headquarters: "Mountain View, California, USA"
 startingPrice: "Free for teachers; learners $4/month or $44/year"

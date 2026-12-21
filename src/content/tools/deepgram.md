@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: ["Deepgram", "speech-to-text", "Nova-3", "Flux", "text-to-speech", "voice agents"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 founded: "2015"
 headquarters: "San Francisco, United States"
 startingPrice: "$200 free credit; from about $0.0043 per minute"

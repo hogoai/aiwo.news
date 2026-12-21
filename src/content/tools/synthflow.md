@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: [Synthflow, voice AI, AI phone agents, contact centre, Germany, Berlin]
 updated: 2026-12-06
+added: 2026-12-06T16:22:37+01:00
 founded: "2023"
 headquarters: "Berlin, Germany"
 startingPrice: "Enterprise contracts (reported from about $30,000/year)"

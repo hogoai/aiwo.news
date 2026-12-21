@@ -13,6 +13,7 @@ platforms: [web, mac, windows]
 logoDomain: github.com
 tags: [GitHub, Microsoft, coding agents, IDE]
 updated: 2026-12-19
+added: 2026-12-04T14:19:02+01:00
 founded: "2021 (GitHub founded 2008)"
 headquarters: "San Francisco, USA"
 startingPrice: "Free; Pro $10/month"

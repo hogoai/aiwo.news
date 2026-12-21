@@ -12,6 +12,7 @@ pricing: free
 platforms: [web, ios, android, api]
 tags: [Baidu, AI search, ERNIE, Wenxin, China search, AI agents]
 updated: 2026-12-07
+added: 2026-12-07T21:36:57+01:00
 founded: "2000"
 headquarters: "Beijing, China"
 startingPrice: "Free"

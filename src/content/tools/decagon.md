@@ -12,6 +12,7 @@ pricing: paid
 platforms: [web, api]
 tags: ["Decagon", "customer support AI", "AI agents", "voice", "concierge", "contact centre"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 founded: "2023"
 headquarters: "San Francisco, United States"
 startingPrice: "Custom"

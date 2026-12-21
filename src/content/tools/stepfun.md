@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, ios, android, api]
 tags: [StepFun, Yuewen, Step 3.5, Chinese AI, open source, multimodal]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2023"
 headquarters: "Shanghai, China"
 startingPrice: "Yuewen app free; API usage-based"

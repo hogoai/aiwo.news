@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, api]
 tags: ["Apollo.io", "sales intelligence", "B2B data", "prospecting", "email outreach", "AI SDR"]
 updated: 2026-12-20
+added: 2026-12-20T11:06:23+01:00
 founded: "2015"
 headquarters: "San Francisco, United States"
 startingPrice: "Free; paid from $49 per user/month billed annually"

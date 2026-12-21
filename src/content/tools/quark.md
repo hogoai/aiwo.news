@@ -12,6 +12,7 @@ pricing: freemium
 platforms: [web, windows, mac, ios, android]
 tags: [Quark, Alibaba, Qwen, AI search, AI browser, AI glasses]
 updated: 2026-12-04
+added: 2026-12-04T22:38:25+01:00
 founded: "2016"
 headquarters: "Hangzhou, China"
 startingPrice: "Free; optional paid memberships"
