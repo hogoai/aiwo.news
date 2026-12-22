@@ -87,7 +87,7 @@ faq:
     a: "Consensus is an AI search engine for what the literature says; Elicit focuses on extracting structured data from papers into tables for systematic reviews."
   - q: "Can I rely on Consensus for medical decisions?"
     a: "No. It helps you find and read research, but medical decisions should be made with a qualified professional."
-alternatives: [elicit, notebooklm, perplexity, metaso]
+alternatives: [elicit, ponder, notebooklm, perplexity, metaso]
 sources:
   - https://academy.techpresso.co/reviews/is-consensus-worth-it
   - https://consensus.app/.well-known/pricing.md

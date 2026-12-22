@@ -89,7 +89,7 @@ faq:
     a: "SciSpace says it covers more than 280 million papers."
   - q: "What is the SciSpace Agent?"
     a: "It is a research agent that runs long tasks such as screening papers or writing reports. It is the main feature that uses credits."
-alternatives: [elicit, consensus, scite, notebooklm]
+alternatives: [elicit, consensus, ponder, scite, notebooklm]
 sources:
   - https://aipricecompare.org/apps/scispace.html
   - https://www.aixploria.com/?p=11167

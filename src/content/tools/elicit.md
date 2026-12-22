@@ -88,7 +88,7 @@ faq:
     a: "Elicit was developed by the nonprofit research lab Ought and became an independent company in 2023."
   - q: "How is Elicit different from Consensus?"
     a: "Consensus answers questions from research; Elicit is designed for structured screening and data extraction across many papers."
-alternatives: [consensus, notebooklm, perplexity, ima]
+alternatives: [consensus, ponder, notebooklm, perplexity, ima]
 sources:
   - https://www.costbench.com/software/ai-research-tools/elicit/
   - https://www.activepieces.com/blog/elicit-pricing-2026-plans-costs-and-usage-limits
