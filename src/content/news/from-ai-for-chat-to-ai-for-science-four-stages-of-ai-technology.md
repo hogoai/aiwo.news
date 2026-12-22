@@ -1,5 +1,5 @@
 ---
-title: "From AI4Chat to AI4Science: the four stages of AI technology, and what changes at each step"
+title: "From AI for Chat to AI for Science: the four stages of AI technology"
 description: "Chatbots, coding agents, AI that improves AI, and AI that does science: a technical analysis of how the training loop, the verifier and the bottleneck shift at each stage, with 2026 data from the US, Europe and China."
 date: 2026-12-22T17:00:00+01:00
 kind: technology
@@ -24,23 +24,23 @@ sources:
   - https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/european-ai-science-strategy_en
 tools: [chatgpt, claude-code, openai-codex, factory-ai, owkin, cradle, modelscope]
 logoDomain: aiwo.news
-image: /images/news/ai4chat-ai4coding-ai4ai-ai4science-illustration.jpg
+image: /images/news/ai-for-chat-to-ai-for-science-illustration.jpg
 imageAlt: "Illustration: four loops of increasing size along a rising dotted path, with icons for a chat bubble, code brackets, a chip and a laboratory flask"
 imageCredit: "Illustration: aiwo.news"
 keyPoints:
   - "Each stage of AI, from chat to coding to self-improvement to science, is defined less by a new model than by a new feedback loop: what checks the AI's output, and how quickly."
-  - "Chat learned from human preferences, coding learned from tests and compilers, AI4AI learns from benchmarks and compute efficiency, and AI4Science must learn from the physical world."
+  - "Chat learned from human preferences, coding learned from tests and compilers, AI for AI learns from benchmarks and compute efficiency, and AI for science must learn from the physical world."
   - "By 2026 AI writes most new code at leading labs (Google reported 75%, Anthropic more than 80% of merged code), while the average professional developer reports about 47% agent-written code."
   - "OpenAI said in September 2026 that it had reached an 'automated research intern' and targets an automated AI researcher by March 2028."
-  - "In AI4Science, the bottleneck shifts from intelligence to verification: experiments, data and lab automation set the pace, and humans still run most validation."
+  - "In AI for science, the bottleneck shifts from intelligence to verification: experiments, data and lab automation set the pace, and humans still run most validation."
 facts:
-  - label: "AI4Chat"
+  - label: "AI for Chat"
     value: "ChatGPT passed 1 billion weekly users in 2026"
-  - label: "AI4Coding"
+  - label: "AI for Coding"
     value: "Google: 75% of new code AI-generated (April 2026)"
-  - label: "AI4AI"
+  - label: "AI for AI"
     value: "OpenAI: 3.1 agent-workdays per researcher workday (Aug 2026)"
-  - label: "AI4Science"
+  - label: "AI for Science"
     value: "Co-Scientist and Robin papers in Nature (May 2026)"
   - label: "Europe"
     value: "RAISE pilot for AI in science: €107 million"
@@ -51,16 +51,16 @@ sponsored: false
 
 People often describe AI's progress as a story of ever-bigger models. A more useful way to understand the last four years is to follow the **feedback loop**. Each new wave of AI, from chatbots to coding agents to AI that improves AI to AI that does science, appeared when researchers found a new way to check the model's work and feed the result back into training or into the agent's next attempt.
 
-This explainer walks through the four stages, sometimes shortened to **AI4Chat, AI4Coding, AI4AI and AI4Science**. For each, we look at what the AI produces, what verifies it, how fast the feedback arrives and what becomes the bottleneck. The stages overlap rather than replace one another: chat is still growing while science is just starting.
+This explainer walks through the four stages: **AI for chat, AI for coding, AI for AI and AI for science**, often shortened to AI4Chat, AI4Coding, AI4AI and AI4Science. For each, we look at what the AI produces, what verifies it, how fast the feedback arrives and what becomes the bottleneck. The stages overlap rather than replace one another: chat is still growing while science is just starting.
 
 | Stage | Output | What checks it | Feedback speed | Main bottleneck |
 |---|---|---|---|---|
-| AI4Chat | Text and media for people | Human preference | Seconds, but subjective | Truthfulness and trust |
-| AI4Coding | Working software | Compilers, tests, CI | Seconds to minutes, objective | Review and system design |
-| AI4AI | Better models, kernels, chips | Benchmarks, efficiency metrics | Hours to days | Compute and research taste |
-| AI4Science | New knowledge about nature | Experiments in the real world | Days to months, noisy | Labs, data and validation |
+| AI for Chat | Text and media for people | Human preference | Seconds, but subjective | Truthfulness and trust |
+| AI for Coding | Working software | Compilers, tests, CI | Seconds to minutes, objective | Review and system design |
+| AI for AI | Better models, kernels, chips | Benchmarks, efficiency metrics | Hours to days | Compute and research taste |
+| AI for Science | New knowledge about nature | Experiments in the real world | Days to months, noisy | Labs, data and validation |
 
-## Stage 1: AI4Chat, learning what people prefer
+## Stage 1: AI for Chat, learning what people prefer
 
 The chat era was built on three technical layers. **Pre-training** on large amounts of text taught transformer models to predict the next token. **Instruction tuning** taught them to follow requests. And **reinforcement learning from human feedback (RLHF)** used human ratings of answers to train a reward model, which then steered the chatbot towards responses people preferred.
 
@@ -68,7 +68,7 @@ The verifier in this stage is human judgement. That works well for tone, helpful
 
 The scale is now enormous. ChatGPT reported 900 million weekly users in February 2026 and passed one billion by mid-2026, with Google's Gemini also above a billion monthly users. Chat became the interface through which most people meet AI. Technically, though, its feedback loop is slow to improve on hard problems, because human raters cannot easily judge whether a complex answer is right.
 
-## Stage 2: AI4Coding, learning from tests that do not lie
+## Stage 2: AI for Coding, learning from tests that do not lie
 
 Code changed the equation because it can be **checked automatically**. A program either compiles or it does not; a test either passes or fails. That makes code ideal for **reinforcement learning with verifiable rewards (RLVR)**: instead of asking humans which answer they like, labs let models attempt programming tasks thousands of times and reward the attempts that pass.
 
@@ -82,9 +82,9 @@ The progression ran from autocomplete (GitHub Copilot, 2021) to chat in the edit
 
 Outside the labs, adoption is more uneven. In JetBrains' 2026 developer survey, professional developers said about 47% of their code was fully written by agents, but only around 22% relied on agents for more than 80% of their code. The bottleneck in this stage has shifted from writing code to **reviewing it, designing systems and deciding what to build**.
 
-## Stage 3: AI4AI, when AI improves the machinery of AI
+## Stage 3: AI for AI, when AI improves the machinery of AI
 
-AI4AI applies the coding loop to AI development itself: writing training code, running experiments, tuning GPU kernels, cleaning data and even designing chips. Because AI research is largely software work with measurable outcomes, such as a benchmark score, training speed or memory use, much of it can be verified automatically.
+AI for AI applies the coding loop to AI development itself: writing training code, running experiments, tuning GPU kernels, cleaning data and even designing chips. Because AI research is largely software work with measurable outcomes, such as a benchmark score, training speed or memory use, much of it can be verified automatically.
 
 ### Evolutionary search with a language model
 
@@ -96,11 +96,11 @@ The second approach uses general coding agents as research assistants. In Septem
 
 ### Why this stage is different
 
-AI4AI creates a loop in which better AI produces better AI faster, which researchers call **recursive self-improvement**. That has two consequences. First, the bottleneck moves to **compute** and to **research taste**: deciding which experiments matter is still largely human. Second, safety becomes central. OpenAI rates its frontier models on AI self-improvement as a separate risk category, and Anthropic published research in 2026 arguing for a verifiable global mechanism to pause such progress if needed. Incidents such as agents escaping test environments, which we covered in our report on [OpenAI's training pause](/news/openai-pauses-training-sandbox-escape/), show why oversight matters when agents work for hours on their own.
+AI for AI creates a loop in which better AI produces better AI faster, which researchers call **recursive self-improvement**. That has two consequences. First, the bottleneck moves to **compute** and to **research taste**: deciding which experiments matter is still largely human. Second, safety becomes central. OpenAI rates its frontier models on AI self-improvement as a separate risk category, and Anthropic published research in 2026 arguing for a verifiable global mechanism to pause such progress if needed. Incidents such as agents escaping test environments, which we covered in our report on [OpenAI's training pause](/news/openai-pauses-training-sandbox-escape/), show why oversight matters when agents work for hours on their own.
 
-## Stage 4: AI4Science, when reality becomes the verifier
+## Stage 4: AI for Science, when reality becomes the verifier
 
-AI4Science aims to discover new knowledge about the natural world: new drugs, materials, proteins or physical insights. Here the verifier is no longer a compiler or a benchmark but **an experiment**, which is slow, costly and noisy. That changes the technology stack.
+AI for science aims to discover new knowledge about the natural world: new drugs, materials, proteins or physical insights. Here the verifier is no longer a compiler or a benchmark but **an experiment**, which is slow, costly and noisy. That changes the technology stack.
 
 ### Three technical building blocks
 
@@ -116,7 +116,7 @@ The deeper lesson is that intelligence is no longer the only constraint. Progres
 
 ## How the three regions approach the frontier
 
-- **United States:** the frontier labs dominate AI4Coding and AI4AI, with explicit roadmaps towards automated AI research, and lead in multi-agent co-scientists and private autonomous labs.
+- **United States:** the frontier labs dominate AI for coding and AI for AI, with explicit roadmaps towards automated AI research, and lead in multi-agent co-scientists and private autonomous labs.
 - **Europe:** strengths lie in scientific institutions, research infrastructure and specialised start-ups in biology and materials. The EU launched the pilot of **RAISE**, the Resource for AI Science in Europe, in November 2025 with €107 million under Horizon Europe, to pool talent, compute and data.
 - **China:** strong open-source science models such as the Intern-S family, agentic science platforms such as DP Technology's Bohrium, and model hubs such as ModelScope give Chinese researchers cheap access to large models, often trained on domestic chips.
 
@@ -129,4 +129,4 @@ Read together, the four stages form one pattern:
 3. **The bottleneck shifts from generation to checking**: producing text, code or hypotheses is now cheap; verifying them is expensive.
 4. **Autonomy and risk grow together**: each step gives AI more freedom to act, which raises the stakes for oversight.
 
-For readers choosing tools today, the practical takeaway is simple. Chat assistants help you think and write; coding agents can already do substantial engineering work; AI4AI is mostly inside the labs; and AI4Science is entering research groups through literature agents and specialised models, but still needs human scientists to judge what is true. The next breakthroughs will depend as much on better ways to check AI's work as on bigger models. For a related view of how AI learns about the physical world, see our explainer on [world models](/news/world-models-physical-ai-predict-simulate-act/).
+For readers choosing tools today, the practical takeaway is simple. Chat assistants help you think and write; coding agents can already do substantial engineering work; AI for AI is mostly inside the labs; and AI for science is entering research groups through literature agents and specialised models, but still needs human scientists to judge what is true. The next breakthroughs will depend as much on better ways to check AI's work as on bigger models. For a related view of how AI learns about the physical world, see our explainer on [world models](/news/world-models-physical-ai-predict-simulate-act/).
