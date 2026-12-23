@@ -1,21 +1,21 @@
 ---
 name: "Ideogram"
 tagline: "AI image generator known for accurate text in images"
-description: "AI image generator from Toronto, known for legible text in images: posters, logos, ads and social graphics, with a free plan and API."
+description: "AI image generator from Toronto, known for legible text in images: posters, logos, ads and social graphics, with pay-as-you-go credits from $10, plans and an API."
 website: https://ideogram.ai
 company: "Ideogram"
 country: Canada
 region: global
 category: image
 subcategory: image-generators
-pricing: freemium
+pricing: paid
 platforms: [web, ios, api]
 tags: [Ideogram, image generation, typography, design, posters]
-updated: 2026-12-04
+updated: 2026-12-23
 added: 2026-12-04T22:38:25+01:00
 founded: "2022"
 headquarters: "Toronto, Canada"
-startingPrice: "Free plan; Plus $15/month (yearly)"
+startingPrice: "Credits from $10 (no subscription); Plus $16/month (yearly)"
 openSource: true
 sponsored: false
 bestFor:
@@ -46,29 +46,36 @@ useCases:
   - title: "Merchandise"
     description: "Design T-shirt and sticker graphics with slogans."
 plans:
-  - name: "Free"
+  - name: "Free account"
     price: "$0"
-    notes: ["Slow queue with weekly credits", "Images are public"]
+    notes: ["Browse only for new accounts: zero free generation credits", "Weekly credits only for accounts created before 26 November 2026 and creator badge holders"]
+  - name: "Pay as you go"
+    price: "From $10"
+    notes: ["Credits at 1 cent each, $10 to $1,000 per purchase", "No subscription; credits last 365 days", "Images made without a plan are public"]
   - name: "Plus"
-    price: "$15/month (yearly) or about $20 monthly"
-    notes: ["Monthly priority credits", "Private generation", "Editing features"]
+    price: "$16/month (yearly) or $20 monthly"
+    notes: ["$24 of credits a month", "Private generation", "Editing features"]
   - name: "Pro"
-    price: "$42/month (yearly) or about $60 monthly"
-    notes: ["Larger credit allowance", "More concurrent generations"]
+    price: "$48/month (yearly) or $60 monthly"
+    notes: ["$75 of credits a month"]
+  - name: "Max"
+    price: "$99/month (yearly) or $125 monthly"
+    notes: ["$160 of credits a month"]
   - name: "Team"
-    price: "Per user, minimum 2 users"
-    notes: ["Shared workspace", "Team billing"]
+    price: "$24/user/month (yearly) or $30 monthly"
+    notes: ["$36 of credits per member a month", "Credits are not pooled"]
   - name: "Enterprise and API"
     price: "Custom / pay per image"
     notes: ["Volume agreements", "API from about $0.008 per image"]
-pricingNote: "Prices in US dollars before tax. Ideogram raised monthly credit allowances in October 2026, so older guides quote lower numbers. Unused priority credits expire each cycle. There are no free trials of paid plans. Checked December 2026."
+pricingNote: "Prices in US dollars before tax. A free account lets you browse, but new accounts without a creator badge start with zero free generation credits; you can buy credits from $10 without subscribing or choose a plan. Only accounts created before 26 November 2026 (30 credits a week) and creator badge holders get weekly credits. Subscription credits expire each billing cycle; there are no free trials of paid plans. Checked 23 December 2026."
 pros:
   - "Best-in-class text rendering in images"
-  - "Useful free plan"
+  - "Pay-as-you-go credits from $10, no subscription needed"
   - "Cheap API and open-weight 4.0 model"
   - "Fast pace of model updates"
 cons:
-  - "Free-plan images are public"
+  - "No free generation credits for new accounts"
+  - "Images made without a plan are public"
   - "Unused credits expire every month"
   - "Photorealism is good but not its main strength"
 gettingStarted:
@@ -76,7 +83,7 @@ gettingStarted:
   - "Type a prompt and put the exact words you want in quotation marks."
   - "Choose aspect ratio and style, then generate."
   - "Use Edit or reference images to refine the best result."
-  - "Upgrade if you need private images or faster generation."
+  - "Buy a credit pack or choose a plan before your first generation."
 audiences:
   - name: "Designers and marketers"
     description: "People who produce graphics with text every week."
@@ -86,7 +93,7 @@ audiences:
     description: "Teams generating images at scale via API."
 faq:
   - q: "Is Ideogram free?"
-    a: "Yes, the free plan uses a slow queue with weekly credits, and images are public. Plus costs $15 per month on yearly billing."
+    a: "Only partly. A free account lets you browse, but new accounts without a creator badge get zero free generation credits. You can buy credits from $10 without subscribing, or choose a plan such as Plus at $16 a month on yearly billing. Accounts created before 26 November 2026 and creator badge holders still get weekly credits."
   - q: "Why is Ideogram good at text?"
     a: "Its models are trained to render typography accurately, which makes it popular for posters, logos and ads."
   - q: "What is the latest Ideogram model?"
@@ -96,6 +103,7 @@ faq:
 alternatives: [midjourney, flux, adobe-firefly, dreamina, liblibai]
 sources:
   - https://ideogram.ai/pricing
+  - https://docs.ideogram.ai/help/frequently-asked-questions
   - https://docs.ideogram.ai/plans-and-pricing/available-plans
   - https://www.usagepricing.com/blueprint/activity/ideogram-2026-12-01-ideogram-46-api-launch
   - https://aibusinessweekly.net/p/ideogram-pricing
@@ -105,6 +113,6 @@ Ideogram is an AI image generator founded in 2022 by former Google Brain researc
 
 Users type a prompt, ideally with the exact words in quotation marks, and choose style and aspect ratio. Editing tools let them change parts of an image, extend the canvas and use style or character references for consistent series. Developers can call the models through a pay-per-image API, and Ideogram 4.0 is available as an open-weight model for local use.
 
-The company ships quickly. Ideogram 4.0 arrived by mid-2026, followed by a credits overhaul in October that increased monthly allowances, and Ideogram 4.6 on 1 December 2026 with new 2K and 4K tiers.
+The company ships quickly. Ideogram 4.0 arrived by mid-2026, followed by a credits overhaul in October that increased monthly allowances, and Ideogram 4.6 on 1 December 2026 with new 2K and 4K tiers. Since 26 November 2026, new accounts no longer get free weekly generation credits: they buy credit packs from $10 or subscribe, while older accounts and creator badge holders keep a weekly allowance.
 
 Ideogram is the first choice when text matters. For painterly or highly stylised art, Midjourney remains strong, and Adobe Firefly suits teams that need tight integration with Photoshop.
