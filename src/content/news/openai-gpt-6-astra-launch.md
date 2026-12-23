@@ -15,6 +15,9 @@ sources:
   - https://betanews.com/article/openai-gpt-6-astra-agi-era/
 tools: [chatgpt, openai-codex]
 logoDomain: openai.com
+image: /images/news/gpt-6-astra-critical-cyber-rollout-illustration.jpg
+imageAlt: "Illustration: a bright star circled first by a small ring of shields and then by a large ring of user dots, beside a risk gauge whose needle points into the red critical zone"
+imageCredit: "Illustration: aiwo.news"
 keyPoints:
   - "OpenAI released GPT-6 Astra on 3 September, first to customers in its Daybreak cyber-defence programme, then to all paying ChatGPT users on 4 September."
   - "It is the first OpenAI model rated 'Critical' for cybersecurity capability under the company's own safety framework."

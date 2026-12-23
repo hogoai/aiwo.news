@@ -16,6 +16,9 @@ sources:
   - https://letsdatascience.com/news/openai-launches-voyager-program-giving-select-partners-gpt-a-16acfa4a
 tools: [openai-codex, chatgpt]
 logoDomain: openai.com
+image: /images/news/openai-voyager-gpt-ada-gated-access-illustration.jpg
+imageAlt: "Illustration: a crowd of dim dots waits behind a velvet rope while a few gold dots pass through a locked gate into an arch where a glowing model is circled by icons for chips, games, retail, circuit boards and film"
+imageCredit: "Illustration: aiwo.news"
 keyPoints:
   - "OpenAI announced Voyager on 21 December, a programme that gives selected companies and research organisations access to models that would otherwise stay inside the company."
   - "Its first model, GPT-Ada, is available only to approved partners through Codex, the OpenAI API and partner platforms; it is not coming to ChatGPT, and OpenAI has published no price."
