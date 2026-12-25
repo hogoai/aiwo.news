@@ -53,19 +53,19 @@ For three years, American companies set the pace in open models, led by Meta's L
 
 Meta's Llama models were long the reference point for open AI in the West. After the lukewarm reception of Llama 4 in 2025, Meta rebuilt its AI work under Meta Superintelligence Labs. On 8 April 2026 it launched **Muse Spark**, its first fully proprietary model, available only in Meta's own apps and to selected API partners, a move many developers saw as Meta leaving open source.
 
-Then Meta reversed course. On 10 August it released **Muse Glimmer**, a 30-billion-parameter model distilled from Muse Spark, under the Apache 2.0 licence, the first Meta model without a Llama-style licence. On 15 October it published **Muse Spark Open**, an 816-billion-parameter mixture-of-experts model with 42 billion active parameters and a one-million-token context, which Meta called the most capable US open-weights model at the time. On 18 December came **Muse Glimmer 1.5**, a dense 30B multimodal model with a one-million-token context, also under Apache 2.0. Artificial Analysis rates it the strongest open model under 40 billion parameters, and it runs on a single 24 GB graphics card or a 32 GB Mac. Meta's largest models, such as [Muse Wonder](/news/meta-muse-wonder-frontier-models/), remain closed.
+Then Meta reversed course. On 10 August it released **Muse Glimmer**, a 30-billion-parameter model, under the Apache 2.0 licence, the first Meta model without a Llama-style licence. On 15 October it published **Muse Spark Open**, an 816-billion-parameter mixture-of-experts model with 42 billion active parameters and a one-million-token context, which Meta called the most capable US open-weights model at the time. On 18 December came **Muse Glimmer 1.5**, a dense 30B multimodal model with a one-million-token context, also under Apache 2.0. Artificial Analysis rates it the strongest open model under 40 billion parameters, small enough for a single high-end graphics card or a well-equipped Mac. Meta's largest models, such as [Muse Wonder](/news/meta-muse-wonder-frontier-models/), remain closed.
 
 ## Amazon: Ergo
 
-Amazon, which had only offered closed Nova models, released **Ergo** on 1 December at its re:Invent conference. It is a 1.1-trillion-parameter reasoning model built for software engineering and long-running agent tasks, with a knowledge cutoff of May 2026. Amazon says it leads all US open models on seven coding benchmarks, and Artificial Analysis places it among the top five open models worldwide. Weights are free under the **Amazon Ergo Open-Weights License**, which allows commercial use, modification and redistribution, but requires large providers of hosted inference or fine-tuning to sign a separate agreement. On Amazon Bedrock it costs $1 per million input tokens and $3 per million output tokens, and Amazon claims very high speeds on its own Trainium3 chips.
+Amazon, which had only offered closed Nova models, released **Ergo** on 1 December at its re:Invent conference. It is a 1.1-trillion-parameter reasoning model built for software engineering and long-running agent tasks, with a knowledge cutoff of May 2026. On the DeepSWE coding benchmark it scores 74.2, second only to Kimi among open models, and Artificial Analysis places it among the top five open models worldwide. Weights are free under the **Amazon Ergo Open-Weights License**, which allows commercial use, modification and redistribution, but requires large providers of hosted inference or fine-tuning to sign a separate agreement. On Amazon Bedrock it costs $1 per million input tokens and $3 per million output tokens.
 
 ## Google: Gemma 4
 
-Google keeps its frontier Gemini models closed but publishes the smaller **Gemma** family. **Gemma 4**, released on 2 April 2026 and built on Gemini 3 research, comes in four sizes: E2B and E4B for phones and edge devices, a 26B mixture-of-experts model with about 4 billion active parameters, and a 31B dense model. The bigger change was legal: Gemma 4 is the first Gemma generation under the standard Apache 2.0 licence, replacing Google's own terms, which had led many companies to choose Qwen or Mistral instead. Google says Gemma has been downloaded more than 400 million times.
+Google keeps its frontier Gemini models closed but publishes the smaller **Gemma** family. **Gemma 4**, released on 2 April 2026, comes in four sizes: E2B and E4B for phones and edge devices, a 26B mixture-of-experts model with about 4 billion active parameters, and a 31B dense model. The bigger change was legal: Gemma 4 is the first Gemma generation under the standard Apache 2.0 licence, replacing Google's own terms, which had led many companies to choose Qwen or Mistral instead. Google says Gemma has been downloaded more than 400 million times.
 
 ## Nvidia: Nemotron
 
-Nvidia publishes the **Nemotron** family, models tuned for enterprise agents and optimised for its GPUs, along with much of the data and recipes used to train them. In December it released Nemotron 3.5 Decision, an 8-billion-parameter routing model, and announced [Nemotron 4](/news/nvidia-nemotron-4-gtc-washington/), with Nemotron 4 Super due in early 2027. Nvidia also co-developed Mistral's new Mistral 5 models ([part 5](/news/european-open-weight-models-2026-mistral-kolibri-eurollm-apertus/)), and it agreed in September to [buy Hugging Face](/news/nvidia-acquires-hugging-face/), the main hub for open models, promising to keep it neutral.
+Nvidia publishes the **Nemotron** family, models tuned for enterprise agents and optimised for its GPUs, along with much of the data and recipes used to train them. In December it released Nemotron 3.5 Decision, an 8-billion-parameter routing model, and announced [Nemotron 4](/news/nvidia-nemotron-4-gtc-washington/), with Nemotron 4 Super due in early 2027. Nvidia also co-developed Mistral's new Mistral 5 models ([part 5](/news/european-open-weight-models-2026-mistral-kolibri-eurollm-apertus/)), and it has agreed to [buy Hugging Face](/news/nvidia-acquires-hugging-face/), the main hub for open models, promising to keep it neutral.
 
 ## OpenAI: gpt-oss
 
@@ -73,13 +73,13 @@ OpenAI released its first open-weight language models since GPT-2 in August 2025
 
 ## Fully open: Ai2
 
-The non-profit **Allen Institute for AI (Ai2)** goes furthest. Its OLMo models come with training data, code, evaluations and intermediate checkpoints, so researchers can study every step. In December it added [Olmicro](/news/ai2-olmicro-small-open-models/), a suite of small fully open models for research.
+The non-profit **Allen Institute for AI (Ai2)** goes furthest. Its OLMo models come with training data, code, evaluations and intermediate checkpoints, so researchers can study every step. It recently added [Olmicro](/news/ai2-olmicro-small-open-models/), a suite of small fully open models for research.
 
 ## Overview
 
 | Model | Company | Released | Size | Licence |
 |---|---|---|---|---|
-| Amazon Ergo | Amazon | Dec 2026 | 1.1T (55B active) | Ergo Open-Weights License |
+| Amazon Ergo | Amazon | Dec 2026 | 1.1T | Ergo Open-Weights License |
 | Muse Spark Open | Meta | Oct 2026 | 816B (42B active) | Muse model licence |
 | Muse Glimmer 1.5 | Meta | Dec 2026 | 30B | Apache 2.0 |
 | Gemma 4 | Google | Apr 2026 | 2B to 31B | Apache 2.0 |

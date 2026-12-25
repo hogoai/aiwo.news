@@ -70,7 +70,7 @@ Beijing-based Moonshot makes the strongest open model of 2026. **Kimi K3**, rele
 
 ### DeepSeek
 
-DeepSeek became famous in January 2025, when its R1 model matched Western systems at a fraction of the cost. In 2026 its **V4.1 Flash**, a 552-billion-parameter model with only 16 billion active parameters, replaced its larger V4-Pro and became the strongest open model with a plain MIT licence; a December update added parallel tool calls and better computer use ([our report](/news/deepseek-v4-1-flash-1214-agent-update/)). DeepSeek has also published a [risk policy](/news/deepseek-risk-policy-open-weight-limits/) setting conditions for open releases of its most capable models, and works with Huawei on [chip co-design](/news/deepseek-huawei-ascend-chip-codesign/).
+DeepSeek became famous in January 2025, when its R1 model matched Western systems at a fraction of the cost. In 2026 its **V4.1 Flash**, a 552-billion-parameter model with only 16 billion active parameters, replaced its larger V4-Pro and became the strongest open model with a plain MIT licence; a December update improved its agent abilities ([our report](/news/deepseek-v4-1-flash-1214-agent-update/)). DeepSeek has also published a [risk policy](/news/deepseek-risk-policy-open-weight-limits/) setting conditions for open releases of its most capable models, and works with Huawei on [chip co-design](/news/deepseek-huawei-ascend-chip-codesign/).
 
 ### Alibaba: Qwen
 
@@ -78,19 +78,19 @@ Qwen is the world's most downloaded open model family and the most common starti
 
 ### Z.ai (Zhipu): GLM
 
-Z.ai, the Tsinghua spin-off listed in Hong Kong since January 2026, released **GLM-5** in February: a 744-billion-parameter model under the MIT licence that Z.ai said was trained entirely on Huawei Ascend chips. **GLM-5.2**, released in July with 753 billion parameters, focuses on long-horizon coding and agent work and briefly led the open rankings. Its GLM Coding Plan competes directly with Western coding subscriptions.
+Z.ai, the Tsinghua spin-off formerly known as Zhipu, released **GLM-5** in February: a 744-billion-parameter model under the MIT licence that Z.ai said was trained entirely on Huawei Ascend chips. **GLM-5.2**, released in July with 753 billion parameters, focuses on long-horizon coding and agent work, and a GLM-5.3 update has followed.
 
 ### Tencent: Hy4
 
-Tencent's Hunyuan team, now branded **Hy**, released **Hy4 preview** on 28 August, a 770-billion-parameter mixture-of-experts model with 49 billion active parameters and a context of over one million tokens. The full Hy4 launched in November and its weights followed on 20 November. Independent testers rate it as one of the best open models for value, and it powers Tencent's WorkBuddy office assistant.
+Tencent's Hunyuan team, now branded **Hy**, released **Hy4 preview** on 28 August, a 770-billion-parameter mixture-of-experts model with 49 billion active parameters and a context of over one million tokens. The full Hy4 launched in November and its weights followed on 20 November. Hy4 also powers Tencent's own products, and Tencent has since added [vision and computer-use features](/news/tencent-hy4-vision-computer-use/).
 
 ### Xiaomi: MiMo
 
-Xiaomi's MiMo team, led by former DeepSeek researcher Fuli Luo, went further than most on openness. In September it livestreamed the reinforcement learning runs of **MiMo-V2.6** for five days, then released the weights of the 1.02-trillion-parameter Pro and a Flash model under MIT, together with its training stack and a distilled 9B model for consumer hardware.
+Xiaomi's MiMo team, led by former DeepSeek researcher Fuli Luo, went further than most on openness. In September it livestreamed the reinforcement learning run of **MiMo-V2.6**, then released the weights of the 1.02-trillion-parameter Pro and a smaller Flash model under MIT, together with its reinforcement learning stack.
 
 ### Others to watch
 
-**Ant Group's inclusionAI** releases efficient Ling models under MIT. **MiniMax** released its 2.74-trillion-parameter [M4](/news/minimax-m4-2-74-trillion-model-chinese-chips/) on 3 December, designed to run on Huawei and T-Head chips, and has promised open weights after safety evaluations. **StepFun**, **Baidu** and **Meituan** (LongCat) also publish open models.
+**Ant Group's inclusionAI** releases efficient Ling models under MIT. **MiniMax** released its 2.74-trillion-parameter [M4](/news/minimax-m4-2-74-trillion-model-chinese-chips/) in December, built to run on Chinese chips, and says weights will follow after safety evaluations. **StepFun**, **Baidu** and **Meituan** (LongCat) also publish open models.
 
 ## What European users should consider
 

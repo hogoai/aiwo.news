@@ -60,7 +60,7 @@ Heidelberg-based Aleph Alpha shifted from frontier models to sovereign AI for co
 
 Where Europe stands out is **full openness**: models released with their training data, code and documentation, meeting the Open Source Initiative's definition of open-source AI.
 
-- **Apertus** (Switzerland): developed by ETH Zurich, EPFL and the Swiss National Supercomputing Centre (CSCS), Apertus was trained on public data only, respecting website opt-outs, and covers more than 1,000 languages. Version 1.5 followed on 24 July 2026.
+- **Apertus** (Switzerland): developed by ETH Zurich, EPFL and the Swiss National Supercomputing Centre (CSCS), Apertus was trained on public data only, respecting website opt-outs, and supports a very wide range of languages. Version 1.5 followed on 24 July 2026.
 - **EuroLLM** (EU research consortium): EuroLLM-22B supports all 24 official EU languages plus 11 others, was trained on about 4 trillion tokens on EU supercomputers, and is fully open.
 - **OpenEuroLLM** (EU-funded): this consortium of universities, supercomputing centres and companies released **Prelude 9B** on 3 December 2026, a fully open base model under Apache 2.0 and the first step toward larger models for all EU languages.
 

@@ -54,10 +54,10 @@ Independent rankings disagree on details, but the order at the top is consistent
 | Kimi K3.1 Pro | Moonshot AI | China | 2.8T / 104B | Custom, threshold for large hosts | 43 |
 | DeepSeek V4.1 Flash | DeepSeek | China | 552B / 16B | MIT | 38 |
 | Mistral 5 Flash (preview) | Mistral AI | Europe | 422B / 24B | Custom, threshold above $1bn revenue | 37 |
-| Amazon Ergo | Amazon | US | 1.1T / 55B | Custom, threshold for large hosts | 35 |
+| Amazon Ergo | Amazon | US | 1.1T | Custom, threshold for large hosts | 35 |
 | Muse Glimmer 1.5 | Meta | US | 30B (dense) | Apache 2.0 | 31 |
 
-On the same index the best closed models, from Anthropic, OpenAI and Google, score in the low to mid 60s, so the best open model trails by roughly 20 points. Measured in time, the gap is usually estimated at a few months: open models reach today what closed models could do earlier in the year. Scores also depend on the index version; on the earlier version 5.0, Kimi K3.1 Pro scored 47 and Mistral 5 Flash 40.
+On the same index the best closed models, from Anthropic, OpenAI and Google, score in the low to mid 60s, so the best open model trails by roughly 20 points. Measured in time, the gap is usually estimated at a few months: open models reach today what closed models could do earlier in the year. Scores also depend on the index version; on the earlier version 5.0, Mistral 5 Flash scored 40.
 
 Other strong open models include Tencent's Hy4, Z.ai's GLM-5.3, Alibaba's Qwen3.8-Max, Xiaomi's MiMo-V2.6, Meta's Muse Spark Open, Google's Gemma 4 and Mistral Large 4. We cover them by region in parts 3 to 5.
 
@@ -65,7 +65,7 @@ Other strong open models include Tencent's Hy4, Z.ai's GLM-5.3, Alibaba's Qwen3.
 
 Downloads tell a clearer story than benchmarks. According to Hugging Face, Chinese models accounted for 41% of downloads on its platform in the year to February 2026, ahead of US models. Alibaba's **Qwen** is the main reason: Hugging Face counted about 2.05 billion Qwen downloads in its 2026 report window, against roughly 418 million for Google's models and 227 million for Meta's, and more than 151,000 Qwen-based derivative models on its hub. Alibaba says Qwen has passed 3 billion downloads across all platforms.
 
-The reason is strategy as much as quality. Chinese labs release many sizes, from small models that run on a laptop to frontier-scale systems, under mostly permissive licences, and they release often. In September alone, Chinese developers [shipped 16 models](/news/deepseek-v4-1-flash-september-releases/).
+The reason is strategy as much as quality. Chinese labs release many sizes, from small models that run on a laptop to frontier-scale systems, under mostly permissive licences, and they release often, as our [September round-up](/news/deepseek-v4-1-flash-september-releases/) showed.
 
 ## America comes back
 
@@ -85,7 +85,7 @@ Europe has one company at the frontier of open models, Mistral, whose **Mistral 
 
 **4. Small models are getting very good.** Muse Glimmer 1.5 (30B) and Qwen4-35B-A3B run on a single graphics card or a well-equipped Mac and handle many coding and research tasks; see our [local hardware guide](/news/local-llm-hardware-2026-rtx-dgx-spark-mac-studio-strix-halo/).
 
-**5. Safety rules for open releases.** As open models become more capable, labs set limits: DeepSeek published a [policy](/news/deepseek-risk-policy-open-weight-limits/) for testing open-weight candidates with safeguards removed, and Mistral highlights how often its new models refuse malicious cyber requests.
+**5. Safety rules for open releases.** As open models become more capable, labs set limits: DeepSeek published a [policy](/news/deepseek-risk-policy-open-weight-limits/) for testing open-weight candidates with safeguards removed.
 
 ## Who should use open models?
 
