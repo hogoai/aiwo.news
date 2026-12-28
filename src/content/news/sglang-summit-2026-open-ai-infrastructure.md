@@ -8,16 +8,18 @@ tags: ["SGLang","LMSYS","AI inference","Open source","Miles","San Francisco"]
 sources: ["https://www.lmsys.org/blog/2026-11-17-sglang-summit-recap/","https://www.sglang.io/summit","https://www.lmsys.org/blog/2026-11-12-sglang-consortium/","https://github.com/sgl-project/sglang/issues/50045","https://www.nvidia.com/en-us/events/sglang-summit/"]
 keyPoints: ["LMSYS held its inaugural SGLang Summit at Fort Mason on November 12–13, with more than 2,000 attendees according to the organizer.","Nine organizations joined a consortium to coordinate inference engineering, while project maintainers retain technical authority.","SGLang announced its 1.0 stability milestone; Miles v0.2 expanded reinforcement-learning support.","The program showed how model serving, post-training, hardware and application development are becoming increasingly interdependent."]
 facts: [{"label":"Event","value":"First SGLang Summit"},{"label":"Dates","value":"12–13 November 2026"},{"label":"Location","value":"Fort Mason, San Francisco"},{"label":"Organizer","value":"LMSYS Org"},{"label":"Attendance","value":"Over 2,000 (organizer)"},{"label":"Consortium","value":"9 founding members"}]
-date: "2026-12-28"
+date: "2026-11-17"
 image: "/images/news/sglang-summit-2026-open-ai-infrastructure.webp"
 imageAlt: "Editorial illustration of a technology gathering at a San Francisco waterfront venue; not an actual event photograph."
 imageCredit: "AIWO.news · AI-generated editorial illustration"
 sponsored: false
 ---
 
+*Editorial archive: November 2026. Retrospective coverage of the summit; the displayed date reflects the event reporting period.*
+
 The first SGLang Summit took place on November 12 and 13, 2026, at Fort Mason in San Francisco. According to the [organizer's November 17 retrospective](https://www.lmsys.org/blog/2026-11-17-sglang-summit-recap/), more than 2,000 people from the engineering, research and technology communities attended. Rather than centering the meeting on the capabilities of a single chatbot, LMSYS convened the companies and developers responsible for making models usable at scale.
 
-In late December, the gathering merits a closer look as a snapshot of where the AI infrastructure industry is heading. The most consequential announcements concerned the organization of the open-source community, the reliability of its inference framework and the connection between model serving and reinforcement learning (RL).
+The gathering merits a closer look as a snapshot of where the AI infrastructure industry is heading. The most consequential announcements concerned the organization of the open-source community, the reliability of its inference framework and the connection between model serving and reinforcement learning (RL).
 
 ## What happened at Fort Mason
 

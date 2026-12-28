@@ -8,14 +8,16 @@ tags: ["SGLang","AI hardware","NVIDIA","AMD","Intel","Google TPU","AWS Trainium"
 sources: ["https://www.lmsys.org/blog/2026-11-12-sglang-consortium/","https://www.lmsys.org/blog/2026-11-17-sglang-summit-recap/","https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/radixark-open-ai-inference.html","https://aws.amazon.com/blogs/machine-learning/deploy-frontier-ai-models-on-aws-trainium-with-sglang-neuron/","https://developer.nvidia.com/nim","https://www.sglang.io/summit"]
 keyPoints: ["The SGLang consortium creates a shared engineering venue for several competing accelerator vendors and model-serving organizations.","Intel announced upstream optimization work and AWS introduced a public-preview SGLang-Neuron deployment path.","Hardware portability at the serving API level does not mean kernels, model support, reliability or price-performance are equivalent.","European buyers can evaluate chip and cloud alternatives against workload-specific service objectives rather than peak hardware specifications."]
 facts: [{"label":"Context","value":"SGLang Summit, November 2026"},{"label":"Consortium","value":"9 founding organizations"},{"label":"AWS","value":"SGLang-Neuron public preview"},{"label":"Intel","value":"Optimization collaboration"},{"label":"Enterprise path","value":"NVIDIA NIM containers"},{"label":"Core comparison","value":"Cost per successful task at target latency"}]
-date: "2026-12-28"
+date: "2026-11-17"
 image: "/images/news/sglang-open-inference-hardware-competition.webp"
 imageAlt: "Illustration of different accelerator architectures linked to a common inference software layer."
 imageCredit: "AIWO.news · AI-generated editorial illustration"
 sponsored: false
 ---
 
-At November's SGLang Summit in San Francisco, several of the companies challenging one another in AI hardware also appeared as collaborators around a common open-source inference runtime. That apparent contradiction may be the most interesting industrial signal of the conference.
+*Editorial archive: November 2026. Retrospective coverage of the summit; the displayed date reflects the event reporting period.*
+
+At the November 2026 SGLang Summit in San Francisco, several of the companies challenging one another in AI hardware also appeared as collaborators around a common open-source inference runtime. That apparent contradiction may be the most interesting industrial signal of the conference.
 
 In a market where buyers traditionally compare processors, memory capacity and interconnect bandwidth, a software compatibility layer can have an outsized effect on hardware selection. When a popular model can be launched through a familiar interface, the practical cost of evaluating another accelerator may fall. Yet the performance of that launch still depends on highly specialized engineering underneath.
 

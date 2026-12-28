@@ -8,12 +8,14 @@ tags: ["SGLang","HiCache","RadixAttention","KV cache","AI agents","GPU memory","
 sources: ["https://arxiv.org/abs/2312.07104","https://docs.sglang.io/docs/advanced_features/hicache_design","https://www.sglang.io/blog/hicache","https://www.sglang.io/summit","https://www.lmsys.org/blog/2026-11-17-sglang-summit-recap/"]
 keyPoints: ["Autoregressive Transformers retain keys and values from processed tokens to avoid repeating past computation during generation.","RadixAttention indexes reusable token prefixes; HiCache adds host memory and external storage to GPU memory.","Long-context, multi-turn agent traffic can benefit from cache reuse when prompts preserve identical token prefixes.","A cache hit is not free: transfer bandwidth, eviction, isolation and workload characteristics determine end-to-end benefit."]
 facts: [{"label":"Topic","value":"Inference memory management"},{"label":"Runtime","value":"SGLang"},{"label":"L1","value":"GPU high-bandwidth memory"},{"label":"L2","value":"Host CPU memory"},{"label":"L3","value":"External storage backend"},{"label":"Metrics","value":"TTFT, TPOT, hit rate, goodput"}]
-date: "2026-12-28"
+date: "2026-11-17"
 image: "/images/news/sglang-hicache-kv-cache-agent-inference.webp"
 imageAlt: "Conceptual visualization of three levels of AI inference memory, from GPU memory through host memory to storage."
 imageCredit: "AIWO.news · AI-generated editorial illustration"
 sponsored: false
 ---
+
+*Editorial archive: November 2026. Retrospective coverage of the summit; the displayed date reflects the event reporting period.*
 
 An AI agent that searches a repository, runs a tool, examines its output and retries a task may make dozens of model requests. Each request can include much of the same conversation history, code or documentation. Reprocessing that history each time consumes valuable accelerator resources. Retaining every intermediate state on the GPU, however, can exhaust the memory available to live requests.
 
