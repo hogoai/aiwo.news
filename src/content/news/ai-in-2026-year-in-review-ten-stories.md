@@ -5,7 +5,7 @@ date: 2026-12-31T18:00:00+01:00
 kind: news
 category: industry
 region: global
-tags: [year in review, 2026, AI agents, AI safety, Anthropic IPO, OpenAI, Nvidia, open weights, physical AI, year in review 2026]
+tags: [year in review, "2026", AI agents, AI safety, Anthropic IPO, OpenAI, Nvidia, open weights, physical AI, year in review 2026]
 sources:
   - https://aiwo.news/news/anthropic-ipo-raises-81-billion-record/
   - https://aiwo.news/news/chatgpt-gemini-one-billion-users/

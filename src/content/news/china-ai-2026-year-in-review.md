@@ -5,7 +5,7 @@ date: 2026-12-31T18:30:00+01:00
 kind: news
 category: industry
 region: china
-tags: [year in review, 2026, China, DeepSeek, Qwen, Kimi, Z.ai, Huawei Ascend, humanoid robots, AgiBot, Unitree, export controls, year in review 2026]
+tags: [year in review, "2026", China, DeepSeek, Qwen, Kimi, Z.ai, Huawei Ascend, humanoid robots, AgiBot, Unitree, export controls, year in review 2026]
 sources:
   - https://aiwo.news/news/chinese-open-weight-models-2026-kimi-deepseek-qwen-glm-hy4-mimo/
   - https://aiwo.news/news/deepseek-raises-15-billion-funding-round/

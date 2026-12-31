@@ -5,7 +5,7 @@ date: 2026-12-31T18:10:00+01:00
 kind: news
 category: industry
 region: europe
-tags: [year in review, 2026, Europe, EU AI Act, Mistral AI, Isomorphic Labs, Lovable, physical AI, AI compute, year in review 2026]
+tags: [year in review, "2026", Europe, EU AI Act, Mistral AI, Isomorphic Labs, Lovable, physical AI, AI compute, year in review 2026]
 sources:
   - https://aiwo.news/news/eu-ai-act-enforcement-transparency-rules-begin/
   - https://aiwo.news/news/mistral-series-d-3-billion-samsung/

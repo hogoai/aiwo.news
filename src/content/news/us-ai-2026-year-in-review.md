@@ -5,7 +5,7 @@ date: 2026-12-31T18:20:00+01:00
 kind: news
 category: industry
 region: us
-tags: [year in review, 2026, OpenAI, GPT-6, Anthropic, Claude, Google, Gemini 4, Meta, Nvidia, AI policy, year in review 2026]
+tags: [year in review, "2026", OpenAI, GPT-6, Anthropic, Claude, Google, Gemini 4, Meta, Nvidia, AI policy, year in review 2026]
 sources:
   - https://aiwo.news/news/openai-gpt-6-astra-launch/
   - https://aiwo.news/news/anthropic-claude-opus-5-5-launch/
