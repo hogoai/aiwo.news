@@ -1,6 +1,6 @@
 ---
 title: "Computing with light in 2026: Q.ANT, Lightelligence, Lightmatter, Tsinghua's Taichi and Europe's photonic start-ups"
-description: "Photonic processors have left the lab: Stuttgart's Q.ANT sells photonic servers to supercomputing centres, Shanghai's Lightelligence listed in Hong Kong, Lightmatter ran BERT and ResNet on light, and Tsinghua pushed optical neural networks to a hundred layers. Who is who, and what the chips can really do. Part 3 of our photonics series."
+description: "Photonic processors have left the lab: Q.ANT sells photonic servers to supercomputing centres, Lightelligence listed in Hong Kong, Lightmatter ran BERT on light and Tsinghua built a hundred-layer optical network. Part 3 of our photonics series."
 date: 2027-01-02T17:20:00+01:00
 kind: news
 category: compute
